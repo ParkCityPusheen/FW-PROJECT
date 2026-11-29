@@ -994,7 +994,7 @@ Wonderful, a distraction.
 
 "That was the plan," he mumbles, quietly, not quite willing to leave Cath's embrace yet.
 
-He doesn't need to open his eyes and volunteer to look beauty dead in her face to recognize who speaks to him. Dain can tell immediately at the condescending, ringing staccato of disapproval that Sloane Mairi has infiltrated his personal space. He continues grounding until a few minutes later, when he hears the soft *clink* of his cup of coffee ahead of him.
+mapen his eyes and volunteer to look beauty dead in her face to recognize who speaks to him. Dain can tell immediately at the condescending, ringing staccato of disapproval that Sloane Mairi has infiltrated his personal space. He continues grounding until a few minutes later, when he hears the soft *clink* of his cup of coffee ahead of him.
 
 "Have this instead." She's brought him tea, brown with amber-bright hues.
 
