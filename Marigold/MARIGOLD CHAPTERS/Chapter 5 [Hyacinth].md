@@ -4,13 +4,13 @@ Not a watchbill to coordinate, not an assignment to turn in, not a cadet unaccou
 
 And where's his shirt?
 
-He sits up sluggishly and looks around for it in the bed but there's only his pillow. His eyelids feel so heavy he stops feuding with them for control and lets himself flicker into the void behind them, and then back to his sunlit room. The rest of Dain's body follows suit, phasing greedily back into the static undertow as he sinks shoulderblades first against his mattress. He settles without opening his eyes, left arm falling clear of his narrow mattress until his knuckles drag across the rough, cold stone floor. He feels the thin lambskin that had contained Darius's gifted Quietus as his hand skims against it slightly; it's still damp from having it in his mouth.
+He sits up sluggishly and looks around for it in the bed but there's only his pillow. His eyelids feel so heavy he stops feuding with them for control and lets himself flicker into the void behind them, and then back to his sunlit room. The rest of Dain's body follows suit, phasing greedily back into the static undertow as he sinks shoulder blades first against his mattress. He settles without opening his eyes, left arm falling clear of his narrow mattress until his knuckles drag across the rough, cold stone floor. He feels the thin lambskin that had contained Darius's gifted Quietus as his hand skims against it slightly; it's still damp from having it in his mouth.
 
-He'd never been so relieved to break a rule in his life after being carved out of his involuntary oblivion; still, it took until after his shower and then an hour or two of lamentation to commit to it. Dain now has two left of the three Darius has given him. He's tell excited to him how well it works, how light his body had been after taking it, and how incapable of a complete thought he'd remained for the hour he needed to fall asleep. Even now, probably hours later, how pliant and docile his mind remains, how comfortably he's sunk into an unresisting passivity; he'd follow any order just to continue mucking around in this amenable calmness.
+He'd never been so relieved to break a rule in his life after being carved out of his involuntary oblivion; still, it took until after his shower and then an hour or two of lamentation to commit to it. Dain now has two left of the three Darius has given him. He's excited to tell him how well it works, how light his body had been after taking it, and how incapable of a complete thought he'd remained for the hour he needed to fall asleep. Even now, probably hours later, how pliant and docile his mind remains, how comfortably he's sunk into an unresisting passivity; he'd follow any order just to continue mucking around in this amenable calmness.
 
 Dain's vision comes and goes with each languid blink, and he can tell those favored effects are wearing away when Matthias spawns in his mind unannounced. 
 
-He's sure she can handle what all is being asked of wingleaders currently; the hardest part is accounting for their cadets when they weren't expected to be anywhere after their required courseload was completed. Dain lifts his hanging hand to drape over his face, he had assigned additional duty for that matter in itself. He knows the cadets won't disregard his orders, not without knowing he'd incite repercussions much more inconvenient than additional duty itself, but coming from someone else on his behalf they're bound to challenge her. She'll handle it though, and probably better than Eleni was. Second Wing, she'd mentioned to him, had not only been unenthusiastic about having to join the reast of Fourth Wing in Aretia, but were also not fond of Dain's practices being implemented within their paradigms.
+He's sure she can handle what all is being asked of wingleaders currently; the hardest part is accounting for their cadets when they weren't expected to be anywhere after their required courseload was completed. Dain lifts his hanging hand to drape over his face, he had assigned additional duty for that matter in itself. He knows the cadets won't disregard his orders, not without knowing he'd incite repercussions much more inconvenient than additional duty itself, but coming from someone else on his behalf they're bound to challenge her. She'll handle it though, and probably better than Eleni was. Second Wing, she'd mentioned to him, had not only been unenthusiastic about having to join the rest of Fourth Wing in Aretia, but were also not fond of Dain's practices being implemented within their paradigms.
 
 He'd told Eleni he couldn't stand most of the cadets in her Wing, and even now it'd been nothing but honesty based on previous interactions. Beinhaven being dead did help lighten the blight, but not by much when most of them shared her sentiments. It's uncomfortably ironic that his Dad's Wing is the one that gives him the most grief.
 
@@ -18,7 +18,7 @@ He'd told Eleni he couldn't stand most of the cadets in her Wing, and even now i
 
 Dain groans and rolls over, shoving his face into his pillow; he doesn't want to think about his father but he's very much not in control of his thoughts. If only-
 
-Cath speaking into the bond under the influence of the Quietus makes Dain's mind, heart, and body go limp with imeasurable fondness, *"It is nearly noon, and since you've opted to be inadequate today I've had Marbh's send replenishment."*
+Cath speaking into the bond under the influence of the Quietus makes Dain's mind, heart, and body go limp with immeasurable fondness, *"It is nearly noon, and since you've opted to be inadequate today I've had Marbh's send replenishment."*
 
 Dain works his jaw and it unlatches uselessly, he could probably eat properly?
 
@@ -30,51 +30,51 @@ Dain works his jaw and it unlatches uselessly, he could probably eat properly?
 
 Cath's voice is more charring heat than anything else, *"You, and unfortunately I, have unfinished business."*
 
-Dain swings he feet over the side of his bed, feeling the most lucid since he'd seen the sun. He scrubs at his face, yawning, and deciding against pressing Cath for anymore information that what he gives.
+Dain swings his feet over the side of his bed, feeling the most lucid since he'd seen the sun. He scrubs at his face, yawning, and deciding against pressing Cath for any more information than what he gives.
 
 ---
 
-Agrarians are among the most common of signet types to present within riders, amongst fire, water, ice, and wind, the abliity to influence foliage was non too concerning and often underlooked in it's utility. Riders who possessed this ability were trained to focus entanglement, obstuction, concealment, and land denial with plant life. There were enough agrarians for Basgiath to have written a guide for the newly presenting, this way less time would be wasted on a signet that only had so much combative value. 
+Agrarians are among the most common of signet types to present within riders, amongst fire, water, ice, and wind, the ability to influence foliage is none too concerning and often overlooked in its utility. Riders who possess this ability are trained to focus entanglement, obstruction, concealment, and land denial with plant life. There are enough agrarians for Basgiath to have written a guide for the newly presenting, this way less time would be wasted on a signet that only has so much combative value. 
 
-Tyvon Varen was a proud agrarian, bespectacled by his signet and found it's usefulness mostly outside of Basgiath's ethics and values.
+Tyvon Varen is a proud agrarian, enamored with his less conventional signet, and finds its usefulness mostly outside of Basgiath's ethics and values.
 
-"Blackwood Cedar," He tells Dain with obvious excitement, "Native to Tyrrendor; they grow up to three hundred and eighty feet high, and have trunks that can get about fifteen meters wide, in some cases even twenty two. They're hardy, but kind of troublesome," he kicks at the trees gnarled roots, twisting in and out of the forest floor so many times it's established a labrynth of limbs that would break an ankle at the right angle, "but they're also a fantastic indicator of the forest's overall health."
+"Blackwood Cedar," He tells Dain with obvious excitement, "Native to Tyrrendor; they grow up to three hundred and eighty feet high, and have trunks that can get about fifteen meters wide, in some cases even twenty two. They're hardy, but kind of troublesome," he kicks at the tree's gnarled roots, twisting in and out of the forest floor so many times it's established a labyrinth of limbs that would break an ankle at the right angle, "but they're also a fantastic indicator of the forest's overall health."
 
-Dain and Eleni listen intently. Tyvon was much like Dain had felt himself becoming; quiet unless in the company of a few, and not willing to fill rooms with useless chatter. Dain sighs, Tyvon keeps talking.
+Dain and Eleni listen intently. Tyvon is much like Dain has felt himself becoming; quiet unless in the company of a few, and not willing to fill rooms with useless chatter. Dain sighs, Tyvon keeps talking.
 
-"The first is an abundance of minerals in the soil, the second is a relatively consistent moisture content, and the third is a healthy host. The cedar sustains the fungus, and in return the fungus breaks down mineal deposits in the soil that the cedar otherwise wouldn't be capable of absorbing. And that seems particularly elementrary, but," He bends down after lifting up a knowing finger to brush away fallen fir, "the importance of this is all due to the age of this Blackwood."
+"The first is an abundance of minerals in the soil, the second is a relatively consistent moisture content, and the third is a healthy host. The cedar sustains the fungus, and in return the fungus breaks down mineral deposits in the soil that the cedar otherwise wouldn't be capable of absorbing. And that seems particularly elementary, but," He bends down after lifting up a knowing finger to brush away fallen fir, "the importance of this is all due to the age of this Blackwood."
 
 He gives them a look, and Eleni's left brow twitches in dry anticipation, "Here we go with the plant shit."
 
-"Shut up Eleni, the intellectuals are having a conversation." He hisses. His monolidded eyes cut past her to Dain, "This one is actually *over* two hundred and thirty two years old, around the age that it becomes oddly vurnerable."
+"Shut up Eleni, the intellectuals are having a conversation." He hisses. His monolidded eyes cut past her to Dain, "This one is actually *over* two hundred and thirty two years old, around the age that it becomes oddly vulnerable."
 
-"Oddly?" Dain steps forward, away from Eleni's side to join Tyvon in the bustling roots, some the circumference of Dain's bicep, and others as thin as Sloane's wrists, "Aren't most trees pretty resiliant?"
+"Oddly?" Dain steps forward, away from Eleni's side to join Tyvon in the bustling roots, some the circumference of Dain's bicep, and others as thin as Sloane's wrists, "Aren't most trees pretty resilient?"
 
-"Oh, Dain, excellent inference." Tyvon squats down futher in the roots while pushing his silkly, ink-black curls behind his ears.
+"Oh, Dain, excellent inference." Tyvon squats down further in the roots while pushing his silky, ink-black curls behind his ears.
 
-"There's a wood-boring beetle indigenous to Calldyr that made its way into Tyrrendor shortly after unification, presumably it made vessel out of carriages importing and exporting lumber. It developed a rather an affinity for Blackwoods, particularly mature ones. Its' larvae feed on the living tissue beneath the bark, which compromises the tree's ability to sustain the fungus. And considering the sheer abundance of metals beneath most of Tyrrendor's mountains, a mature Blackwood can't afford to lose much of its fungal population."
+"There's a wood-boring beetle indigenous to Calldyr that made its way into Tyrrendor shortly after unification, presumably it made vessels out of carriages importing and exporting lumber. It developed an affinity for Blackwoods, particularly mature ones. Its larvae feed on the living tissue beneath the bark, which compromises the tree's ability to sustain the fungus. And considering the sheer abundance of metals beneath most of Tyrrendor's mountains, a mature Blackwood can't afford to lose much of its fungal population."
 
 Dain jerks his thumb at the tree, "So what? It poisons itself?"
 
 "Yup." he stares at the roots, "The fungus regulates which minerals the roots are exposed to and in what quantities. Without it, the tree is simultaneously malnourished and oversaturated with metals."
 
-"Doesn't help us fight venin, bro." Eleni grumbles, peeling off an arm sized piece of bark and exposing the beetle Tyvon had just exploited, "What's the point in even telling us that."
+"Doesn't help us fight venin, bro." Eleni grumbles, peeling off an arm-sized piece of bark and exposing the beetle Tyvon had just described, "What's the point in even telling us that."
 
-"I don't really like killing things." Tyvon's voice is icy, clipped and fragmenting at Eleni's disregard of his interests, "I had to be a rider because Tyrrendor has always been unfairly made to send more concscripted. I would've been a fucking botanist if I hadn't—"
+"I don't really like killing things." Tyvon's voice is icy, clipped and fragmenting at Eleni's disregard of his interests, "I had to be a rider because Tyrrendor has always been unfairly made to send more conscripts. I would've been a fucking botanist if I hadn't—"
 
 He freezes momentarily, face twisted up in disgust before standing back to his full height.
 
-"Nevermind."
+"Never mind."
 
 "You should talk to the healers. I'm sure they'd appreciate you accompanying them in the field." Dain offers, "You could ask your wingleader for an elective if they formally request it." He drops his forearm playfully into Eleni's hip and she trips over the roots behind him.
 
-Tyvon glares at Eleni, and if his face were'nt so smooth and void of blemishes, it might've been a more successful scowl, "Thanks Dain, but my wingleader is a bit old-fashioned."
+Tyvon glares at Eleni, and if his face weren't so smooth and void of blemishes, it might've been a more successful scowl, "Thanks Dain, but my wingleader is a bit old-fashioned."
 
-Eleni's guffaw is indignant and charged, "You think I'm old fashioned? I have you *met* this guy?" She points at Dain, "He was literally Navarre's poster child for compliance."
+Eleni's guffaw is indignant and charged, "You think I'm old-fashioned? Have you *met* this guy?" She points at Dain, "He was literally Navarre's poster child for compliance."
 
-"Was." Tyvon sneers; his eyes index Dain head to toe, "He's never done anything predjudiced and or operated within the baises of Navarrian loyalist. He's also *inntinnsic,* and Navarre hates inntinnsics. They can't be weapons. They also hate marked ones, and Dain hasn't ever denied a marked ones requests, they used to whisper about when he made squad leader his second year."
+"Was." Tyvon sneers; his eyes index Dain head to toe, "He's never acted on prejudice or operated according to the biases of Navarrian loyalists. He's also *inntinnsic,* and Navarre hates inntinnsics. They can't be weapons. They also hate marked ones, and Dain hasn't ever denied a marked one's requests, they used to whisper about when he made squad leader his second year."
 
-Dain flinches and looks away. The worst night of his life files to the front of his mind and Cath whisks away the preceeding thoughts with a wave of thick magic.
+Dain flinches and looks away. The worst night of his life flies to the front of his mind and Cath whisks away the preceding thoughts with a wave of thick magic.
 
 *"Your worth is mine to determine. Not his."*
 
@@ -82,7 +82,7 @@ Nothing hates Lieutenant Colonel Aetos like good ole Cathachadh.
 
 *"Not gonna let me even think about him?"*
 
-"I don't have the grounds to deny a request if it's within accordance of the Codex." he explains, peeved that anyone ever abuses their own authority out of spite. 
+"I don't have the grounds to deny a request if it's in accordance with the Codex." he explains, peeved that anyone ever abuses their own authority out of spite. 
 
 Overhead his Red growls and the trio's heads snap upwards where Cath can barely be seen through the forest canopy, *"No."*
 
@@ -100,15 +100,15 @@ Tyvon and Dain move to follow her, careful to not catch their feet against the m
 
 Dain stops, "I'm not even going that fast."
 
-"Look at his boots; he can't help it Tyvon." she throws her hands up, peddling her feet to catch up to where he's moved ahead of them, "He wears a size Red Swordtail."
+"Look at his boots; he can't help it Tyvon." she throws her hands up, pedaling her feet to catch up to where he's moved ahead of them, "He wears a size Red Swordtail."
 
 "Why would he have been looking for Tairn?"
 
-"Just assuming. They're the only Black dragons on the continent, wouldn't it make sense that they'd be den mates? He wsa probably shocked that Tairn hadn't returned to campus yet." They squint against the sun, eyes each finding their dragons; Tyvon's brown Daggertail, Eleni's Red Scorpiontail, and Cath, braiding against the other at different elevations. It's picturesque to Dain, peeking at his dragon through a tear in the fir canopy above, like a story book.
+"Just assuming. They're the only Black dragons on the continent, wouldn't it make sense that they'd be den mates? He was probably shocked that Tairn hadn't returned to campus yet." They squint against the sun, eyes each finding their dragons; Tyvon's brown Daggertail, Eleni's Red Scorpiontail, and Cath, braiding against the other at different elevations. It's picturesque to Dain, peeking at his dragon through a tear in the fir canopy above, like a storybook.
 
 "Colors don't make up dens Eleni." Dain corrects.
 
-*Lines* do. And lineage can only be determined from the knowledge imparted to a rider once bonded, with Codagh and Tairn as obvious outliers, there really wasn't a way to track who belonged to which den unless explicitely noted and tracked by Professor Kaori.
+*Lines* do. And lineage can only be determined from the knowledge imparted to a rider once bonded, with Codagh and Tairn as obvious outliers, there really wasn't a way to track who belonged to which den unless explicitly noted and tracked by Professor Kaori.
 
 "Yeah Eleni, lineage does." Tyvon mocks. He attempts to force his voice deeper to match Dain's.
 
@@ -122,9 +122,57 @@ Cath, again, has no interest in elucidation, *"I've a few. Move for Geall."*
 
 Eleni and Dain retreat back to the forest line from the clearing so that Tyvon can launch, and Cath lands seconds later, sluicing just past Geall like a heavy raindrop.
 
-"Alright," Eleni tugs on Dain's sleeve after he pulls his flight goggles on, "Flight program is Cath and Sgàthanach immediately flanked by gryphon after launching. Most of this evolution is us keeping our seats and the fliers adjusting to them."
+"I saw you chose Matthias for your second-in-command; you sure you'll be able to work with her?"
 
-*"You will retrieve any potential casualties."* Cath barks, as Thoirt passes overhead of Sgàthanach who hovers just out of Cath's launching proximity, *"That is your job as a leader."*
+Puzzled, Dain tucks his chin to look at her but when their eyes meet Eleni only seems concerned, "Yeah. The only other person I'd pick isn't available."
+
+Eleni breaks the eye contact to stare at Cath, "Are you sure? She's never seemed like she liked you."
+
+"She's one of the best the wing has to offer. Nothing else matters." Dain readjusts his flight goggles and finds Cath watching him with a stone face, "She'll pull her weight."
+
+Eleni concedes to his sudden curtness, pressing her lips together and laughing softly, "Who was your second choice? Durran?"
+
+"Solid guess."
+
+"Oh, I'm right?" She pokes his ribs, "You two always got on pretty well. Amber hated it."
+
+Cath snaps his teeth from across the forest, practically glowing with how the sun reflects off of his scales, *"I cannot stand human social etiquette. She understands you had a private relationship with that incinerated fool yet continuously mentions her. Come now Hatchling, your time is better spent training."*
+
+*"She's probably just trying to feel me out."*
+
+"Alright," Eleni tugs on Dain's sleeve, "Flight program is Cath and Sgàthanach immediately flanked by gryphons after launching. Most of this evolution is us keeping our seats and the fliers adjusting to them."
+
+Cath snorts and sends a billowing cloud of sulfurous smoke at the two riders, *"Your personal affairs are not hers to excavate for the sake of idle conversation."* Dain's curls fall forward in the smoky gust and he stupidly tries to blink them away; his visor already keeps them out of his eyes, just not out of his periphery.
+
+He returns his attention to Eleni, "Alright, see you up there then."
+
+"Copy—hey, look I wasn't trying to like, undermine your judgement or anything, okay?" Eleni bites her bottom lip, "Matthias is the obvious choice after Riorson's cousin; who knows how long it'll take him to recover too."
+
+Dain's shoulders stiffen and carefully he answers her, "Shouldn't be too long."
+
+"Hopefully, he was injured severely, you know? His dragon too. He and Riorson were taken to Resson to be seen by the mender there since Lieutenant Colonel Sorrengail was busy with First Lieutenant Sorrengail and her dragon. Even she and her dragon are still unfit for duty, so I can only imagine how bad the injuries were."
+
+Resson? What the fuck even remained of Resson?
+
+According to the last patrol reports made available to the Quadrant, the trading post had been drained dry; there was nothing to warrant the transportation of casualties there. Had the Poromish begun efforts to restore it? Surely any such efforts would have warranted mention in Athebyne's patrol reports, assuming, of course, that the curriculum of Battle Brief was still concerned with developments of any factual significance.
+
+Then there was Riorson and the Assembly to consider: an active resistance operating in broad daylight that did a Godsdamned good job of embedding its agendas into the routine operations of Navarre's military. Riorson, for all his grievances with royalty, maintained a uniquely familiar relationship with the Poromish variety. It would be foolish to assume that the extent of their capabilities would be made apparent to him simply because his allegiances had changed. Dain's loyalties were newly established, not distinguished.
+
+If the collective understanding amongst the cadets was that Riorson was convalescing in Resson, was Navarre's leadership operating under the same impression? He couldn't account for the precise whereabouts of every mender stationed along the mountain range, but there certainly shouldn't have been one in Resson, much less Athebyne. Had the menders begun prescribing long-distance flights to critically injured dragons and riders?
+
+Dain nods to Eleni, unwilling to supplement the conversation with anything substantial enough to incriminate himself in his own ignorance, and excuses himself. He takes his time trekking back to Cath, climbing with just as little urgency up his Red's forearm and shoulder before fitting himself into his seat. Above, he spies Thoirt again, the tear pattern in her right wing always the giveaway.
+
+Was this what had brought Melgren to Basgiath? His arrival couldn't possibly have been on account of injuries sustained by officers who weren't even within the jurisdiction of the college, much less the kingdom. Codagh's motivations were an entirely separate consideration. Had the General accompanied his dragon to Basgiath rather than the other way around? Tairn's incapacitation was presumably of considerable concern to the eldest of the black dragons, though Dain was apparently ill-equipped to entertain the intricacies of draconic affairs despite having the perpetual company of a dragon.
+
+Not once had Violet mentioned Resson to him last night.
+
+And had Cath known?
+
+More importantly, had Cath known that Dain hadn't?
+
+"You will retrieve any potential casualties," Cath barks, returning to the subject of the flight plan despite having wriggled about in Dain's thoughts without validating a single fucking one. Thoirt passes over Sgàthanach, who hovers just out of Cath's launching proximity. "That is your job as a leader."
+
+"Understood."
 
 *"Understood."*
 
@@ -142,45 +190,45 @@ Cath lifts up from the awkward crouch he assumed in an attempt at making himself
 
 Dain's head shifts a bit to watch her again. Andarna is one of the youngest to bond according to Cath, and naturally she'd need to train like any other youth.
 
-Cath blinks curiously as Andarna takes a shade of red that's so identical to Cath's Dain leans forward this time, laughing at the look on his Swordtail's face when Andarna bustles even closer, there's only a few meters between the two as she studies Cath's scales further. Dain pivots to spy Violet opposite of him through glimpses around their dragons' legs.
+Cath blinks curiously as Andarna takes a shade of red that's so identical to Cath's Dain leans forward this time, laughing at the look on his Swordtail's face when Andarna bustles even closer, there's only a few meters between the two as she studies Cath's scales further. Dain pivots to spy Violet opposite him through glimpses around their dragons' legs.
 
 Maybe Cath could be family to Andarna the same way he is for Dain.
 
-They look like a competent duo with Andarna's disguise, Dain considers lightheartedly. He was only given the factual information regarding her dismissal when meeting the few or her kind that they'd come into contact with, but he's sure the rejection runs deep even as a mighty dragon. No matter how ancient they become, Dain is a firm believer that they still bare emotions the same as humans and in that conclusion he's not a doubt that loneliness is one them. With Tairn and Sgaeyl gone, who does she have besides Violet?
+They look like a competent duo with Andarna's disguise, Dain considers lightheartedly. He was only given the factual information regarding her dismissal when meeting the few of her kind that they'd come into contact with, but he's sure the rejection runs deep even as a mighty dragon. No matter how ancient they become, Dain is a firm believer that they still bear emotions the same as humans and in that conclusion he has no doubt that loneliness is one of them. With Tairn and Sgaeyl gone, who does she have besides Violet?
 
 It helps, but the differences are there and Dain recognizes these facts far too well.
 
-Maybe she feels shame and guilt about not being able to carry Violet in the same aspects that Dain experiences with having an inntinnsic signet. It could've been something that would have kept the Cath from being backed into a corner with him, tired and anxious and weak because Cath always has to fight for two, and not just himself.
+Maybe she feels the same shame and guilt about not being able to carry Violet that Dain experiences over having an inntinnsic signet. A different signet might've kept Cath from being backed into a corner with him, tired and anxious and weak because Cath always has to fight for two, and not just himself.
 
-Cath watches Andarna with a face full of annoyed impatience that isn't masked well. Dragon's had a range of facial expressions that human's weren't to privy to observe without being carbonized immediately afterwards, but here as a humble member of their unintended audience, Dain watches Cath go from mildly irritated to painfully overstimulated but his Red red doesn't make any effort to remove himself from the object of his exasperation.
+Cath watches Andarna with a face full of annoyed impatience that isn't masked well. Dragons have a range of facial expressions that humans aren't privy to observing without being carbonized immediately afterwards, but here as a humble member of their unintended audience, Dain watches Cath go from mildly irritated to painfully overstimulated but his Red doesn't make any effort to remove himself from the object of his exasperation.
 
-His eyes bump over Andarna's anatomy, of her weaker wing, the way she holds it tight against her body the same way Cath had when his had been injured. She leans into her weaker side whenever she moves her body in the same way an injured person would. Would dragons be willing to lie for examination by human hands, Dain helplessly ponders? To be rehabilitated and possibly strengthened with medicinal practices? Darius flits into his mind; maybe the Mulder's could have a look at Andarna? Surely this something to gain in exhausting all possible options, right? Andarna shouldn't have to suffer; Andarna is kind and gentle the same as his Cath.
+His eyes bump over Andarna's anatomy, over her weaker wing, the way she holds it tight against her body the same way Cath had when his had been injured. She leans into her weaker side whenever she moves her body in the same way an injured person would. Would dragons be willing to lie for examination by human hands, Dain helplessly ponders? To be rehabilitated and possibly strengthened with medicinal practices? Darius flits into his mind; maybe the Mulders could have a look at Andarna? Surely there's something to gain in exhausting all possible options, right? Andarna shouldn't have to suffer; Andarna is kind and gentle the same as his Cath.
 
-His eyes pass over Violet, who watches Cath as curiously as Dain watches Andarna, and then up and against the intermontane plain Cath and Andarna had requested their riders meet them at. It's picturesque, breathtaking even, as if they'd walked right into a reknown artist's oil painting of a grassy basin entrapped by snowcapped mountains. Dain readjusts his flight goggles to hold his curling hair out of his face, and wipes away the sweat the repositioning exposes against his forehead.
+His eyes pass over Violet, who watches Cath as curiously as Dain watches Andarna, and then up and against the intermontane plain Cath and Andarna had requested their riders meet them at. It's picturesque, breathtaking even, as if they'd walked right into a renowned artist's oil painting of a grassy basin entrapped by snowcapped mountains. Dain readjusts his flight goggles to hold his curling hair out of his face, and wipes away the sweat the repositioning exposes against his forehead.
 
-They aren't far from Riorson House, but it would've been at last an hour long walk for Violet had she not ridden whoever's horse had brought her to here. Cath had probably stalled on purpose so that these two could arrive first what with Andarna's awkward flight lines. He'll ask Darius, Dain decides. He's certain the answer is no, but if it means she can fly as perfectly as her peers it's worth asking. 
+They aren't far from Riorson House, but it would've been at least an hour-long walk for Violet had she not ridden whoever's horse had brought her here. Cath had probably stalled on purpose so that these two could arrive first what with Andarna's awkward flight lines. He'll ask Darius, Dain decides. He's certain the answer is no, but if it means she can fly as perfectly as her peers it's worth asking. 
 
 *"Sorrengail would like to know if you'd wish to continue speaking now."*
 
-Gods, Dain lowers himself to sitting against the grass. No, he truthfully doesn't want to but he hadn't exactly been calm enough to digest everything Violet had been telling hin last night. And now Violet wants to talk about the two of them and not just what's been unfolding with the marked ones and Riorson.
+Gods, Dain lowers himself to sitting against the grass. No, he truthfully doesn't want to but he hadn't exactly been calm enough to digest everything Violet had been telling him last night. And now Violet wants to talk about the two of them and not just what's been unfolding with the marked ones and Riorson.
 
 *"If you're staying you have to promise not to freak out. Especially because Andarna is here, you have to be kind."*
 
 Cath's head twists to face his rider at the top of his neck in a way that makes Dain's skin crawl.
 
-*"Not for The Sorrengail?"* the Red drawls, ignoring his Dain's demand, *"Has the fondness of your past relationship finally lost it's glory?"*
+*"Not for The Sorrengail?"* the Red drawls, ignoring his Dain's demand, *"Has the fondness of your past relationship finally lost its glory?"*
 
 Dain looks to his dragon, *"We've both changed. That's all."*
 
 *"And you'd want to know this person who operates outside of all of your ethics?"*
 
-That's a valid point. But... it's not good enough. When Violet betrayed Navarre with Riorson, it was for all of humanity, Navarre included. She'd fought for fliers even with the hellscape Catriona was operating within back when the two women had first met. She kept Halden alive, and continuously advocated for Dain himself even if it had been dismissively. He can't truly gauge her until he has an idea of what's happening in her mind and so he has to sit here and fucking listen. They have to keep talking.
+That's a valid point. But... it's not good enough. When Violet betrayed Navarre with Riorson, it was for all of humanity, Navarre included. She'd fought for fliers even with the hellscape Catriona was operating within back when the two women had first met. She kept Halden alive on the isles, and continuously advocated for Dain himself even if it had been dismissively. He can't truly gauge her until he has an idea of what's happening in her mind and so he has to sit here and fucking listen. They have to keep talking.
 
 Suddenly a sharp whistle sounds as Dain lifts his chin, seeking out Cath's eyes, but Andarna stands between the two of them, her own golden eyes wild and wide and pinned to Dain. He winces as the whistle drags out, covers his ears when it starts to genuinely hurt but Violet doesn't do the same, she doesn't even seem like she hears it. She's still watching Cath.
 
 *"Are you doing that?"* Dain snaps, *"That was awful, could you not?"*
 
-Andarna's tail cracks against the earth, firing dirts and debris between herself and the Red, and Cath's body lowers slowly until he's planted comfortably against the grass. Cath's head turns from Andarna to observe Dain.
+Andarna's tail cracks against the earth, firing dirt and debris between herself and the Red, and Cath's body lowers slowly until he's planted comfortably against the grass. Cath's head turns from Andarna to observe Dain.
 
 *"How could you say that after calling me exceptional?"*
 
@@ -188,7 +236,7 @@ Dain looks at Cath, leaning heavily to the side to spy his Red's face, *"Why do 
 
 *"That was **me,** not Cath."*
 
-For a second, Dain wishes he could pocket his bottom jaw. He's entirely incapable of picking it up off of the floor and though he tries his fucking best to not stare at Andarna, but he fails, miserably. She's phased back to the black her scales usually are, but that indigo hue highly noticeable with the Red of Cath's scales gleaming against hers,
+For a second, Dain wishes he could pocket his bottom jaw. He's entirely incapable of picking it up off of the floor and though he tries his fucking best to not stare at Andarna, he fails, miserably. She's phased back to the black her scales usually are, but that indigo hue highly noticeable with the Red of Cath's scales gleaming against hers,
 
 "Me?" Dain mimics, stupidly, and even more idiotically, points at himself.
 
@@ -206,7 +254,7 @@ Andarna's Scorpiontail twists and wraps around herself until the barbed tip sits
 
 Dain bows, and glances at Cath from the corner of his eyes.
 
-*"Can I ask her questions? I have a question. Am I allowed to ask?"* Curiosity and wonder make him feel soggy with greed, he shakes his head hoping to ward away his excitmemt and ends up launching his flight goggles into the grass, *"How are we even speaking? Is this your magic? What happens when Tairn finds out?"*
+*"Can I ask her questions? I have a question. Am I allowed to ask?"* Curiosity and wonder make him feel soggy with greed, he shakes his head hoping to ward away his excitement and ends up launching his flight goggles into the grass, *"How are we even speaking? Is this your magic? What happens when Tairn finds out?"*
 
 Andarna's head moves to face Cath, *"What's wrong with him?"*
 
@@ -214,7 +262,7 @@ Cath's eyes narrow at Andarna and Dain can practically see his Swordtail's patie
 
 *"Nothing."* then he looks at his rider, *"Stop that."*
 
-Violet doubles over, laughing so hard Andarna peaks over her shoulder at her own rider; Cath takes advantage, *"Does she typically laugh when there's no reason to?"*
+Violet doubles over, laughing so hard Andarna peeks over her shoulder at her own rider; Cath takes advantage, *"Does she typically laugh when there's no reason to?"*
 
 *"Violet,"* the irid snaps, *"Stop that!"*
 
@@ -224,7 +272,7 @@ When Violet doesn't stop Cath sits up a little straighter, no doubt happy his ri
 
 Dain settles a look on Cath, asking for silent permission; Cath grants it with an uninvested flick of his tail.
 
-There's plenty to be considered here, Dain starts at, but the most important would be why. So he asks.
+There's plenty to be considered here, Dain considers, but the most important would be why. So he asks.
 
 *"Why are you speaking with me?"*
 
@@ -232,7 +280,7 @@ Andarna's answer is as hastily given as his question is:
 
 *"I feel you are incapable of letting Violet give her reasons without getting too emotional. Today Cath and I will monitor the discussion to be had."*
 
-Dain's brown eyes lock onto Violet (she's still recovering from her laughing fit), and then to Cath again.
+Dain's brown eyes lock onto Violet who is still recovering from her laughing fit, and then to Cath again.
 
 *"I'm sorry about that, but I'm... really doing my best."*
 
@@ -242,7 +290,7 @@ Cath peers at Violet as she moves closer to Andarna, *"His reactions are warrant
 
 *"This is all unacceptable."* his Red concludes.
 
-Andarna seems to shrink at Cath's statements, but Dain speaks before the irid can, *"Cath——"*
+Andarna seems to shrink at Cath's statements, but Dain speaks before the irid can, *"Cath—"*
 
 *"You be quiet."* Cath snaps, *"Your unconditional empathy has gotten you nowhere, and the same with them."*
 
@@ -253,6 +301,81 @@ Violet's voice rings into the weak pathway Andarna erected for them all to speak
 Dain and Cath listen intently as Violet begins with Andarna's remarks.
 
 Only this time, Cath is the one who is openly distraught.
+
+---
+
+Kaia has taken to speaking to Dain in Tyrrish and Tyrrish only. He hasn't asked her why, or what for, but she seems considerably more comfortable in doing so. He's perfectly capable of accommodating her, and nobody here seems particularly scandalized by his proficiency in Tyrrish. She's also grown more openly affectionate with him, but in a way that reminds him painfully of his mother.
+
+She speaks to him like he's a young child when she gets irritated with him, not to offend, but to correct. Other times she speaks so softly to him that Dain has to hinge downwards to hear her. Kaia's touches come with words of stern encouragement and endearment: fingers carefully combing across his scalp to pull his curls wayward, her smaller hands squeezing his wrist to reinforce a point, a soft caress to his cheek when his focus lapses in conversation. Or, as she does now, rising onto her toes to wrap her arms around his neck in a familiar greeting, only to draw back before he's afforded the opportunity to reciprocate. 
+
+"Everything okay?" Her hazel eyes roam his face with searching urgency. "Are you hurt?"
+
+Dain's chin sways in denial, and he lowers his halfway raised hands, "I'm fine. Just here to check on one of mine; Cianna, a third-year in Fourth Wing. I was told she tweaked her neck badly?"
+
+Kaia's hands clap together, "Oh right, yep, a Rhiannon Matthias had brought her by." She taps her foot and pulls at his uniform cuff to follow. "She's in temporary holds for a cervical radiculopathy, she'll be unfit for duty for an observational period and then limited duty until reassessment. I know the second rotation for Draithus is coming up, and then you all head back to Basgiath, but she might be here for both on the senior medical officer's orders."
+
+Dain's eyes round the corners of forked hallways that they pass by, "Understood, did you happen to already tell Matthias this too?"
+
+"No," Kaia brings them to an opening obscured by a minty blue sheet, "She couldn't stay long enough to wait for the diagnostics after her examination."
+
+The interior of the space past the curtain is large and clean; it smells sterilized and unwelcoming, and there are rows of beds all seperated by opaque curtains dyed the same blue. Behind the fifth on the left is Cianna, smiling after she see Dain.
+
+"How do you look worse than me?" She giggles, stuck where she's been propped up against a tower of feather-filled pillows with a brace around her neck. Kaia laughs too, they must've gotten aquainted if even a small amount.
+
+Dain shrugs, "Just defying my father."
+
+"I support it, the most capable people history has ever known are the ones who outgrow their molds." Cianna grins, "Professor Kaori told me that I'm flame section's section leader now, since Durran is hurt or probably dead wherever."
+
+Dain's eyes narrow; there goes that fucking lie again, casually accepted and enforced in the mind of another cadet, "When'd you hear about that?"
+
+"Few days ago," she winces trying to move, and Kaia gives Cianna a look that makes her shrivel, "General Aetos announced there were some losses before we flew for Aretia."
+
+"Was anything... off?" Dain tepidly requests.
+
+"I keep hearing the upper brass speaking about King Tauri's missing son, the youngest, but he's *been* missing. That also doesn't explain the presence of the King's Company at Basgiath unless he's been smuggled into the infantry unit by his brother or something. Everyone knows King Tauri wouldn't let his surviving sons join the rider's quadrant since Alic was murdered during our first year—"
+
+There's no water here, but he can hear it rushing from ear to ear and back from behind his eyes as Cianna continues talking. 
+
+Oblivion would never be a place for him, not when seeking comfort or safehaven. Not knowing left his palms clammy, his jaw tight, his throat dry. He'd finally been exposed to the underbelly of who Violet had become the last two years of them being only an arms length away from one another at any given moment, yet still it feels as though what he'd been told was only to quell whatever he'd go looking for later.
+
+Is it that he's untrustworthy? She could've simply said Bodhi and Riorson were in Resson, if it were true, it's not like he had anyone to talk to about these things.
+
+But what about King Tauri's vicarious presence within the Citadel?
+
+There's a possiblilty all of it's a front, and if it is...
+
+With his Dad's influence and history in handling things he wants, Dain not knowing was the most safe scenario for all of them. He swallows, but his tongue feels like it's expanded far beyond where it should remain in his mouth.
+
+His father had been the one who calmly allowed Dain to test the his inntinnsic abilities, almost as calmly as he'd broken the news that Mom had left. Alloces Aetos had gauged in just twelve hours the path he'd need to have Dain take in order to keep him alive. But, with his actions over the course of the last two years, Dain wonders if keeping his only son alive was even the goal behind his Dad's advocacy for him. His hand of to Varrish had been completely smooth and familiar, and Varrish's handling of Dain was entirely seamless; from planting the seed of righteousness behind exploiting suspected civilians to dying fliers. If it were just a ploy to have another weapon in his arsenal, doesn't that mean *knowing* makes Dain a waiting poison to those he wants to protect?
+
+His fingers flex and dig into his palms until he feels the prickling of the skin breaking beneath his nails. It would cost General Aetos nothing to have him sit before a truth sayer and subject him to the same—
+
+"There's a study past Pharmacy, it's where Darius and I do most of our required paperwork," A warm hand wraps around his bicep and tugs downwards, yanking him out of his prison, "I'll pour you some tea; it's almost dinner, and Darius is busy in the Fortress's stillroom with Lieutenant Colonel Sorrengail's most recent formularies."
+
+Dain allows himself to be hauled away from Cianna, and once Kaia's sure they're out of earshot she turns back to him with wide hazel eyes and a pinched brow.
+
+"I'm okay."
+
+Kaia tuts at him, "Which is why we're going to have some, because you're fine."
+
+She turns around, slender fingers locked on his wrist while guiding him further into the medical wing and she *talks.* Her voice reverbrates off the stone bricks along the hallway she drags him through and she ignores his awkward stumbling on the occasion that it happens and Dain welcomes the distractions with arms so wide he can feel them straining at the joints.
+
+Pharmacy opens generously into the corridor, a five-meter stretch of unobstructed frontage behind which two other healers man the reception counter. They wave to Kaia in passing, and Dain turns his face away. He knows he's probably not looking okay. He feels even more ashamed that someone recognizes it as quickly as she does, further knowing he's allowing himself to be saved from it.
+
+His father would have him at the throat if he knew his son was a shaking clammy mess in front of some healers, for a second time.
+
+Eventually the hallway banks into an arched opening and Dain's eyes catch on a wall to wall bookshelf that overlooks two heavy, ornate desks with plush chairs and oil lamps for late night work. Kaia releases him at the entrance and breaks left, she begins pulling down two cups from a group of only four and retrieves a box of matches,
+
+"Have a seat, Dain." she lights one and places it under the wick of a glass syphon brewer, "This'll take about five minutes; lucky you there's water in here from this morning."
+
+"That's for coffee." He tells her, confused.
+
+Kaia peers at him from over her shoulder, "And toilets are for shitting."
+
+
+
+
+
 
 ---
 
@@ -394,7 +517,7 @@ Matthias's eyes travel from Violet to Dain with one brow climbing. "Are you sick
 
 "No problem, perfect time to prove myself to you and everyone else. But you *do* experience fatigue?" Matthias jokes. She begins to eat, but her attention remains mostly on Dain. "You've been absent more times this week than all of last year, Dain Aetos."
 
-Dain presses the heels of his hands into his eyes. "Perpetually shielding and just..." He runs his hands through his hair, fingers pulling the curls loose and forcing them back; he needs a haircut. "Constantly processing everything eventually takes it's toll."
+Dain presses the heels of his hands into his eyes. "Perpetually shielding and just..." He runs his hands through his hair, fingers pulling the curls loose and forcing them back; he needs a haircut. "Constantly processing everything eventually takes its toll."
 
 Matthias stops eating. "Everything? Everything what?"
 
@@ -402,7 +525,7 @@ Matthias stops eating. "Everything? Everything what?"
 
 "You need to be careful; burnout doesn't work the same for everyone else as it does inntinnsics." She insists.
 
-Dain winces at her concern apprehension. It feels alien.
+Dain winces at her apparent concern. It feels alien.
 
 Matthias blanches. "You told him?"
 
@@ -422,13 +545,15 @@ Violet takes a deep breath. "Yes." Then she turns back to Dain and stops playing
 
 Violet nods. "From what she told me, just until Tairn is recovered enough."
 
-"He won't tell me anything, if you were wondering."
+"He won't tell me anything, if you were wondering. I've heard from Second Wing that Bodhi and Riorson are being treated in Resson; Cath won't even confirm that."
 
-"She said Cath tells you a good deal more than Tairn would ever tell me."
+Violet gawks, "She said Cath tells you a good deal more than Tairn would ever tell me."
 
-"Cath is partial to me knowing his business. And you didn't tell me this earlier or last night. Why is it coming up now?"
+"Cath is partial to me knowing his business. And you didn't tell me this earlier or last night. Why is it coming up now and why aren't you *denying* anything?"
 
 Her jaw twitches. "I can't just say things in front of Andarna lately. Remember how you got 'grounded' a few days ago by Cath? Tairn gave her explicit instructions pertaining to me, and she won't even tell me what they are. I'm trying to operate within confines that I can't even recognize right now, and most of it is trusting the people around me."
+
+Violet dips her head towards Sloane and gives him a look that he'd only ever seen before their time at Basgiath. She wants him to shut up. About Resson probably, because clearly it's a widely accepted lie and probably one their dragons have spread.
 
 "Bit late for that," Dain snipes, eyes ghosting over Sloane, then back to Violet. "Are you sure you want the association? With me, Cath is generally fine with the other dragons. He's a bit of an outsider in his own way, though."
 
@@ -446,7 +571,7 @@ Dain twitches. "More wardstones and an additional hatching ground? Proof of a se
 
 "All of that is being eclipsed by me thinking I could protect him, Dain. From what I'm gathering." Violet deflates at the admission, her shoulders losing what little rigidity they'd maintained. The cacophony of colors within her irises loses some of its brilliance. He can't imagine the turmoil resting within her heart and hopes he'll never have reason to understand it.
 
-"So then, this morning was meant to get us accustomed to one another and brief Cath directly, because that's what *who* wants, exactly?"
+"So then, earlier today was meant to get us accustomed to one another and brief Cath directly, because that's what *who* wants, exactly?"
 
 Violet shrugs. "I don't *know.* It could've been Sgaeyl. Whatever was decided, I have no recollection of it." She presses her fingers into her forehead. "The only thing Andarna's made abundantly clear is that I'm going to be seeing a lot more of you and Cath. And knowing he fucking hates my guts isn't making this any easier."
 
@@ -462,7 +587,7 @@ Dain deflates. It's always been interesting, he considers, the way life just fuc
 
 "What's going on with Cath and Andarna?" Sloane lilts, eyes wide and blue; beautiful.
 
-Matthias nudges her with her arm, "Nothing pertaining you, Sloane."
+Matthias nudges her with her arm, "Nothing pertaining to you, Sloane."
 
 Sloane looks at Dain as if he might relinquish that information and withers when he looks back to Matthias.
 
@@ -476,12 +601,12 @@ She'd say yes. Dain's sure of it, but the issue is him needing to draft a play-b
 
 "I'm fine with that."
 
-Matthais leans forward to catch his focus, "But?"
+Matthias leans forward to catch his focus, "But?"
 
 "Nothing."
 
 "You hesitated; tell me so that I can help you." she insists, face stoic and perfectly sienna under magelight.
 
-"I can do the write up, and Devera will approve it." Dain begins, leaning back into his chair and spreading his legs wider, "The issue is that all this special attention she's getting from me is going to raise a flag with my father and I don't want to be... the reason she gets hurt."
+"I can do the write-up, and Devera will approve it." Dain begins, leaning back into his chair and spreading his legs wider, "The issue is that all this special attention she's getting from me is going to raise a flag with my father and I don't want to be... the reason she gets hurt."
 
 /;p

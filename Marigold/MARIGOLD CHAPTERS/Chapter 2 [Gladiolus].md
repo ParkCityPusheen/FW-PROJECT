@@ -1036,7 +1036,7 @@ The table that Dain had his breakfast at is still available, missing two chairs 
 
 *"He has grown well."*
 
-Violet is seated with her squad, fitted between Matthias and Imogen, with Ridoc and Sawyer opposite of her. Sloane, *and* Aaric, he lets himself smile a bit, are seated further down the table with third- and first-years, and even some of Second Wing's own novice riders. He looks away in enough time to spy Catriona making her way to his table and battles the groan he wants to spit into the space between them.
+Violet is seated with her squad, fitted between Matthias and Imogen, with Ridoc and Sawyer opposite of her. Sloane, Kai, and Avalynn, he lets himself smile a bit, are seated further down the table with third- and first-years, and even some of Second Wing's own novice riders. He looks away in enough time to spy Catriona making her way to his table and battles the groan he wants to spit into the space between them.
 
 She sits down, occupying the only other chair with a blank face. They sit, eating in painful silence, Catriona slowly and Dain...
 
