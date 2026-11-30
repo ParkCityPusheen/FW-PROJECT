@@ -350,27 +350,71 @@ His father had been the one who calmly allowed Dain to test the his inntinnsic a
 
 His fingers flex and dig into his palms until he feels the prickling of the skin breaking beneath his nails. It would cost General Aetos nothing to have him sit before a truth sayer and subject him to the same—
 
-"There's a study past Pharmacy, it's where Darius and I do most of our required paperwork," A warm hand wraps around his bicep and tugs downwards, yanking him out of his prison, "I'll pour you some tea; it's almost dinner, and Darius is busy in the Fortress's stillroom with Lieutenant Colonel Sorrengail's most recent formularies."
+"The Warden's study is just past Pharmacy, it's where Darius and I do most of our required paperwork," A steady hand wraps around his bicep and tugs downwards, yanking him out of his prison, "I'll pour you some tea. And don't worry about Darius, he's busy in the Fortress's stillroom with Lieutenant Colonel Sorrengail's most recent formularies."
 
 Dain allows himself to be hauled away from Cianna, and once Kaia's sure they're out of earshot she turns back to him with wide hazel eyes and a pinched brow.
 
 "I'm okay."
 
-Kaia tuts at him, "Which is why we're going to have some, because you're fine."
+Kaia tuts at him, "Which is why we're going anyway, because you're fine."
 
-She turns around, slender fingers locked on his wrist while guiding him further into the medical wing and she *talks.* Her voice reverbrates off the stone bricks along the hallway she drags him through and she ignores his awkward stumbling on the occasion that it happens and Dain welcomes the distractions with arms so wide he can feel them straining at the joints.
+She turns around, slender fingers locked on his wrist while guiding him further into the medical wing as she *talks.* Her voice reverbrates off the stone bricks along the hallway she drags him through and she ignores his awkward stumbling on the occasion that it happens and Dain welcomes the distractions with arms so wide he can feel them straining at the joints. Her tone's cadance in Tyrrish replaces the rushing flow of water that had disturbed him earlier; now there's only Kaia's geminated consonants, rounded vowels, and her proudly, obvious brogue that accompanies the legato of her sentences.
 
-Pharmacy opens generously into the corridor, a five-meter stretch of unobstructed frontage behind which two other healers man the reception counter. They wave to Kaia in passing, and Dain turns his face away. He knows he's probably not looking okay. He feels even more ashamed that someone recognizes it as quickly as she does, further knowing he's allowing himself to be saved from it.
+Pharmacy opens generously into the corridor, a five-meter stretch of unobstructed frontage behind which two other healers man the reception counter. They wave to Kaia in passing, and Dain turns his face away. He knows he's probably not looking okay. He's ashamed that someone recognizes it as quickly as she does, and that shame is compounded by the comfort he takes in allowing himself to be saved from it.
 
 His father would have him at the throat if he knew his son was a shaking clammy mess in front of some healers, for a second time.
 
-Eventually the hallway banks into an arched opening and Dain's eyes catch on a wall to wall bookshelf that overlooks two heavy, ornate desks with plush chairs and oil lamps for late night work. Kaia releases him at the entrance and breaks left, she begins pulling down two cups from a group of only four and retrieves a box of matches,
+Eventually the hallway banks into an arched opening and Dain's eyes catch on a wall-to-wall bookshelf that overlooks two heavy ornate desks paired each with a plush armchair. Kaia releases him at the entrance and breaks left, she begins pulling down two mugs from a group of only four. Above her is the Mulder family crest and a framed achievement medal, and Dain wonders if it's Ruehn's or Darius's.
 
-"Have a seat, Dain." she lights one and places it under the wick of a glass syphon brewer, "This'll take about five minutes; lucky you there's water in here from this morning."
+"Have a seat, Dain." she has a box of mathces, lights one, and then places it under the wick of a glass syphon brewer, "This'll take about five minutes; lucky you there's water in here from this morning."
 
 "That's for coffee." He tells her, confused.
 
 Kaia peers at him from over her shoulder, "And toilets are for shitting."
+
+There's a thick, fabric upholstered sofa just after the two desks, and Dain walks along the backside of it feeling the velevt against his hand as he rounds it. It fights against his skin, pulling rough and leaving evidence of his actions, "You're not shaking anymore." Kaia says, moving about somewhere behind him, "Do you normally lock up like that?"
+
+The scent of coffee blooms into the office air, mixing with the smells of drying herbs neatly tied in bundles, and parchment stacked in intentionally seperated piles. There's a drawer system, not even a quarter the size of the one he's seen in Ri's house, but along the front is his handwriting. Dain eyes a glass container halfway full of dark green ink, and the worn quill atop of it. Everything in the study is used and of honest quality. There's heritage in the furniture here, and the space is wonderfully lived-in.
+
+"No," honesty finds him easily, he twists to watch Kaia drawing a curtain across the study entrance, "Just recently I think."
+
+She moves slowly with the poured coffee, only handing him his after setting hers on low tea-table ahead of them, "So this is all it takes to tame a wingleader? Notoriously lethal but will surrender to a plebian's orders and some freshley brewed black?"
+
+Dain hums low in his throat.
+
+"I like my coffee with milk."
+
+Kaia smiles at him so warmly it supersedes the coffee's heat traveling down his throat to his stomach. He's blushing, he knows it. Why's she being so damned nice? It's easier when people are mean.
+
+"I'll do good to remember that."
+
+She toes off her shoes and straightens them beneath the tea table before swinging her legs up and over the side of the couch and into Dain's lap. He looks at her, confused, until she shimmies downwards and into nothing, setting her mug against her thighs and tracing its rim with her thumbs.
+
+The weight of her calves across his thighs becomes comfortable surprisingly quickly. He accommodates her legs with a hand across her shins and allows himself to slouch into the upholstery. Kaia doesn't seem particularly interested in conversation, nor does she appear dissatisfied with the absence of it.
+
+They finish their respective coffees in silence, and Dain finds himself disproportionately pleased with how little effort it seems to take to keep her company. He's in considerably better spirits for reasons he can't quite conceptualize.
+
+His thumb sweeps idly along the ridge of her tibia while his other hand cradles his empty mug over the arm of the sofa he's tucked himself into.
+
+He considers how remarkably different this room feels from any other he's occupied in the last six months when Kaia finally ruptures the silence, "What are you thinking about that's making you so vulnerable."
+
+He sets his empty mug on the tea table and drops his chin again, looking through his lashes at Kaia, "Everything," he admits, "Anything."
+
+Her mug is brought to her lips, then setting if back down and tugging at the front of her robes. She watches him, lazily almost, with her arm pressed against the backside of the couch,
+
+"Who do you talk to about those things that make you like that?"
+
+Dain opens his mouth. Closes it, and just looks at her.
+
+He doesn't talk to anyone.
+
+"Cath?"
+
+Dain shakes his head.
+
+"Huh," Kaia speculates, "Figured he would be all over you."
+
+The rider glances upwards at the cieling, "He probably would like to be but we have a horribly comprimised relationship with our bond."
 
 
 
