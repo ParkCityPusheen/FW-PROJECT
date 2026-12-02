@@ -1,4 +1,5 @@
 # A GUIDE TO SLOANE MAIRI
+
 ### Character Development Reference | Marigold
 
 **Purpose:** To establish Sloane Mairi as an independent, fully realized character whose identity, motivations, values, and development exist beyond her relationship with Dain Aetos.
@@ -47,6 +48,7 @@ Her gentleness is not a separate personality that replaces her assertiveness. Bo
 Sloane enjoys activities that allow her to contribute, create, and exercise practical skills.
 
 **Established interests:**
+
 - Volunteer work, particularly helping people who cannot help themselves.
 - Cooking and baking.
 - Needlework, including knitting and stitching.
@@ -335,6 +337,7 @@ Their relationship needs opportunities for each to discover the other's ordinary
 Not every encounter should revolve around Liam, training, siphoning, guilt, or forgiveness.
 
 Ordinary interactions can establish:
+
 - Shared humor and conversational compatibility.
 - Each character's habits and preferences.
 - The distinction between attraction and genuine enjoyment of one another's company.
@@ -388,4 +391,11 @@ She wants a life in which she can contribute to the world without being required
 
 **She does not need to become more like Liam, more like Dain, or more like the rider Basgiath expects her to be.**
 
-Her development should allow her to become more fully herself.
+Her development should allow her to become more fully herself.  
+  
+  
+____________for me only  
+  
+in the coming chapters king tauri will close tyrrish borders on an dexecutive order and dain and sloane will be there to witness the uproar in which the townsfolk are scrambling to get into aretia, a family is almost seperated and some navarrian guards are being unecessarily rough with a young woman and her kids, Sloane argues and fights and panics and is eventually kicked back, Dain decides he's seen enough and challenges the guard, pulling out his runed polarm and cutting through STONE with it, he carefully allows the entire family through.  
+  
+also gets called a SIGNET-LESS bastard.
