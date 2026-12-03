@@ -802,3 +802,80 @@ Sloane nods stiffly, "Good." she sniffs and places her fork down, "Thoirt told m
 
 "Ah, no pressure, huh?" Dain laughs, "I've got you."
 
+"Could you do me a favor?" She unfolds her arms and set her hands in her lap, "Article Four, Section Two. What is it?"
+
+Article Four, Section Two. Cadet discipline falls to their chain of command before being brought to cadre. He recalls it in his mind then says it out loud, subconciously coming to a rigid angle in his seat out of habit.
+
+"And Article Four, Section Two, Addendum E, Clause One?"
+
+Her eyes have gone so blue they're *white* and unblinking while she razes past Dain's skin and to his soul with a glacial stare. He'll have frostbite from it through all the next lives he lives.
+
+"Article Four, Section Two, Addendum E," his throat clicks, and he rubs at his beard, "The employment of a signet classified confidential is permissible only in the execution of assigned duties or under the express authorization of the wielder's chain of command. Employment otherwise shall constitute a breach of military confidentiality."
+
+Slowly, Sloane speaks again, "And Article Four, Section Two, Addendum E, Clause Two?"
+
+"Why?" Dain prods, careful with his tone again, "Are you trying to tell me something?"
+
+She closes her eyes and Dain paints the sight of her porcelain features directly into his memory before she can open them. She places both palms on the table at either side of her half eaten plate and sinks sapphire hooks into his sienna stare, "I just can't seem to remember Article Four, Section Two, Addendum E, Clause Two"
+
+"Article Four, Section Two, Addendum E, Clause Two: Disciplinary proceedings concerning the unauthorized employment of a confidential signet shall fall exclusively to the wielder's commanding authority. Punishment, up to and including execution, may be administered at the discretion of said authority without quorum, public hearing, or disclosure of the proceedings."
+
+The words leave heavy as dragons and stronger than diamonds, and once they've slipped past Dain's teeth they turn to sandy grit against his gums. He doesn't speak again, but Sloane does.
+
+"You formally accepted the indiviual development program and agreed to pioneer my progress and are galivanting your signet as if losing you wouldn't be detrimental to my success." She lifts her hand in a graceful wave and points a slim finger at him, "By no means am I saying that I can't do it without you, because I certainly could. But you have the knowledge and experience and methodology that *garuntees* my success, so long as you're there to coach it into me."
+
+Her forearms rest against the table, and her hands stack over each other while sky blue eyes dismantle him.
+
+"You being so desperate to compromise this newfound freedom you have by playing with your life is just wild to me considering you stopped me from giving my own."
+
+"That's not my intention." he squeaks as the shame trickles in.
+
+"You're intentions don't fucking matter when you're dead, do they?" a rush of air escapes her nose, "Nothing matters if you die. Everything you've realized, anything that means something to you, they don't matter when you die. Nothing does."
+
+He dodges her, face pointing towards the entrance of the Mess Hall, "I don't know how to stop feeling like this."
+
+"That's fine." Sloane mutters, tucking her wavy hair behind her ears, "We can just find out together."
+
+His skin pebbles at the comfort that blossoms between them. They mirror the other, relaxed, drained nearly, but hopeful. Dain recognizes there's a missing familiarity, but newly a trialed ease in conversation that they hadn't experienced before. He let's himself look at her again and is captured behind the glass casing over sapphire spheres yet again, still burning him at his melting point but in an attempt to cauterize a wound that she hadn't even known was there. His leg shakes beneath their table while he swims around in his mind for the right words. Praying he might be able to keep her here and suspended in this calmness.
+
+"I'm sorry," he lolls out, head dropping and all of his curls going with it, "For making you feel like you needed to check me like that." He feels his brows scrunch, "And I appreciate you for it."
+
+Sloane scoffs, but it's nothing malicious; he looks up and finds his ocean eyes the most lucid he's ever observed them, "Same to you. I was a mess during Threshing and... I'm doing a lot better since Thiort found me."
+
+"Good, I'm really happy to hear that." Dain grins wide, so much that he his cheeks ache, "Truly."
+
+"You went and saw Jasper, Cianna or whatever, right? Was she okay?" Sloane asks suddenly, cheeks going rosey.
+
+Dain tuts, "She was fine," he rolls his eyes and crosses his arms over his chest this time, "She was yapping a whole lot for someone who allegedly almost had their neck snapped clean off. She's always been a roughian though; her appearance just camoflougaes the reality of it."
+
+Sloane snorts, and smirks, biting her full lower lip, "My dad used to tell us that if we were gonna be dumb then we'd better be tough. She must've not got that memo talking all that shit before our match."
+
+Dain freezes entirely, jaw anchoring into the table, "*You* beat Cianna?"
+
+"What about it, you think I'll go easy on her just because she's your friend?"
+
+"Mairi, you've lost nearly *every* challenge you've had this year." by technicality too since Violet tampered with one and himself all the others, but he doesn't add that bit for sake of retaining his own life. He's happy his comment doesn't blow up in his face, because technically, again, she has won them, but by the Gods graces. Still, her peers recognized the illigetimacy of it: Sloane couldn't fight for a single shit.
+
+"So what? I won that one." She preens, eyelashes fluttering.
+
+"That's fucking great, you're already doing amazing! I'm so proud of you right now." Dain croons; he can't help it either. She's fucking adorable sitting there showboating because she beat a senior riders shit into the mat. Dain's sure his happiness means nothing to her, but by now despite all of her grumbling, even the tips of her ears are red.
+
+Sloane coughs and covers her face a bit, "Stop smiling like that you're embarrassing me."
+
+"How'd you get the upperhand? Cianna is excellent at grappling, she's been a regular sparring partner of mine since my first year."
+
+"Really?" Sloane fails to restrain a teeth-revealing grin, "But have you *met* Imogen Cardulo?"
+
+Dain smacks the table playfully, "Of course, she's the only challlenge I've lost. She scares me."
+
+"You've only lost one challenge the last three years?"
+
+"Mhmm," he leans back in his chair, "That's right; impressive, I know."
+
+Sloane sqwaks, cringing openly and gagging dramatically, "I regret continuing this conversation."
+
+"I don't." Dain confesses, "Want to head to bed?"
+
+She looks at him, and for a moment he feels the tug of lonliness pulling him up to the fifth floor before Sloane finally answers.
+
+"Nah," she yawns, "Tell me what your plans are for us tomorrow."
