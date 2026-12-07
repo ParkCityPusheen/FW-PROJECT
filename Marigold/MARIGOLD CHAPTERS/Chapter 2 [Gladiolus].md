@@ -262,11 +262,11 @@ There's a neutral murmuring happening around them, Dain simply speaks over it, l
 
 He waits for the collective groan, and there it is. Dain smiles empathetically and unrolls the scroll, scrutinizing each word and then summarizing it for their Wings
 
-"Assignments will rotate throughout the week. You're still responsible for meeting your instructional requirements, so if there's a conflict, tell your Section Leader before it becomes my problem. I'd prefer not to spend the next two weeks correcting preventable mistakes." He takes a second to think, then decides, "Claw Section, Squad One, and Tail Section, Squad Two, you're assigned to Draithus. Report to the veteran riders in the courtyard for your directives."
+"Assignments will rotate throughout the week. One squad from each Wing per rotation. You're still responsible for meeting your instructional requirements, so if there's a conflict, tell your Section Leader before it becomes my problem. I'd prefer not to spend the next two weeks correcting preventable mistakes." He takes a second to think, then decides, "Claw Section, Squad One, you're Fourth's for Draithus. Report to the veteran riders in the courtyard for your directives."
+
+Jareth follows immediately with a squad from Second Wing.
 
 Dain watches those squads file out.
-
-Likewise, Jareth duplicates his assignments.
 
 "The rest of you are on the instructional schedule. Today's instruction begins with flight maneuvers, right here in the valley. Standby for whoever comes in."
 

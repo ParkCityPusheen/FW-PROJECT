@@ -610,7 +610,7 @@ Dain looks away from Darius at the interruption. Three figures in rider black ha
 
 Dain's face flushes again. "She's greedy."
 
-"You're our only magical friend," the healer teases. "Stop by medical sometime, okay? I keep forgetting, but my dad left me with something for you as thanks for transport."
+"You're our only magical friend," the healer teases. "Stop by medical sometime, okay? I keep forgetting, but my dad left me with another something for you as thanks for transport."
 
 "Alright..." Dain smiles back. "Thanks, Ri."
 

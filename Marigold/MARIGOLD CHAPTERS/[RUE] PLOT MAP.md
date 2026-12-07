@@ -127,7 +127,7 @@ Sloane's responsibilities during Dain's absence
 
 Cath's motivations for discussing his den
 
-Four-squad structure and responsibilities
+Two-squad structure and responsibilities (one squad per wing)
 
 Sloane's interactions with Thoirt
 
@@ -159,11 +159,11 @@ The chapter will establish the logistical expectations of the Draithus assignmen
 
 Dain and Rhiannon discuss the distribution of responsibilities before leaving for Draithus. The conversation establishes the reader's expectations without requiring extensive logistical exposition upon arrival.
 
-- Four squads will accompany the assignment: two under Dain's wing and two under Tyvon's.
-- Sawyer and Bragen have already been briefed on their respective responsibilities.
+- Each Draithus rotation sends one squad from each wing: one from Fourth under Dain, one from Second under Tyvon.
+- For this rotation, Iron Squad is Fourth Wing's contribution; Sawyer and Bragen have already been briefed on their respective responsibilities.
 - Rhiannon and Dain establish the order of operations for setting up camp.
 - Eleni will remain at Basgiath.
-- Tyvon will oversee Second Wing's participating squads.
+- Tyvon will oversee Second Wing's single participating squad.
 - Dain is unaware of the specific arrangements Tyvon has made with his cadets, but trusts his ability to manage them independently.
 
 The conversation should feel like routine coordination between experienced cadet officers rather than Dain explaining procedures to Rhiannon.
@@ -181,7 +181,7 @@ Provisional encampment layout, not to scale. Tent placement is illustrative rath
 | Records and dispatch           | Evacuation manifests, personnel accountability, reports and correspondence. |
 | Professors' quarters           | Separate accommodations for the two accompanying female professors.         |
 | Dain's quarters                | A relatively large private pavilion.                                        |
-| Four squad quarters            | Newly erected sleeping accommodations for incoming cadets.                  |
+| Two squad quarters             | Newly erected sleeping accommodations for the two incoming squads.          |
 | Storage lean-to                | Equipment, provisions and general supplies.                                 |
 
 ## **3. Order of operations upon arrival**
