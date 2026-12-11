@@ -56,7 +56,7 @@ He's lost for words and frozen in place while watching Imogen police Sloane in a
 
 *"You need more allies."*
 
-Dain's focus bounces to Cath; his dragon regards him with lazy marigold eyes and the rider looks back over at the two marked ones.
+Cath's voice pulls his focus and his dragon regards him with lazy marigold eyes and the rider looks back over at the two marked ones.
 
 *"For what?"*
 
