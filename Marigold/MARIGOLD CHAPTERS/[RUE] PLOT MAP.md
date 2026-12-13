@@ -6,14 +6,14 @@
 
 ACT I · OBSERVATION & TRUST
 
-| SCENE 01 · Riorson House, morning |
-| --- |
-| **Watching the wing** |
-| • Dain observes Sloane amongst her peers. |
-| • Discusses her development with Rhiannon. |
-| • Establishes responsibilities Sloane will assume in Dain's absence. |
-| • Observe residual aggression, independence and confidence. |
-| Focus: Sloane's character outside personalized training. |
+| SCENE 01 · Riorson House, morning                                      |
+| ---------------------------------------------------------------------- |
+| **Watching the wing**                                                  |
+| • Dain observes Sloane amongst her peers.                              |
+| • Discusses her development with Rhiannon.                             |
+| • Establishes responsibilities Matthias will assume in Dain's absence. |
+| • Observe residual aggression, independence and confidence.            |
+| Focus: Sloane's character outside personalized training.               |
 
 | SCENE 02 · Departure from Aretia |
 | --- |
@@ -143,14 +143,14 @@ What Sloane overhears at the estuary
 
 Bonfire dialogue and social dynamics
 
-&#x20;Copy plotting checklist
+ Copy plotting checklist
 
 I've divided your outline into eight scenes and four thematic acts for organizational purposes, rather than committing you to particular scene breaks. I've also deliberately left Sloane's signet development and interactions with Thoirt unassigned until we decide where they'll fit organically.
 
 No additional events have been established.
 
-
 --> first scene with rhiannon and planning for draithus arrival
+
 # **Marigold — Draithus Encampment Planning**
 
 The chapter will establish the logistical expectations of the Draithus assignment before departure, allowing the cadets to hit the ground running upon arrival. The encampment itself will serve as a practical leadership exercise while providing Dain opportunities to observe interpersonal dynamics outside the structured environment of Basgiath.
