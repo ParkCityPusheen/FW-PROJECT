@@ -106,7 +106,7 @@ Dain sucks his teeth, "And what even are the Aretian additional assigned duties?
 
 Matthias tracks his gaze, "Well you've figured it out for me even after we've returned to campus."
 
-"Should be easy to stay ahead then?" Matthias nods and they both look back to Sloane; she waves to Dain and he clears his throat before waving back.
+"Should be easy to stay ahead then?" Matthias nods and they both look back to Sloane; she waves to Dain and he clears his throat before waving back whilst ignoring the weird feeling in his chest.
 
 "Looks like you two really will be fine."
 
@@ -255,3 +255,9 @@ Cath's jaw drops open and smoke billows ahead of Dain, he covers his face as the
 *"Oh, I am very much aware Dain Aetos."*
 
 ---
+
+The drift lands first, chiseling away from the flight formation in groups of two. Dain surveys the land below as the fliers bound away from their gryphons, moving swiftly and safetly for the next as their own departs back towards the clouds.
+
+The triage is still setup from the last group, and there are officers scattered about, both Navarrian and Krovlan, some have civilians closely in tow, while the others watch the incoming riot combination with curiosity painted against their faces. He can make out the tents around them, namely the first that yanks his attention at the southmost base of the camp. It has red flag against it's canvas top with ample space, cleary meant for the highest ranking, next to it is a similar tent, but of lesser granduer, if you can even describe it that way, what with the trodden pathwyas all around them. The latter of the two is likely meant for himself and Tyvon.
+
+Just 
