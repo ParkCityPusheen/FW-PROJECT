@@ -480,9 +480,7 @@ Dain scoots back a bit, "Stationery."
 
 "Yes. I'm extremely particular about it. And I--"
 
-*Had* a very nice collection of pens that he was finally able to use, but...
-
-"Pens and paper." He repeats, defeated.
+*Had* a very nice collection of pens that he was finally able to use, but... "Pens and paper." He repeats, defeated.
 
 Tyvon sniffs the air, both men scent fish and goat, finally cooked, "That's so... on-brand for you."
 
