@@ -489,3 +489,77 @@ Dain grimaces, "It's not exciting, like plants."
 "Plants can be exciting."
 
 "Case and point." Dain teases.
+
+Tyvon's body language shifts, microadjustments that Dain percieves just barely in the heat of the moment enough that he gives Tyvon an unknowing face; smooth and questioning,
+
+"Someone's coming." He points to a small mushroom breached through the dirt-sprinkled boards of their makeshift flooring, then another, small, unsuspecting and irrelevant, "Watchman's Buttons." He tells, face glowing bright, "The mycelium of these guys grows only in square shaped networks. I can track vibrations of anything moving on the ground with them, and someone just left the southernmost edge of our camp; I'm guessing you're food is being brought to you?"
+
+"Not because I requested it." Dain clarifies, "But probably."
+
+Tyvon points to the entrance, tilting his head in synch when seconds later an uninflected voice, absent of its characteristic edge, floats past the canvas flaps,
+
+"Sirs?"
+
+Tyvon squints, "Is that Mairi?" He mouths at Dain.
+
+"Mairi." Dain responds just as cooly, "You can come in."
+
+He and Tyvon shift, instinctively adjust to compensate for another when Sloan'e ducks in and past the fabric threshold. Her eyes look navy blue against the dying sunlight outside their tent and she glances at Tyvon once before binding Dain with a stoic gaze, "Brought you guys some food, as requested."
+
+"We appreciate that sincerely, thank you." Tyvon stands to take the tray from her and looks puzzled for a moment at the three metal tins, then jerks his chin to Sloane, "You can eat in here too if you want?" He glances at Dain and then lifts a shoulder, "She's under instruction for the deployment status, right?"
+
+"Right." Dain looks around and begins to stand to offer Sloane his seat. He mirrors Tyvon's perplexed glance when the other third bends over to place a single finger against the earth through the boards,
+
+"Making another seat." He declares plainly.
+
+Dain and Sloane watch as this brown roots twist around each other in measured directions until a perfectly acceptable high-backed chair is erected to the right of the tent entrance, just a few feet from the foot of Dain's sleeping roll and his pack of personal effects. Leave begin to unfurl from the roots against the seat, padding it sparingly and Sloane lets a shot of impressed air out of her nose.
+
+"There you go Dain." Tyvon offers, giddy at Sloane's impressed look, "Mairi, I'll stay on the desk," he grabs the wobbling chair and drags it back until it's equidistant of Dain and Tyvon's seat of choice,
+
+"How was the flight?" The agrarian asks Sloane.
+
+She takes her tin and produces a fork from her uniform calf pocket, "It was fine. Mostly just disappointed that I'm not allowed to sleep on long flights like someone we know." Her blue eyes pin Dain tellingly, then she smirks before pressing her fork into her fish.
+
+Tyvon's head bobs in disbelief, "Can't believe Cath let's you do that."
+
+Dain peels the cover of his tin back, revealing goat *and* fish; suddenly he's hungry enough to eat both.
+
+"He told me to rest, so I did." Dain mutters, "He'd just complain about me not sleeping at night for the full flight if I didn't. And I'd rather not be lectured about things outside of my control."
+
+"Then why not just sleep. Y'know? Just close your eyes and sleep at night."
+
+Dain bends his neck enough that he can glare at Tyvon, "I would never think to fucking do that Tyvon, thanks."
+
+Tyvon snickers through a moutful of fish, but he swallows and presses his tongue around the inside of his mouth before he finishes speaking, "Works for me man."
+
+"You haven't been sleeping?" Sloane asks innocently, without looking at Dain.
+
+He pushes the goat around, "I'm being asked to persist through a bunch of decisions I'm not making for myself. It's just stressing me out. I normally don't sleep very well when I'm overwhelmed."
+
+"You slept just fine on Cath's back." Sloane challenges. Her face is still easy and free of malice when he looks over at her, "Do you prefer risking a fall at elevated heights, versus, say: *your bed?"*
+
+"No..." Softly, he adds, "It's easier to sleep where you feel safe. With someone you feel safe with I guess. There's nothing complicated about it. And if he lets me and doesn't mind then that's all that I need to consider."
+
+Tyvon snorts, "Geall just told me to not ever expect that luxury."
+
+"Thoirt says only if necessary." Sloane adds, looking a bit peeved.
+
+*"I consult no one."* Cath declares.
+
+"So what's your additional training looking like, Mairi?"
+
+Sloane exhales deeply through her mouth then looks up at Tyvon, "Forcing him to burnout while you grow a forest around the encampment."
+
+Tyvon's face snaps to Dain's, absolutetly horrified.
+
+Dain gives Sloane a look, "What? You never said how long he'd have to keep up at it." she croons, shrugging.
+
+"It's very obviously implied." Dain hisses, "Explain it correctly."
+
+Sloane whips her hands outward, irritated, "Do you have any idea how much power Aetos has? He could probably supply a dragon himself with enough for at least a whole two days."
+
+"Very severely exagerated." Dain grinds out, and Tyvon quips back immediately,
+
+"But you can't say you can't until you prove that you in fact, cannot. Right?"
+
+Dain looks at them both, "
