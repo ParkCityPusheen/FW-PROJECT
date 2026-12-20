@@ -172,11 +172,11 @@ Dain squeezes his thighs against Cath, *"Does it not make a difference for only 
 
 *"You have been tasked by the Empyrean and will do as commanded, as per your Codex."*
 
-*"Heard."* his hands twitch against the pommels, *"What exactly are my orders?"*
+*"Heard."* his hands twitch against the pommels, *"So what exactly are my orders then?"*
 
 Cath's head turns enough to glare at Dain over his ruby shoulder, *"To obey mine."*
 
-Dain's shoulders droop, *"Seriously? Can I have a crumb of direction please. Didn't you say you trust me?"*
+*"Seriously? Can I have a crumb of direction please. Didn't you say you trust me?"*
 
 *"I do,"* Cath turns forward again, riding the updrift, *"But you get excited too easily."*
 
@@ -188,15 +188,13 @@ Dain's brows pinch and his mouth twists downwards, *"I do not."*
 
 *"I would like to agree."*
 
-Dain pats the same spot he smacked, *"Then maybe you could test me? Trust me even. Because you want to."*
-
-Cath sighs heavily and a Green Clubtail beneath them growls.
+*"Then maybe you could test me? Trust me even. Because you want to."*
 
 *"I do."*
 
-*"...Then what am I doing?"*
+*"...Then what am I actually doing?"*
 
-*"Relocating my den from the Vale to the Aretian Fortress."*
+*"Relocating my den from the Vale to the Aretian caves."*
 
 Dain's entire body tingles.
 
@@ -324,7 +322,9 @@ Dain's hand slips from the pages of the records log and he turns to face the tri
 
 Her lip twitches upwards, "They're fucking around."
 
-Henrick is attempting to corral his peers, which means it's not entirely fair for the two of them to stand back and include him in the lack of progression regarding their duties. But, the fact that he makes no progress, especially as a newly selected squad leader doesn't exactly speak well to his budding repertoire. Dain peers at Sloane from the corner of his eye, waiting for any sort of reply.
+Sawyer is attempting to corral his peers, which means it's not entirely fair for the two of them to stand back and include him in the lack of progression regarding their duties. But, the fact that he makes no progress, especially as a newly selected squad leader doesn't exactly speak well to his budding repertoire. Dain peers at Sloane from the corner of his eye, waiting for any sort of reply. He scents smoke suddenly, the kind from arsonry, mixed due to the coagulation of different types of matter burning all at once. He glimpses right, towards the city, tracing fumes that billows upwards.
+
+Odd.
 
 "What exactly are our orders upon landing?"
 
@@ -482,7 +482,7 @@ A void stretches between the two of them, absorbing their worry, their suspicion
 
 "What do we even do? It's not like talking about this does anything, and we can't fly off into the sunset to go rescue them or something." He turns back, and nearly knees Dain in the chin, "Tell me what we should do."
 
-Dain's head begins to shake, and thinks of Kaia again.
+Dain's head begins to shake, and he thinks of Kaia again.
 
 "You need to figure out what *you* want before you can help anyone." Dain pushes Tyvon's knees back to the side, "It's the hardest part."
 
@@ -510,7 +510,7 @@ Fucking Second Wing. Dain cringes. They were entirely molded by his father at a 
 
 "Just you man," Tyvon grins, "You and I have an allegiance, maybe even a secret. Now we're officially friends and I can rub it in Eleni's stupid face when we get Riorson back. I'll help you help Sorrengail too; she's been gone lately too, can't even begin to wonder what the fuck is happening at her level."
 
-Dain presses his teeth into his lip and his spine molds to the chairback "High order for two cadets."
+Dain presses his teeth into his lip and his spine molds to the chairback. "High order for two cadets."
 
 "If Violet Sorrengail and Xaden Riorson can change the trajectory of an entire kingdom, who's to say Dain Aetos and Tyvon Varen can't too? We can be just as useful, even without the calamity level signets."
 
@@ -556,7 +556,7 @@ He and Tyvon shift, instinctively adjust to compensate for another when Sloane d
 
 "We appreciate that sincerely, thank you." Tyvon stands to take the tray from her and looks puzzled for a moment at the three metal tins, then jerks his chin to Sloane, "You can eat in here too if you want?" He glances at Dain and then lifts a shoulder, "She's under instruction for the deployment status, right?"
 
-"Right." Dain looks around and begins to stand to offer Sloane his seat. He mirrors Tyvon's perplexed glance when the other third bends over to place a single finger against the earth through the boards,
+"Right." Dain looks around and begins to stand to offer Sloane his seat. He mirrors Tyvon's perplexed glance when the other third-year bends over to place a single finger against the earth through the boards,
 
 "Making another seat." He declares plainly.
 
@@ -698,13 +698,13 @@ Dain almost chuckles at Tyvon's horribly smothered excitement.
 
 Sloane and Tyvon whip around to glare at him, "Maybe the Navarrian cadets." Sloane hisses back, eyes glacial blue.
 
-"Took the words right out of my mouth, Mairi." Tyvon guffaws, then turns back to provide cover for the next tent before moving to the latrines, Sloane and the other's sleeping quarters, and finally, the uncovered clearing just a dozen meters past the bottom of Medaro Pass.
+"Took the words right out of my mouth, Mairi." Tyvon guffaws, then turns back to provide cover for the next tent before moving to the latrines, Sloane and the others' sleeping quarters, and finally, the uncovered clearing just a dozen meters past the bottom of Medaro Pass.
 
-"Let's push it here." Tyvon states nervously while taking mental measurments of the perimeter he needs to cover, "I've never attempted anything at this scale, and I want it to look nice too."
+"Let's push it here." Tyvon states nervously while taking mental measurements of the perimeter he needs to cover, "I've never attempted anything at this scale, and I want it to look nice too."
 
 Sloane drops a shoulder, "Do you think you'll tire out from it?"
 
-"Probably," he glances back at Dain, and gives Sloane the smae expectant gesture, "But you guys got me right?"
+"Probably," he glances back at Dain, and gives Sloane the same expectant gesture, "But you guys got me right?"
 
 "Right." She sucks down a breath that makes her shoulder lift up, "Do you want me to keep you a persistent supply from the start, or after you've started hitting the bottom of your own supply of magic?"
 
@@ -712,7 +712,7 @@ Overhead Tyvon's dragon snarls, flying with the taloned-tipped edge of his left 
 
 *"Should I be concerned?"* Dain pesters Cath, probing at him in their bond while Tyvon and Sloane continue discussing procedure, *"I don't want to get scorched."*
 
-Cath's allows his sinister laugh to soak in their pathway, *"With Thoirt's stumbling treasure so close?"* Dain searches the skies for Cath, but he doesn't see him. He feels a bit further away than Dain would like him, *"His life would sooner end than yours."*
+Cath allows his sinister laugh to soak in their pathway, *"With Thoirt's stumbling treasure so close?"* Dain searches the skies for Cath, but he doesn't see him. He feels a bit further away than Dain would like him, *"His life would sooner end than yours."*
 
 "Aetos?"
 
@@ -722,17 +722,17 @@ She lifts her brows and cranes her neck forward expectantly, "Come here."
 
 Dain pedals over and she pulls him close, stepping just behind Tyvon.
 
-"We're going to let Varen do what he needs." She waits to speak until Tyvon removes his flight jacket and uniform top, leaving him exposed in just a dark green, flowing tunic. The other third-year glances up at the sky, but saying nothing.
+"We're going to let Varen do what he needs." She waits to speak until Tyvon removes his flight jacket and uniform top, leaving him exposed in just a dark green, flowing tunic. The other third-year glances up at the sky, but says nothing.
 
-Sloane yanks on Dain's uniform top and her explanation perists at their eye contact.
+Sloane yanks on Dain's uniform top and her explanation persists at their eye contact.
 
 "Once I feel that he's near where Lieutenant Colonel Sorrengail was I'll start transferring your magic to him."
 
-Sheepishly, Tyvon tucks his mignight curls behind his ears, "And this works? Your signet? Obviously it does, but you know, like it actually works? I won't burn out if I push that far?"
+Sheepishly, Tyvon tucks his midnight curls behind his ears, "And this works? Your signet? Obviously it does, but you know, like it actually works? I won't burn out if I push that far?"
 
-"It works. Trust me." Sloane's face shatters into a grimace, then she squints at Tyvon, "You sure you want to push till your at your edge?"
+"It works. Trust me." Sloane's face shatters into a grimace, then she squints at Tyvon, "You sure you want to push till you're at your edge?"
 
-"Yes, absolutely," Tyvon makes one had a fist and drops it into the palm of his other, "I've never had a reason to, and right now, if Dain has as much magic as you claim, I can do it at little to no cost."
+"Yes, absolutely," Tyvon makes one hand a fist and drops it into the palm of his other, "I've never had a reason to, and right now, if Dain has as much magic as you claim, I can do it at little to no cost."
 
 Sloane sighs again, "Copy."
 
@@ -750,13 +750,13 @@ Sloane mirrors Tyvon's grin this time, "Get to growing then, Varen. I'd hate to 
 
 ---
 
-Sloane asks Tyvon to pull the sleeves of his tunic up past his elbow when she notices a sheen of sweat covering his face and neck. He does, pulling his hands from where they're outstretched ahead of himself, weaving the intertwining roots of a pavillion the size of a small house. The gryphons have taken to it, about six or seven fitting inbetween the horses and wagons in neat rows. Tyvon's magic persists even as his fingers shakily roll his sleeves. Sloane reaches out and grips his wrist, then turns to Dain.
+Sloane asks Tyvon to pull the sleeves of his tunic up past his elbow when she notices a sheen of sweat covering his face and neck. He does, pulling his hands from where they're outstretched ahead of himself, weaving the intertwining roots of a pavilion the size of a small house. The gryphons have taken to it, about six or seven fitting in between the horses and wagons in neat rows. Tyvon's magic persists even as his fingers shakily roll his sleeves. Sloane reaches out and grips his wrist, then turns to Dain.
 
-"I can definitely tell how much a person has left before what I *think* would be their last bit of magic." She let's go of Tyvon's wrist.
+"I can definitely tell how much a person has left before what I *think* would be their last bit of magic." She lets go of Tyvon's wrist.
 
 "I can gauge it internally in how they feel when I touch them."
 
-Dain reaches into his throuser pocket, plucking it from the large cargo pocket against his thigh, "How would you describe it?"
+Dain reaches into his trouser pocket, plucking it from the large cargo pocket against his thigh, "How would you describe it?"
 
 "There's only three determining feelings to scale. When a wielder is at their natural state, I don't feel anything, but then there's you; it's overwhelming. It kind of makes me feel dizzy. And Varen right now, he makes me feel thirsty. I think that's the only way I can describe it."
 
@@ -768,7 +768,7 @@ Tyvon isn't looking at them, but he speaks to them, "You know it kind of sounds 
 
 Tyvon nods and grins over his shoulder at Dain, "Please."
 
-Dain removes his flight jacket as well, ignoring the stares fixated on the three of them from inside the encampent. He shoves up the sleeves of his stiff top and lift his forearm to Sloane.
+Dain removes his flight jacket as well, ignoring the stares fixated on the three of them from inside the encampment. He shoves up the sleeves of his stiff top and lifts his forearm to Sloane.
 
 "I'm going to try to not hurt you."
 
@@ -780,7 +780,7 @@ Her signet doesn't activate immediately.
 
 He thinks she might be grounding with how her eyes flutter shut and she grips him, her other hand finding Tyvon's forearm and doing the same. She takes a deep breath then opens her eyes barely enough to see and Dain feels his magic *move.*
 
-It's the same sensation as before, but less desperate, Sloane's ability prickles at his skin, calling what flows through him no diffferent than his blood to where her hand rests against his dampening skin. Dain's eyes shut too, and he focuses on the feeling of losing himself to her signet. He places the feeling in the same catagory as that of a nose bleed, or tipping your head to the side and feeling the water trickle out of his ear after washing his hair. It's not bad, but it's definitely something.
+It's the same sensation as before, but less desperate, Sloane's ability prickles at his skin, calling what flows through him no different than his blood to where her hand rests against his dampening skin. Dain's eyes shut too, and he focuses on the feeling of losing himself to her signet. He places the feeling in the same category as that of a nose bleed, or tipping your head to the side and feeling the water trickle out of his ear after washing his hair. It's not bad, but it's definitely something.
 
 "That's nice." Tyvon croons, "It's like a cold drink, but in my blood."
 
@@ -788,15 +788,15 @@ Dain hums, eyes still closed.
 
 "What's it like for you Dain?"
 
-He scrunches his nose, "Kind of like a nosebleed?" the hums again, "Last time it was like a being stabbed and then pulling out a never-ending stitch."
+He scrunches his nose, "Kind of like a nosebleed?" he hums again, "Last time it was like being stabbed and then pulling out a never-ending stitch."
 
 "Well that fucking sounds awful." Tyvon gawks, facing them.
 
 "Yeah thanks." Sloane snaps, "You can thank Kai, he's been a willing test subject."
 
-Dain gives Sloane a suprised look.
+Dain gives Sloane a surprised look.
 
-"I'll write a reccommendation for an early promotion." His teasing is rewarded with a blush that he gets to enjoy since her hair is put away against the back of her head; the tips of her ears are bright pink.
+"I'll write a recommendation for an early promotion." His teasing is rewarded with a blush that he gets to enjoy since her hair is put away against the back of her head; the tips of her ears are bright pink.
 
 She squeezes him harder, and her signet flares outsourcing Dain's magic in what feels like a higher quantity when he feels his body sag momentarily.
 
@@ -806,29 +806,138 @@ She squeezes him harder, and her signet flares outsourcing Dain's magic in what 
 
 "You can't request promotions for cadets that aren't under your command. He's, ultimately, a flier."
 
-"Can't I? It's a formal discretion. I'm not demanding the Poromish give him rank, just making a professional reccomendation."
+"Can't I? It's a formal discretion. I'm not demanding the Poromish give him rank, just making a professional recommendation."
 
 "You think senior leadership will look at your requests and give a shit?"
 
 "I think they would. I'm graduating up in rank due to strategic and tactical excellence from a written request."
 
-Sloane elicits a blasphemous, harking note and her signet flairs again; this time Dain feels his whole body go limp and he stutters forward as she speaks, "And who wrote that? King Tauri?"
+Sloane elicits a blasphemous, harking note and her signet flares again; this time Dain feels his whole body go limp and he stutters forward as she speaks, "And who wrote that? King Tauri?"
 
-"One of his closest aids, actually. He's the reason I'd got my combat and sparring profeciency patch as a first year and weapons profeciency as a second. Sir Otto Fallon, Western Posts, North Wing: Division One."
+"One of his closest aides, actually. He's the reason I'd got my combat and sparring proficiency patch as a first year and weapons proficiency as a second. Sir Otto Fallon, Western Posts, North Wing: Division One."
 
-"I wish I knew where and who the fuck belonged there to be impressed, *sir.*"
+"I wish I knew where and who the fuck belonged there to be legitimately impressed, *sir.*"
 
 "Me." Dain lolls out, lightheaded, "Luceras is perfect for me; cold and lonely, right?"
 
-"You think you're cold?" Sloane gives Dain a peeved look, crooks a brow and says, "Xaden somehow knows my brother better than me and spoke about fifty words to me in the last decade even after his death. You don't know what cold even feels like, Dain Aetos."
-
-What the *fuck?*
+"You think you're cold?" Sloane gives Dain a peeved look, crooks a brow and says, "Xaden somehow knows my brother better than me and spoke about fifty words to me in the last decade even after his death. Now he's allegedly missing and neither you nor Violet will say shit to me about it. You don't know what cold even feels like, Dain Aetos, because it's *frigid* where I am."
 
 Something about her admission changes her aura entirely. Her sass is buried deep under newfound spite, and she presses her tongue against the inside of her cheek, seething silently while staring at the back of Tyvon's head.
 
-"He didn't talk to you after what happened?" Dain garbles out, getting ever weaker but attempting to stand up straighter.
+"He didn't talk to you after-when Liam- I don't understand, they were foster brothers, they were close. You all are, right?" Dain garbles out, getting ever weaker but attempting to stand up straighter. A frown stamps itself across his face and he can't shake the gnawing feeling that claims his stomach.
 
-Tyvon is grinning, and whatever exhaustion plauged him previously is imppossible to track now.
+Tyvon is grinning, and whatever exhaustion plagued him previously is impossible to track now.
 
-"Look how gorgeous." He cooes, leaning back to speak to Dain and Sloane over his shoulder, "Isn't it gorgeous? In the spring it'll 
+"Look how gorgeous." He coos, leaning back to speak to Dain and Sloane over his shoulder, "Isn't it gorgeous? In the spring it'll bloom flowers, but only two kinds."
 
+"What kind?" Sloane asks him as she eases up on his arm, "Where'd you even get the roots from?"
+
+Tyvon uses the arm that Sloane isn't holding onto to point to the foliage that's uncleared along the path towards the city, "The trees there, I've only forced them to grow more and manipulated their roots this way. It's nothing unreasonable, and if anything happens to this new canopy coverage the damaged roots will just become unviable. I made it twice the height of a gryphon since most of them are like three times the size of a larger horse."
+
+"Mairi-" Dain mutters to her, but she lets both of their arms go and turns fully to Tyvon.
+
+"Drop it." She snaps, Dain's mouth closes but his eyes stay wide, "I'm not doing this right now. I shouldn't have said anything to begin with."
+
+Tyvon clears his throat.
+
+"You two need a moment or..."
+
+Sloane shakes her head, "How are you feeling?"
+
+"I'm good, I feel like I hadn't channeled anything to begin with. That's really impressive Mairi."
+
+"Thank him, it's his reserves." She dips her head towards Dain and wipes her hands on her thighs, "I'll be helping out around the campground, please come get me when it's our turn to rotate into town."
+
+She leaves, and Tyvon watches her go in as confused a state as Dain.
+
+"What the fuck was that?" He bleats, facing Dain with round greenish-grey eyes.
+
+"...I'm not sure."
+
+Suddenly, and rather painfully, Dain is glaringly aware of how little he knows about her, and how little she might know about the people and circumstances that have so profoundly shaped her life. She's small and alone, stalking back to the triage in the rain. He begins pulling his flight jacket back on, only halfway listening to Tyvon's rambling about the wind not being able to uproot his hand grown rain shelters.
+
+He considers all the times he'd wished Violet would've just been honest with him, despite the weight of the truths she held, and how much worse Sloane's position might be in comparison to both his and Vi's.
+
+His heart stutters and Dain grips his chest.
+
+"You alright?" Tyvon interrogates at his odd movement, "Are you feeling weak? Maybe we can ask her to give you back some of what I took? I feel fine, kind of energized honestly."
+
+"No." Dain coughs, "She probably needs some space right now."
+
+And honesty, he thinks. She *deserves* truth.
+
+---
+
+The Braevi officer that Sloane, Tyvon, and Dain end up under the instruction of is a *Major* Sven Stern, of the Dunness Nightwing Drift. 
+
+Stern looks a feather's weight away from cussing them all out with good reason, though none of them would know why if he chose to. His eyes are sharp and one of the lightest browns that Dain has ever seen; his black hair tumbles nearly to his waist, like Sloane's. His curls are sporadic and uneven at the ends as if he'd been sleeping in a position long enough that they'd gotten fixed that way. The sides of his head are shaven low, but not clean.
+
+Stern's gryphon is on the larger side, and completely charcoal in color, as if it'd rolled about in a dust of ruins and forgotten to shake off the soot. It greets the three cadets with a piercing squawk that makes both Tyvon and Sloane duck.
+
+Dain only stares and Morvadunn stares right back.
+
+"We've got six stubborn Krovlan dwellers that are refusing to evacuate."
+
+Stern gestures to the cart next to Morvadunn, "Morv will cart them back if we can extract them before dusk."
+
+"There's only enough room for them in there." Tyvon comments while peering at the cart. It does look like it would only fit about seven people and nothing else.
+
+"Personal effects are not priority."
+
+"Because the cart is too small, Sir." The agrarian challenges, "It could be bigger."
+
+"This is the only one I could procure." Stern states, indifferently.
+
+Morvadunn squawks again, then kicks out her pawed hind feet.
+
+The Major shoves a hand into his gryphon's plumage and gives his back to the cadets, "I'll give you forty minutes with the first family. If they can't be removed from their residence, they'll be disposed of."
+
+"I'm sorry?" Sloane bites, "They'll be *what?*"
+
+"King's orders, blondie." Stern mutters, "Do your job and I'll do mine."
+
+"How many civilians have fled the city, respectfully, if you don't mind me asking, Major."
+
+"Over nine-thousand." Stern tucks something into his lower lip, "There's still over five hundred to be removed."
+
+"And if they don't leave you'll kill them?"
+
+Stern whips around, "Yes, we'll put them down because we made the foolish assumption in Braevick that the innocent and sparse few would go overlooked and found out how horridly incorrect we were when they were used as hostages and lures, or forcibly turned."
+
+His tone remains even as he repeats the consequences of failure to them again.
+
+"They *will* be commended to Malek along with their belongings upon refusal. Lest they turn up at the front of the next assault because they were spared by pointless mercy."
+
+Sloane gets quiet and her head drops between her shoulders.
+
+"There's got to be a better-"
+
+Stern bends down towards Sloane from where he stands, "Stop talking back to me. You might accept insubordination within your own ranks, but it is not tolerated within mine, understood?"
+
+"Yes, Sir." Sloane bites.
+
+"Move."
+
+This time, the three of them respond it in unison.
+
+
+
+
+
+note to self
+
+-first house:
+
+Their first evacuee is Missus Halle Gore. A commoner who's daughter had been presumably killed in action when Braevick finally succumbed to the dark wielders. According to the scroll Tyvon passes to him, she and Stern had served time together in the Summitwing Drifts before Stern had advanced to the next paygrade. Her mother is mostly viable, but struggles with day-to-day tasks like cleaning and preparing her won meals. She's elderly.
+
+Her daughter is not dead, she's in the attic, where she's chained herself to the cieling rafters and is slowly succumbing to madness. Dain doesn't get upstairs in enough time and she nearly attacks sloane but gets Dain instead. He ends up concussed and passes out.
+
+Later he wakes up in Triage, Sloane is no where to be found.
+
+Cath takes dain to a nearby river to wash
+
+He gets back and Tyvon isn't in their tent, but Sloane is
+
+They have a long talk and Dain ends up falling asleep during it
+
+The next morning he wakes up and Sloane is sleeping in Tyvon's sleeping roll.
