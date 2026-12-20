@@ -874,11 +874,21 @@ Stern looks a feather's weight away from cussing them all out with good reason, 
 
 Stern's gryphon is on the larger side, and completely charcoal in color, as if it'd rolled about in a dust of ruins and forgotten to shake off the soot. It greets the three cadets with a piercing squawk that makes both Tyvon and Sloane duck.
 
-Dain only stares and Morvadunn stares right back.
+Dain only stares and Morvadunn stares right back, blinking their deep-set, golden eyes. 
 
 "We've got six stubborn Krovlan dwellers that are refusing to evacuate."
 
-Stern gestures to the cart next to Morvadunn, "Morv will cart them back if we can extract them before dusk."
+Stern gestures to the cart next to Morvadunn, "She'll cart them back if we can as long as it's before dusk."
+
+Morvadunn makes a clicking sound, and leans in towards Dain, her beak falls open and pass a high pitched whistle that makes the hair on the back of his neck raise until she stops. Stern repositions himself, adjusting the high collar of his coyote brown uniform. Seems his own gryphon is making him nervous too.
+
+*"How far out are you?"*
+
+Dain reaches for Cath in their bond, and is recieved with the same eagerness from his Red; Cath sparks caution into the bond and Dain flicks his gaze from Morvadunn to Stern and finds no safer place to anchor, *"That far?"* He practically whines to his dragon.
+
+*"In bound with Thoirt and the others."* Cath responds, his voice is small and fleeting in their bond.
+
+Dain's shields stutter.
 
 "There's only enough room for them in there." Tyvon comments while peering at the cart. It does look like it would only fit about seven people and nothing else.
 
@@ -908,36 +918,102 @@ His tone remains even as he repeats the consequences of failure to them again.
 
 "They *will* be commended to Malek along with their belongings upon refusal. Lest they turn up at the front of the next assault because they were spared by pointless mercy."
 
-Sloane gets quiet and her head drops between her shoulders.
+Sloane gets quiet, her head dropping between her shoulders as Dain reluctantly absorbs the information.
+
+The muscles in his jaw draw taut at the prospect of condemning somebody to death for their reluctance to abandon their home, and worse yet, he can rationalize the order. There are nine thousand people whose lives might depend upon the deaths of the remaining five hundred, who, presumably, are just as desperate to live.
+
+It's vile. Being made to choose between abandoning everything they've ever known and being commended to Malek by the very people entrusted with their protection.
+
+He sinks his teeth into his tongue to keep from arguing back, but Sloane fails to exercise the same restraint.
 
 "There's got to be a better-"
 
-Stern bends down towards Sloane from where he stands, "Stop talking back to me. You might accept insubordination within your own ranks, but it is not tolerated within mine, understood?"
-
-"Yes, Sir." Sloane bites.
+Stern hinges down towards Sloane, "Stop talking back to me. You might accept insubordination within your own ranks, but it is not tolerated within mine, understood?"
 
 "Move."
 
-This time, the three of them respond it in unison.
+This time, the three of them respond in unison, and Major Stern turns away as they enter the stone-fronted townhome.
 
+Inside is peaceful and inviting. It smells of chamomile and honey, fresh bread and laundry; all things Dain had only ever experienced within homes that were never his own. There's a certain whimsy to it that he can only appreciate childishly, from the tiny clay statues of goose families atop the entryway table to the paintings crowding the mantel of the fireplace. There are documents outlining the Province's militant pride and illustrated posters depicting gryphons and their willingness to protect the people of Krovla.
 
+He treads carefully, eyes passing over a wall chock-full of painted and sketched portraits of a family unknown to him before settling on the owner of it all, sitting shrunken and sleepy on a plush sofa.
 
+Her hair is grey and sparse where the knitted headband she wears pulls away from her scalp; her fingers are gnarled and barely manage to curl around the handle of her walking cane. Tyvon taps on the tea table ahead of her, and her eyes stir beneath heavy lids before dragging open to reveal milky white irises framed by tired lashes.
 
+Something leaden settles in the pit of Dain's stomach. He twists his face away, only to be met with the many faces of the family she'd created and the generations that had come of them.
 
-note to self
+They all have only forty minutes.
 
--first house:
+"Hello ma'am, we apologize for barging in like this." Tyvon begins, "Draithus is in a state of emergency; we're here to escort you to safer lodging."
 
-Their first evacuee is Missus Halle Gore. A commoner who's daughter had been presumably killed in action when Braevick finally succumbed to the dark wielders. According to the scroll Tyvon passes to him, she and Stern had served time together in the Summitwing Drifts before Stern had advanced to the next paygrade. Her mother is mostly viable, but struggles with day-to-day tasks like cleaning and preparing her won meals. She's elderly.
+She grunts, rather unfriendly for her apperance, before responding.
 
-Her daughter is not dead, she's in the attic, where she's chained herself to the cieling rafters and is slowly succumbing to madness. Dain doesn't get upstairs in enough time and she nearly attacks sloane but gets Dain instead. He ends up concussed and passes out.
+"Where is safety if it's not my own house. I paid for this."
 
-Later he wakes up in Triage, Sloane is no where to be found.
+Tyvon weakly smiles, "I understand, but it'll be much safer in Aretia."
 
-Cath takes dain to a nearby river to wash
+"No, I think not." She attempts to sit up, but fails, then sighs, "They're own people burned that city to the floor. You would have me think to trust a people who can't even trust their own?"
 
-He gets back and Tyvon isn't in their tent, but Sloane is
+Tyvon fails to find the words, and Dain licks the inside of his mouth, "You'll be safe there, I garuntee it. You're going to have to trust me."
 
-They have a long talk and Dain ends up falling asleep during it
+The old lady poins the can at Dain and it falls to the floor from her awkward grip.
 
-The next morning he wakes up and Sloane is sleeping in Tyvon's sleeping roll.
+"And I don't, and I won't. I heard the commotion outside and I'm just fine. You can leave now." She makes a pained noise, "You lot trust those scaley beasts far too much, and if you expect me to do the same..."
+
+He words come out garbled, and slip to Krovlish from the common tongue, "My daughter is here, if it's safe for her then it's safe for us all."
+
+"Where is she?" Dain asks, "Would you come with us if she would too?"
+
+"Of course."
+
+Tyvon turns to Dain, "You speak Krovlish?"
+
+Dain nods, "Mairi, do you mind casing the second and third stories?"
+
+Sloane hesitates, and Dain turns to her, "She said her daughter was here... Tyvon, maybe try to get her up? It'll take at least ten just to get her out the front door."
+
+He gestures at her cane before picking it up and handing it to Tyvon. Sloane begins her own departure, and Dain captures her shoulder.
+
+"Wait."
+
+Tyvon takes a seat next to the woman, who's now lecturing him about repeatedly calling her ma'am; her name is, in fact, Missus Halle Gore, and she will be addressed as such. Her daughter's, Estelle.
+
+"Want me to go with you?" he questions Sloane carefully, but her response is drowned out by another piercing squawk from Morvadunn outside. It reminds him of an alarm, and their time is ticking.
+
+Sloane grips a dagger in her hand, "I'm fine... I'm just having a hard time stomaching what's going to happen today to anyone who ultimately refuses the evacuation effort. If we fail."
+
+Her fist tightens around the dagger.
+
+"We can't fail," she whispers.
+
+Dain drops his hand from her shoulder to her bicep and rubs cautiously with his thumb, "We won't."
+
+He watches silently as Sloane climbs the stairs to the second story of the house and then turns away after she's no longer visible, stalking towards a room past the kitchen. Inside is a pack, hastily emptied into a large wardrobe ahead of a decently sized bed. Flier facades. Dain's eyebrows quirks up at the wooden commemoration box laying center of the bed.
+
+He picks it up, brows now scrunched at it's content; a duplication of the fliers medals and awards, and nametape, ripped off the front of one of the flight jackets strewn across the floor. There's also the tip of a feather, plummage stolen from the the crease of a gryphons wings, the location where they retain their smallest feathers. Anywhere else wouldn't fit into a box like this one. His breath involuntarily seeps out as a sigh. He knows its not unusal for famalies to give in a keep belongings from those who've passed from being burned, but the state of Missus Gore's hands and the latching on the back of the box couldn't be compatilbe.
+
+This was done recently, and probably by her daughter.
+
+He puts the box back on the bed and shimmies back into the hallway, stopping at the kitchen this time; again he sees obvious capability of dexterity amongst the ingredients littered across wooden countertops. The stove is still warm and the bread made with it sits atop with the components used to make it.
+
+Back in the den Tyvon is still working on Missus Gore, who's become *increasingly* reluctant.
+
+"Missus Gore," Dain begins, "You've got fliers in the family."
+
+"I certainly do, *rider.*" she retaliates, "Is that a problem?"
+
+"Of course not. Who all were fliers?"
+
+"My husband was. And, all seven of our children were."
+
+He freezes at her words, and Tyvon catches it too.
+
+Dain makes a soft noise of approval, and rounds the room, choosing instead to sit ahead from them in the stiff armchair across the tea table rather than crowding the elderly woman even more on her couch. "Thank you for aligned service, to them, Missus Gore."
+
+"I can't say the same, young man, but thank you."
+
+Dain chuckles and Tyvon hoots out a croaking laugh himself, "Missus Gore, I think your children and husband would prefer you safe and sound in Aretia, don't you think?"
+
+"There's no beach in Aretia. It's too cold for old bones." she tips her head against the back of the couch and glares at Tyvon, "And they're all dead so what would you know about what they'd like, rider?"
+
+Tyvon's eyes scrape to
