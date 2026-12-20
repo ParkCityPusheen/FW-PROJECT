@@ -160,7 +160,7 @@ Ridoc skips over to Sawyer, giggling when Tyvon punches the wingleader in the sh
 
 Dain likes to tell himself he knows his Red better than other cadets know their own dragons because Cath had been willing to entertain Dain's curiosities to a much farther extent than his draconic peers had ever with their riders. Semantics, for example, were important when conversing with Cath.
 
-He speaks forwardly, without rhyme and only reason when on official business, and painfully sardonically surrounding personal matters. So, the way he'd just blasted this mandate regarding Andarna flags all of Dain's existence to the bond as his Swordtail's wings pin perfectly at the sides of his scaled body, gliding across the rolling plains that lead to Medaro Pass.
+He speaks forwardly, without rhyme and only reason when on official business, and painfully sardonically surrounding personal matters. So, the way he'd just randomly blasted this mandate regarding Andarna flags all of Dain's existence to the bond as his Swordtail's wings pin perfectly at the sides of his scaled body, gliding across the rolling plains that lead to Medaro Pass.
 
 His new flight jacket is stiff as fuck and the seam along the collar is irritating his neck, but Dain forces himself to ignore it. He has no idea how to tailor his own clothing and doesn't plan to start now.
 
@@ -768,4 +768,67 @@ Tyvon isn't looking at them, but he speaks to them, "You know it kind of sounds 
 
 Tyvon nods and grins over his shoulder at Dain, "Please."
 
-Dain removes his flight jacket as well, ignoring the stares fixated on the three of them from inside the encampent. He shoves up the sleeves of his stiff top 
+Dain removes his flight jacket as well, ignoring the stares fixated on the three of them from inside the encampent. He shoves up the sleeves of his stiff top and lift his forearm to Sloane.
+
+"I'm going to try to not hurt you."
+
+Dain smiles at her, "Right." he looks at the greyish marks against his skin, "I don't mind if you do."
+
+"Ready when you guys are." Tyvon croaks.
+
+Her signet doesn't activate immediately.
+
+He thinks she might be grounding with how her eyes flutter shut and she grips him, her other hand finding Tyvon's forearm and doing the same. She takes a deep breath then opens her eyes barely enough to see and Dain feels his magic *move.*
+
+It's the same sensation as before, but less desperate, Sloane's ability prickles at his skin, calling what flows through him no diffferent than his blood to where her hand rests against his dampening skin. Dain's eyes shut too, and he focuses on the feeling of losing himself to her signet. He places the feeling in the same catagory as that of a nose bleed, or tipping your head to the side and feeling the water trickle out of his ear after washing his hair. It's not bad, but it's definitely something.
+
+"That's nice." Tyvon croons, "It's like a cold drink, but in my blood."
+
+Dain hums, eyes still closed.
+
+"What's it like for you Dain?"
+
+He scrunches his nose, "Kind of like a nosebleed?" the hums again, "Last time it was like a being stabbed and then pulling out a never-ending stitch."
+
+"Well that fucking sounds awful." Tyvon gawks, facing them.
+
+"Yeah thanks." Sloane snaps, "You can thank Kai, he's been a willing test subject."
+
+Dain gives Sloane a suprised look.
+
+"I'll write a reccommendation for an early promotion." His teasing is rewarded with a blush that he gets to enjoy since her hair is put away against the back of her head; the tips of her ears are bright pink.
+
+She squeezes him harder, and her signet flares outsourcing Dain's magic in what feels like a higher quantity when he feels his body sag momentarily.
+
+"Oh, for me? Thank you so very kindly wingleader Aetos."
+
+"No," Dain grins wolfishly, "For your year-mate."
+
+"You can't request promotions for cadets that aren't under your command. He's, ultimately, a flier."
+
+"Can't I? It's a formal discretion. I'm not demanding the Poromish give him rank, just making a professional reccomendation."
+
+"You think senior leadership will look at your requests and give a shit?"
+
+"I think they would. I'm graduating up in rank due to strategic and tactical excellence from a written request."
+
+Sloane elicits a blasphemous, harking note and her signet flairs again; this time Dain feels his whole body go limp and he stutters forward as she speaks, "And who wrote that? King Tauri?"
+
+"One of his closest aids, actually. He's the reason I'd got my combat and sparring profeciency patch as a first year and weapons profeciency as a second. Sir Otto Fallon, Western Posts, North Wing: Division One."
+
+"I wish I knew where and who the fuck belonged there to be impressed, *sir.*"
+
+"Me." Dain lolls out, lightheaded, "Luceras is perfect for me; cold and lonely, right?"
+
+"You think you're cold?" Sloane gives Dain a peeved look, crooks a brow and says, "Xaden somehow knows my brother better than me and spoke about fifty words to me in the last decade even after his death. You don't know what cold even feels like, Dain Aetos."
+
+What the *fuck?*
+
+Something about her admission changes her aura entirely. Her sass is buried deep under newfound spite, and she presses her tongue against the inside of her cheek, seething silently while staring at the back of Tyvon's head.
+
+"He didn't talk to you after what happened?" Dain garbles out, getting ever weaker but attempting to stand up straighter.
+
+Tyvon is grinning, and whatever exhaustion plauged him previously is imppossible to track now.
+
+"Look how gorgeous." He cooes, leaning back to speak to Dain and Sloane over his shoulder, "Isn't it gorgeous? In the spring it'll 
+
