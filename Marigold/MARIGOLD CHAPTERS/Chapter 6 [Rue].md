@@ -1118,8 +1118,6 @@ There's a moment where Dain's magic tugs upwards; at first he chalks it up to Sl
 
 Is what he spills out, but his face is like Morvadunn's in some way.
 
-*Sad.*
-
 Dain lets Morvadunn finish inspecting Sloane, then watches curiously as she returns to her flier and sends a hindleg kick out against his knee; Sloane jumps at the sound the impact makes and then again at the Major's scream. The blonde props her head up against Dain enough to witness Stern gripping his knee, the bone jutting at an unnatural angle beneath the skin.
 
 She shivers then curls up against him again.
