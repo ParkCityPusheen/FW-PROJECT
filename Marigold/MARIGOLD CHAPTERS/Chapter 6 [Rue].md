@@ -1098,21 +1098,55 @@ Dain chews his tongue, rotates the handle of the dagger in his hand. An awful lo
 
 He should've just gone with her, *fuck.*
 
-Tyvon has his sword drawn when the trio enters the den, and Estelle abruptly stops, "I'm letting her go, she can't see me doing something like this."
+Tyvon has his hand white-kunckled against the handle of his sword when the trio enters the den, and Estelle abruptly stops, "I'm letting her go, she can't see me doing something like this."
 
-"I don't give a fuck." Dain snipes, "Hurry up." He realizes, as Sloane keeps her eyes glued to him, that his anger is quickly surmounting his regret and makes everything up until the point that Estelle joins her mother on the couch moot and grey.
+"I don't give a fuck what she sees." Dain snipes, "Hurry up."
 
-Sloane crumples to the floor and Dain picks her up, carrying her to Tyvon and stepping over the knife that had been held against her, "I'll get Stern and see you back at the encampment."
+He realizes, as Sloane keeps her eyes glued to him, that his anger is quickly surmounting his regret and makes everything up until the point that Estelle joins her mother on the couch moot and grey.
+
+Sloane crumples to the floor, flung to the side and shaking softly, hands squeezing her upper arms; Dain squats in time with her.
+
+His hands and palms and fingers itch to touch and hold and soothe her the way that hands should, but he refrains, instead tucking only one crooked finger under her chin until she's looking at him,
+
+"Breathe slowly," Dain does it with her until she's not shaking nearly as much, and her eyes lock with his own, "Like that, good."
+
+Rain is beating against the roof and windows of the house, towards the front of the house Tyvon is very sternly speaking to Estelle and the sound of his sword unsheathing pulls Sloane's attention.
+
+"Over here, look at me, don't look over there."
+
+Her eyes are huge when they pull back to his, drawn to him immediately when she hears his voice, "I was trying to reason with her, I listend to everything she had to say and hand't realized what she was until you came upstairs yourself and she drained the floor instead of me as a *warning.*" She drops her hands to the floor. "She had a Godsdamnned bread knife to my throat, threatening my wingleader who knows just how fully incapable I already am. And her mother-"
+
+"She's only an initiate, there was no way for you to know." Dain offers desperate reassurance, wincing when she ignores it completely.
+
+Sloane lifts an arm and flops down as quickly as it had gone up, "-she's still going to die here today. She's not going to leave without Estelle and we can't let it happen now that we know what she is."
+
+Sloane's focus climbs up his body back to his face, "Did you know?" She pants, "Could you tell?"
+
+Dain nods, "Because of her mother. Missus Gore has lapsing judgement in her old age. I should've gone with you anyway."
+
+"I didn't need you to!" Sloane cracks open, eyes watering and shaking again, "I don't need a fucking nanny Aetos, I need to be *better!*"
+
+Sloane plants a boot against the floor and bears down on her knee with both hands. She manages to get halfway upright before her leg buckles beneath her. Undeterred, she tries again, but there's so little coordination between her limbs that Dain has to steady her by the shoulders to keep her from toppling sideways.
+
+Her breathing grows increasingly erratic with the effort, and she looks positively furious with herself.
+
+"I got so scared when the floor started going grey," she fawns, gaping, shaking again so badly that he feels sick. Sloane continues talking and Dain scoots closer as she looses the ability to speak over gasping for breath, "And I told her I would help her; her mom isn't going to leave and they're going to put her down like a-"
+
+Dain inches forwards on his knees, scraping across the wood floor the inches he needs to push his body up against hers, "Please, will you let me take care of you for little while? You can say no, you don't have to say yes."
+
+Sloane give him a defeated look but she's still, silent even when she collapses forwards and her forhead sinks into his chest. She nods.
+
+He picks her up immediately, carrying her balled against him towards Tyvon and stepping over the knife that had been held against her seconds earlier, "I'll get Stern and see you back at the encampment."
 
 Tyvon carries twin rage in his eyes and reaches out to gently pat Sloane's hunched shoulders.
 
-"Yeah."
+"Yeah. I'll finish this."
 
-Is all he says back, watching Dain leave with the first-year plastered against his chest, her arms wound tightly around his neck.
+Is all he says back before swapping his sword for his alloy-hilted dagger, watching Dain leave with the first-year plastered against his chest, her arms wound tightly around his neck.
 
-Outside it's pouring, and Dain stands beneath the five feet of protection that he gets from a faux roof hanging above the front door. He's only been outside a total of one second when Morvadunn comes trotting over, wings hiked up with water rolling off of them effortlessly. She takes to them at an angle, carefully sniffing at the top of Sloane's head and then Dain.
+Outside there's rain so heavy and persistent the drops look like lines against the darkening sky, and Dain stands beneath the five feet of protection that he gets from a faux roof hanging over the front door. He's only been outside a breathes worth when Morvadunn comes trotting over, wings hiked up with water rolling off of them effortlessly. She takes to them at an angle, carefully sniffing at the top of Sloane's head and then Dain.
 
-There's a moment where Dain's magic tugs upwards; at first he chalks it up to Sloane's signet but it's not quite the same feeling. The brunette faces down Morvadunn and the gryphon blinks at him, tilting her head enough that it makes Dain wonder. He's not sure the range of sounds gryphons usually make, but the low vibrating trill she chirps at them, Dain is sure isn't anything usual. She sounds... defeated, and behind her is Stern, standing exactly where he'd been prior and looking just as much.
+There's a moment where Dain's magic tugs upwards; at first he chalks it up to Sloane's signet but it's not quite the same feeling. The brunette faces down Morvadunn and the gryphon blinks at him, tilting her head enough that it makes Dain wonder. He's not sure the range of sounds gryphons usually make, but the low vibrating trill she chirps at them, Dain is sure isn't anything usual. She sounds defeated, and behind her is Stern, standing exactly where he'd been prior and looking just as much.
 
 "You failed." Stern mocks from where he stands and somehow his words don't deliver the same impact that his current facial expression does, "Some wingleader you are."
 
@@ -1130,7 +1164,7 @@ Dain lifts his chin to Stern, *"Moving."*
 
 *"What about Tyvon?"* Dain asks his Swordtail.
 
-*"The gryphon and her human will handle the rest."*
+*"Gleann and the gryphon will facilitate the rest."*
 
 "Cath's orders."
 
