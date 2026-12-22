@@ -322,7 +322,7 @@ Dain's hand slips from the pages of the records log and he turns to face the tri
 
 Her lip twitches upwards, "They're fucking around."
 
-Sawyer is attempting to corral his peers, which means it's not entirely fair for the two of them to stand back and include him in the lack of progression regarding their duties. But, the fact that he makes no progress, especially as a newly selected squad leader doesn't exactly speak well to his budding repertoire. Dain peers at Sloane from the corner of his eye, waiting for any sort of reply. He scents smoke suddenly, the kind from arsonry, mixed due to the coagulation of different types of matter burning all at once. He glimpses right, towards the city, tracing fumes that billows upwards.
+Sawyer is attempting to corral his peers, which means it's not entirely fair for the two of them to stand back and include him in the lack of progression regarding their duties. But, the fact that he makes no progress, especially as a newly selected squad leader doesn't exactly speak well to his budding repertoire. Dain peers at Sloane from the corner of his eye, waiting for any sort of reply. He scents smoke suddenly, the kind from arson, mixed due to the coagulation of different types of matter burning all at once. He glimpses right, towards the city, tracing fumes that billow upwards.
 
 Odd.
 
@@ -536,7 +536,7 @@ Dain grimaces, "It's not exciting, like plants."
 
 "But plants are exciting."
 
-"Case in point." Dain teases.
+"Case and point." Dain teases.
 
 Tyvon's body language shifts, microadjustments that Dain perceives just barely in the heat of the moment enough that he gives Tyvon an unknowing face; smooth and questioning,
 
@@ -568,11 +568,11 @@ Dain and Sloane watch as these brown roots twist around each other in measured d
 
 She takes her tin and produces a fork from her uniform calf pocket, "It was fine. Mostly just disappointed that I'm not allowed to sleep on long flights like someone we know." Her blue eyes pin Dain tellingly, then she smirks before pressing her fork into her fish.
 
-Tyvon's head bobs in disbelief, "Can't believe Cath lets you do that."
+Tyvon's head bobs in shared disbelief, "Can't believe Cath lets you do that."
 
-Dain peels the cover of his tin back, revealing goat *and* fish; suddenly he's hungry enough to eat both.
+Dain peels the cover of his tin back, revealing goat *and* fish; suddenly he's hungry enough to eat both, though the pairing is rather unconventional to him.
 
-"He told me to rest, so I did." Dain mutters, "He'd just complain about me not sleeping at night for the full flight if I didn't. And I'd rather not be lectured about things outside of my control."
+"He told me to rest, so I did." Dain mumbles, "He'd just complain about me not sleeping at night for the full flight if I didn't. And I'd rather not be lectured about things outside of my control."
 
 "Then why not just sleep. Y'know? Just close your eyes and sleep at night."
 
@@ -582,11 +582,11 @@ Tyvon snickers through a mouthful of fish, but he swallows and presses his tongu
 
 "You haven't been sleeping?" Sloane asks innocently, without looking at Dain.
 
-He pushes the goat around, "I'm being asked to persist through a bunch of decisions I'm not making for myself. It's just stressing me out. I normally don't sleep very well when I'm overwhelmed."
+He pushes the goat around, "Not a whole lot of what's happening in my life right now is of my own choosing and it stops me from sleeping. It's just stress."
 
-"You slept just fine on Cath's back." Sloane challenges. Her face is still easy and free of malice when he looks over at her, "Do you prefer risking a fall at elevated heights, versus, say: *your bed?"*
+"I see. So you can't sleep well at night because of stress, but dragonback will suffice?" Sloane challenges. Her face is still easy and free of malice when he looks over at her, "Does risking a fall at elevated heights, as opposed to sleeping in, say, your *bed*, help with the stress factor at all?"
 
-"No..." Softly, he adds, "It's easier to sleep where you feel safe. With someone you feel safe with I guess. There's nothing complicated about it. And if he lets me and doesn't mind then that's all that I need to consider."
+"No..." Softly, he adds, "It's easier to sleep where I feel comfortable. With someone I feel safe with... So, if he lets me sleep during long flights and doesn't mind, then I'll sleep."
 
 Tyvon snorts, "Geall just told me to not ever expect that luxury."
 
@@ -594,27 +594,25 @@ Tyvon snorts, "Geall just told me to not ever expect that luxury."
 
 *"I consult no one."* Cath declares.
 
-"So what's your additional training looking like, Mairi?"
+"What's your additional training looking like, Mairi?"
 
 Sloane exhales deeply through her mouth then looks up at Tyvon, "Forcing him to burnout while you grow a forest around the encampment."
 
-Tyvon's face snaps to Dain's, absolutely horrified.
+Tyvon's face snaps to Dain's, absolutely horrified, and Dain gives Sloane a look, to which she shrugs. 
 
-Dain gives Sloane a look, "What? You never said how long he'd have to keep up at it." she croons, shrugging.
+"What? You never said how long he'd have to keep up at it." she croons, shrugging.
 
 "It's very obviously implied." Dain hisses, "Explain it correctly."
 
-Sloane whips her hands outward, irritated, "Do you have any idea how much power Aetos has? He could probably supply a dragon himself with enough for at least a whole two days."
+Sloane whips her hands outward, irritated, "Do you have any idea how much power Aetos has? He could probably supply a dragon himself for at least a whole two days."
 
-"Very severely exaggerated." Dain grinds out, and Tyvon quips back immediately.
+"That's severely exaggerated." Dain mutters.
 
-Tyvon's focus shutters between Dain and Sloane, eyes narrowing, landing on Dain's signet insignia and then moving to where Sloane's would be if she had ever chosen to wear one, "But you can't say you can't until you prove that you in fact, actually cannot. Right?"
-
-He seems unsatisfied taking inventory of all the rest on both of their respective uniforms, then finally asks, "Wait, what's your signet, Mairi?"
+Tyvon's focus shutters between Dain and Sloane, eyes narrowing, landing on Dain's signet insignia and then moving to where Sloane's would be if she had ever chosen to wear one, "But you can't say you can't until you prove that you actually cannot. Right?" He seems unsatisfied taking inventory of all the rest on both of their respective uniforms, then finally asks, "Wait, what's your signet, Mairi?"
 
 "Siphoning."
 
-Tyvon makes a sound of utmost approval, "Very nice, that's super rare too. With Dain training you I'm sure you'll be unmistakably vital during the war. And I heard your parents were rune masters; with a signet like that I can only imagine how amazing you'll be with those." He wipes his mouth, "I can't rune for shit."
+Tyvon makes a sound of utmost approval, "Very nice, that's super rare too. I'm sure you'll be unmistakably vital during the war. I also heard your parents were rune masters; with a signet like that I can only imagine how amazing you'll be with those." He wipes his mouth, "I can't rune for shit."
 
 Dain looks at them both, waiting for Sloane to answer.
 
@@ -622,9 +620,11 @@ Dain looks at them both, waiting for Sloane to answer.
 
 Tyvon chuckles, "I hated mine too, especially my first year, probably you too right?" He nudges his fork at Dain.
 
-"I did," Dain locks eyes with Tyvon, "Kind of still do, but I think I have some friends helping me with that."
+"I did," Dain locks eyes with Tyvon, "Kind of still do."
 
-Tyvon, now finished with his food claps his hands together, "People like Dain and my family make me really love my magic, as useless as Basgiath likes to remind me that it is." He stands up and shoves Sloane playfully in the shoulder, "I'm gonna start rounding everyone up for the Officers, the three of us can be a grouping ourselves. We can get the canopies up soon as you two are finished."
+Tyvon, now finished with his food claps his hands together, "People like Dain and my family make me really love my magic, as useless as Basgiath likes to remind me that it is." He stands up and shoves Sloane playfully in the shoulder.
+
+"I'm gonna start rounding everyone up for the Officers, the three of us can be a grouping ourselves. We can get the canopies up soon as you two are finished."
 
 Tyvon stills.
 
@@ -740,11 +740,11 @@ Sloane sighs again, "Copy."
 
 Dain freezes and Sloane goes irksomely still.
 
-"-the sun." Tyvon grins so wide all his teeth show, and rain begins to putter against them, "A walking conduit."
+"-the sun." Tyvon grins so wide all his teeth show, and rain begins to putter against them.
 
 Sloane's eyes glint, and a corner of her mouth lifts to a pleased grin, "The sun?"
 
-"The sun. And now you're going to help with photosynthesis."
+"The sun. And now you get to help me with photosynthesis."
 
 Sloane mirrors Tyvon's grin this time, "Get to growing then, Varen. I'd hate to waste a perfectly good compliment."
 
@@ -834,7 +834,7 @@ Tyvon is grinning, and whatever exhaustion plagued him previously is impossible 
 
 Tyvon uses the arm that Sloane isn't holding onto to point to the foliage that's uncleared along the path towards the city, "The trees there, I've only forced them to grow more and manipulated their roots this way. It's nothing unreasonable, and if anything happens to this new canopy coverage the damaged roots will just become unviable. I made it twice the height of a gryphon since most of them are like three times the size of a larger horse."
 
-"Mairi-" Dain mutters to her, but she lets both of their arms go and turns fully to Tyvon.
+"Mairi-" Dain starts, but she lets both of their arms go and turns fully to Tyvon.
 
 "Drop it." She snaps, Dain's mouth closes but his eyes stay wide, "I'm not doing this right now. I shouldn't have said anything to begin with."
 
@@ -880,13 +880,13 @@ Dain only stares and Morvadunn stares right back, blinking their deep-set, golde
 
 Stern gestures to the cart next to Morvadunn, "She'll cart them back if we can as long as it's before dusk."
 
-Morvadunn makes a clicking sound, and leans in towards Dain, her beak falls open and pass a high pitched whistle that makes the hair on the back of his neck raise until she stops. Stern repositions himself, adjusting the high collar of his coyote brown uniform. Seems his own gryphon is making him nervous too.
+Morvadunn makes a clicking sound, and leans in towards Dain, her beak falls open and passes a high pitched squeal that makes the hair on the back of his neck rise until she stops. Stern repositions himself, adjusting the high collar of his coyote brown uniform. Seems his own gryphon is making him nervous too.
 
 *"How far out are you?"*
 
-Dain reaches for Cath in their bond, and is recieved with the same eagerness from his Red; Cath sparks caution into the bond and Dain flicks his gaze from Morvadunn to Stern and finds no safer place to anchor, *"That far?"* He practically whines to his dragon.
+Dain reaches for Cath in their bond, and is received with the same eagerness from his Red; Cath sparks caution into the bond and Dain flicks his gaze from Morvadunn to Stern and finds no safer place to anchor, *"That far?"* He practically whines to his dragon.
 
-*"In bound with Thoirt and the others."* Cath responds, his voice is small and fleeting in their bond.
+*"Inbound with Thoirt and the others."* Cath responds, his voice is small and fleeting in their bond.
 
 Dain's shields stutter.
 
@@ -946,21 +946,21 @@ They all have only forty minutes.
 
 "Hello ma'am, we apologize for barging in like this." Tyvon begins, "Draithus is in a state of emergency; we're here to escort you to safer lodging."
 
-She grunts, rather unfriendly for her apperance, before responding.
+She grunts, rather unfriendly for her appearance, before responding.
 
 "Where is safety if it's not my own house. I paid for this."
 
 Tyvon weakly smiles, "I understand, but it'll be much safer in Aretia."
 
-"No, I think not." She attempts to sit up, but fails, then sighs, "They're own people burned that city to the floor. You would have me think to trust a people who can't even trust their own?"
+"No, I think not." She attempts to sit up, but fails, then sighs, "Their own people burned that city to the floor. You would have me think to trust a people who can't even trust their own?"
 
-Tyvon fails to find the words, and Dain licks the inside of his mouth, "You'll be safe there, I garuntee it. You're going to have to trust me."
+Tyvon fails to find the words, and Dain licks the inside of his mouth, "You'll be safe there, I guarantee it. You're going to have to trust me."
 
-The old lady poins the can at Dain and it falls to the floor from her awkward grip.
+The old lady points the cane at Dain and it falls to the floor from her awkward grip.
 
-"And I don't, and I won't. I heard the commotion outside and I'm just fine. You can leave now." She makes a pained noise, "You lot trust those scaley beasts far too much, and if you expect me to do the same..."
+"And I don't, and I won't. I heard the commotion outside and I'm just fine. You can leave now." She makes a pained noise, "You lot trust those scaly beasts far too much, and if you expect me to do the same..."
 
-He words come out garbled, and slip to Krovlish from the common tongue, "My daughter is here, if it's safe for her then it's safe for us all."
+Her words come out garbled, and slip to Krovlish from the common tongue, "My daughter is here, if it's safe for her then it's safe for us all."
 
 "Where is she?" Dain asks, "Would you come with us if she would too?"
 
@@ -988,15 +988,17 @@ Her fist tightens around the dagger.
 
 Dain drops his hand from her shoulder to her bicep and rubs cautiously with his thumb, "We won't."
 
-He watches silently as Sloane climbs the stairs to the second story of the house and then turns away after she's no longer visible, stalking towards a room past the kitchen. Inside is a pack, hastily emptied into a large wardrobe ahead of a decently sized bed. Flier facades. Dain's eyebrows quirks up at the wooden commemoration box laying center of the bed.
+He watches silently as Sloane climbs the stairs to the second story of the house and then turns away after she's no longer visible, stalking towards a room past the kitchen. Inside is a pack, hastily emptied into a large wardrobe ahead of a decently sized bed. Flier facades. Dain's eyebrows quirk up at the wooden commemoration box lying center of the bed.
 
-He picks it up, brows now scrunched at it's content; a duplication of the fliers medals and awards, and nametape, ripped off the front of one of the flight jackets strewn across the floor. There's also the tip of a feather, plummage stolen from the the crease of a gryphons wings, the location where they retain their smallest feathers. Anywhere else wouldn't fit into a box like this one. His breath involuntarily seeps out as a sigh. He knows its not unusal for famalies to give in a keep belongings from those who've passed from being burned, but the state of Missus Gore's hands and the latching on the back of the box couldn't be compatilbe.
+He picks it up, brows now scrunched at its content; a duplication of the fliers medals and awards, and nametape, ripped off the front of one of the flight jackets strewn across the floor. There's also the tip of a feather, plumage stolen from the crease of a gryphon's wings, the location where they retain their smallest feathers. Anywhere else wouldn't fit into a box like this one. His breath involuntarily seeps out as a sigh. He knows it's not unusual for families to give in a keep belongings from those who've passed from being burned, but the state of Missus Gore's hands and the latching on the back of the box couldn't be compatible.
 
 This was done recently, and probably by her daughter.
 
-He puts the box back on the bed and shimmies back into the hallway, stopping at the kitchen this time; again he sees obvious capability of dexterity amongst the ingredients littered across wooden countertops. The stove is still warm and the bread made with it sits atop with the components used to make it.
+He puts the box back on the bed and shimmies back into the hallway, stopping at the kitchen this time; the stove is still warm and the bread made with it sits atop with the components used to make it. Missus Gore's home smells mostly of this freshly made bread and the seeds buried inside of it. Dain sacrifices a minute or two staring at it, letting the smell of it crowd the inside of his mouth and nose.
 
-Back in the den Tyvon is still working on Missus Gore, who's become *increasingly* reluctant.
+He can picture it perfectly, coming back home to a mother who fusses over you while making you a meal. He can picture it but it'll never happen for him. It hadn't those long summer and harsh winters that his father had begun enrolling him in all sorts of tutelage and apprenticeships to prepare Dain for the rider's quadrant. He grew up eating out of the same metal tins he'd been handed today, out of wooden bowls in Mess Hall's not nearly as grand as Riorson House's. Dain's not even sure he can start a family of his own without knowing what a proper one looks like, and fleetingly he wonders if Mulder's would allow him the luxury of their time and affection for study.
+
+Dain grabs a glass cup from the Gore's cupboards and starts the sink, grimacing when the glass only fills halfway. Back in the den Tyvon is still working on Missus Gore, who's become *increasingly* reluctant.
 
 "Missus Gore," Dain begins, "You've got fliers in the family."
 
@@ -1016,4 +1018,152 @@ Dain chuckles and Tyvon hoots out a croaking laugh himself, "Missus Gore, I thin
 
 "There's no beach in Aretia. It's too cold for old bones." she tips her head against the back of the couch and glares at Tyvon, "And they're all dead so what would you know about what they'd like, rider?"
 
-Tyvon's eyes scrape to
+Tyvon's eyes scrape to Dain who is standing up again, offering the glass cup to Missus Gore. She gets a shaky hold on it, but when Dain releases it completely, the cup slips from her hand and falls to the floor, shattering there between them. Morvadunn is restless at the sound, squawking so loudly even Missus Gore pauses to make sure she's hearing the commotion correctly.
+
+"Agh," She snaps, "These old hands can't even their cane anymore. Pity."
+
+Dain sweeps the pieces that he can away with some of the newsclippings against the tea table, "The bread in the kitchen," Dain begins, "Your entire house smells like it and it looks delicious. If you can manage a loaf as nice as that I'm sure you can manage the cane with our help."
+
+Missus Gore giggles, "Estelle made that. She pulled it out of the stove just before you got here. Help yourself. Tell her to come down will you? She would know if you're lying or not. I don't understand why fliers are suddenly participating with riders anyway..." she begins to ramble on again, shaking rather harshly.
+
+"Dain."
+
+"She's senile."
+
+Tyvon shakes his head, "You think Stern came in here before we did?"
+
+"He had to have." Dain amends feeling his skin pebble.
+
+Missus Gore coughs and it makes her gasp for air, "Bring me a slice as well, rider."
+
+Dain replies, eyes narrowed, "I'm going to check on Mairi."
+
+Tyvon nods.
+
+He double-checks the first floor with alarming swiftness, then ascends the stairs to the second with his alloy-hilted dagger fitted into the palm of his hand. The floorboards betray his careful footing no matter where he steps. He sidles the wall, pies the corners of the two bedrooms on the second floor, and there's nothing. There's not a hint nor hair proving Sloane had been here at all.
+
+Just outside the house Morvadunn is screeching and Dain can hear Stern cursing her for it. It does nothing to help him recover the patience that's evaporating from his pores.
+
+His heart thunders, breaking his ribs as it punches outwards against his chest. Dain whispers her name carefully, *desperately.* But still, there's nothing before climbing the third set of stairs to the final floor that is concealed entirely behind a wall with a yellow door. Carefully he pulls down the handle, swinging it open to reveal Sloane against the floor of the house's master bedroom and a young woman who bears the same features as her elderly mother below wrapped around her in a dominating hold.
+
+"Don't move." She barks, pressing harder against Sloane with the hand that's strapped over his cadet's mouth, "Don't fucking move."
+
+In her hand is a flat and thin kitchen knife; probably the same that had been making even cuts along Missus Gore's bread. Sloane's eyes pull to Dain's immediately. Her pupils are blown so wide he can hardly make out the cerulean that usually surrounds them. Her nostrils flare with every laborious breath she takes against the woman's palm while trying to shake her head side to side.
+
+The floor beneath them is the same color as Dain's forearms, and the understanding is nauseating.
+
+"You hurt her and I'll turn you into Navarrian authorities and watch for the next decade as they experiment on and torture you until you've given up on life or fucking waste away." He flips the dagger in his hand and the woman squirms.
+
+"Don't." She hisses again, "Stop. My mother is downstairs, she's *dying.*"
+
+Sloane makes a miserable noise against the woman's palm, and something in Dain's chest twists. He can't see either of Sloane's hands. He can't even discern whether or not she's still in possession of the dagger he'd watched her take upstairs.
+
+"And you're *already* dead." Dain bites back, taking a challenging step forward.
+
+Estelle's eyes grow so wide that he can see the ring of red around her irises, the telltale indicator that she is, in fact, no longer human. She'll only retain her humanity for an amount of time that Dain is not willing to estimate.
+
+"Let her go, or you desiccate here and now." He leans forward, sickened by the words coming out of his own mouth, "I'll carry your mother up here to see the debris you disintegrate into."
+
+Estelle's eyes water.
+
+"You're all fucking monsters." She nearly shouts it, pressing the knife harder against Sloane's throat.
+
+"The only monster here is you Estelle. She knows you're dead but somehow you were here this morning baking her bread? You'll send her to Malek with that confusion in her heart and mind?"
+
+Estelle keens, she struggles to her feet and takes Sloane with her. The blonde smashes her eyes shut, whimpering.
+
+"Let me go to her," Estelle pleads, "Please, on the couch, let me die next to her. Burn the house with her in it, she doesn't need to be relocated, she's old and weak," Her voice cracks, "Please, let her die here where she's only known love."
+
+Cath sounds off inside the bond, warning Dain, *"Hatchling."*
+
+Dain nods, "Easy, give her to me."
+
+"No." Estelle breaks skin and Sloane groans against the venin's hand, "You'll stab me in the back. That's all Navarrians ever do, lie and *steal.*"
+
+*"Cath can you have Tyvon..."* He chews the inside of his cheek.
+
+Cath burns the bond, not nearly as merciful as Dain somehow still manages to be, *"He knows. Go, now."*
+
+"Downstairs, now. We don't have a single word to exchange at this point; you get to the first floor let my cadet go, and situate yourself next to your mother or she'll die before you."
+
+Estelle screeches at him, Cath does too.
+
+"Choose." Dain snarls.
+
+*"Hatchling, now."*
+
+Time moves more slowly now than it has ever in his life and Dain finds the time to kick himself in the teeth watch Sloane struggle down the steps in time with Estelle. She keeps fighting to keep her eyes locked onto Dain's, and he's only two feet behind them doing the same. He'd assumed Stern had already surveyed the residence with the length of time it had taken him to come and recruit them from the encampment. That Morvadunn was being unnecessarily vocal, that the woman downstairs was only senile, and that Sloane was in no more danger upstairs than he was downstairs.
+
+Dain chews his tongue, rotates the handle of the dagger in his hand. An awful lot of fucking assumptions made for somebody who'd spent the better part of his career admonishing others for doing the same. And of all the people who might suffer the consequences of his negligence, why did it have to be her?
+
+He should've just gone with her, *fuck.*
+
+Tyvon has his sword drawn when the trio enters the den, and Estelle abruptly stops, "I'm letting her go, she can't see me doing something like this."
+
+"I don't give a fuck." Dain snipes, "Hurry up." He realizes, as Sloane keeps her eyes glued to him, that his anger is quickly surmounting his regret and makes everything up until the point that Estelle joins her mother on the couch moot and grey.
+
+Sloane crumples to the floor and Dain picks her up, carrying her to Tyvon and stepping over the knife that had been held against her, "I'll get Stern and see you back at the encampment."
+
+Tyvon carries twin rage in his eyes and reaches out to gently pat Sloane's hunched shoulders.
+
+"Yeah."
+
+Is all he says back, watching Dain leave with the first-year plastered against his chest, her arms wound tightly around his neck.
+
+Outside it's pouring, and Dain stands beneath the five feet of protection that he gets from a faux roof hanging above the front door. He's only been outside a total of one second when Morvadunn comes trotting over, wings hiked up with water rolling off of them effortlessly. She takes to them at an angle, carefully sniffing at the top of Sloane's head and then Dain.
+
+There's a moment where Dain's magic tugs upwards; at first he chalks it up to Sloane's signet but it's not quite the same feeling. The brunette faces down Morvadunn and the gryphon blinks at him, tilting her head enough that it makes Dain wonder. He's not sure the range of sounds gryphons usually make, but the low vibrating trill she chirps at them, Dain is sure isn't anything usual. She sounds... defeated, and behind her is Stern, standing exactly where he'd been prior and looking just as much.
+
+"You failed." Stern mocks from where he stands and somehow his words don't deliver the same impact that his current facial expression does, "Some wingleader you are."
+
+Is what he spills out, but his face is like Morvadunn's in some way.
+
+*Sad.*
+
+Dain lets Morvadunn finish inspecting Sloane, then watches curiously as she returns to her flier and sends a hindleg kick out against his knee; Sloane jumps at the sound the impact makes and then again at the Major's scream. The blonde props her head up against Dain enough to witness Stern gripping his knee, the bone jutting at an unnatural angle beneath the skin.
+
+She shivers then curls up against him again.
+
+*"Bring Thoirt's at once."*
+
+Dain lifts his chin to Stern, *"Moving."*
+
+"I'm fine." Sloane whispers against his neck, "Don't take me back like this, please. I had a lapse in judgement, I'm sorry."
+
+*"What about Tyvon?"* Dain asks his Swordtail.
+
+*"The gryphon and her human will handle the rest."*
+
+"Cath's orders."
+
+She wriggles in his arms but squeezes around him harder as the rain soaks them both, "I'm not weak like you think I am."
+
+"I don't think you're weak, trust me."
+
+"How am I supposed to trust you when you won't even lie to me." Her voice stutters and her tears are as warm against his clavicle as the rain is.
+
+"Nothing that happened in there is anything you need to apologize for." Dain assures her, "You were failed by all three of us just now; don't make it your fault."
+
+"They're going to kill Missus Gore." She wails, "Estelle had been begging her to leave, she won't leave."
+
+He bounces her against him, then drags his hand supporting her back to clasp around the back of her neck and shoves her face into his neck, "It's not your fault."
+
+"That's not what it feels like!"
+
+He clears his throat and lets his hand fall downwards to her back again rubbing in gentle motions, and then after some time, while the rain is at its heaviest and he crosses through Draithus's eastern city gates Sloane's crying has become soft huffs for air.
+
+All of it is unfair.
+
+Riders and fliers had the privilege of being able to concern themselves with the progression of the war, while the vast majority of the people whose lives were contingent upon that progression had no means of influencing it. They were given little more than the opportunity to abandon their homes and hope that wherever they went next was of less military significance than wherever they'd come from.
+
+And Sloane had come from a world not too dissimilar.
+
+The acquisition of a dragon hadn't divorced her from it, nor had it reconciled her with any of it. She'd made it abundantly clear to him during her Threshing that she wanted nothing to do with this fucking war, and now she was being made to participate in the very circumstances she'd wanted no part in. She was looking directly into the mouth that ripped her own family apart and watching it happen to another.
+
+He's not sure what relation Stern had to this family in particular, or why he waited outside for what played out to conclude. He's not even sure if killing the citizens was a legitimate order the Major had; Dain's orders were to obey the order of the senior officer that his group would be assigned to and he *had.* He'd sent Sloane three stories up to an uncertain scenario and watched her back disappear to it. 
+
+Estelle must've afforded Sloane considerably more insight into the circumstances of her family than Dain and Tyvon had been privy to downstairs.
+
+It's all morbid.
+
+"I know." He replies finally, though it's mostly for himself.
