@@ -1,20 +1,24 @@
-The integration of gryphons into a riot's ranks never fails to interest Dain. Cath prefers them at the front and flanks because their incredible bursts of speed let them navigate airspace much more efficiently and covertly than dragons. Dain agrees; while he might not be a general amongst dragons, he trusts the treasury of strategic and tactical knowledge in Cath's mind. That same reasoning places gryphons toward the tail of the riot for peripheral security, and their smaller profiles afford them considerable advantages in reconnaissance. They can also deviate from and reintegrate into formation with considerably less disruption.
+The integration of gryphons into a riot's ranks never fails to interest Dain. Cath prefers them at the front and flanks for their incredible bursts of speed that allow them to navigate airspace much more efficiently and covertly than dragons. They can also deviate from and reintegrate into formation with considerably less disruption. 
+
+That same reasoning places gryphons where they maintain peripheral security; their smaller profiles afford them considerable advantages in reconnaissance. And Dain agrees because while his Red might not be a general amongst dragons, he has always benefitted from trusting the strategic and tactical knowledge in Cath's mind.
 
 Alone, gryphons are a threat, but with their fliers operating in tandem with riders and dragons, the combined formations are nearly unparalleled.
 
-The fliers, assembled separately from their furred and feathered bonds, are considerably more poised and composed than their counterparts dressed in rider black. Dragons and gryphons alike watch their respective humans with apparent disinterest, excluding Cath, who's a bit further off from his own formation. He's watching Dain, who cocks his head in greeting before turning back to the valley teeming with humans.
+The fliers, who are assembled separately from their furred and feathered bonds, are considerably more poised and composed than their counterparts who don rider black and prefer impenetrable scale. In a formation of their own, dragons and gryphons alike watch their respective humans with apparent disinterest, excluding Cath, who's a bit further off from his peers. The Swordtail watches his rider, who cocks his head in greeting before turning back to examine the valley teeming with humans.
 
 "Sawyer's squad leader now," Matthias announces.
 
-Her voice is nearly drowned out by the squabbling of two medium-sized gryphons plucking at each other's wings. Their fliers break ranks to intervene, and Dain turns away from the ruckus to observe her. The information she's regurgitating isn't news to him; Sawyer's promotion had followed Matthias's own, but Dain nods anyway.
+Her voice is nearly drowned out by the squabbling of two gryphons plucking at each other's wings. Their fliers break ranks to intervene, and Dain turns away from the ruckus to focus on her. 
 
-"Tail Section, squad three from Second Wing is accompanying you guys, along with Tyvon Varen. You might want to keep an eye on Ridoc around that one, by the way."
+The information she's regurgitating isn't news to him; Sawyer's promotion had followed Matthias's own, but Dain nods anyway.
 
-Something in him churns at the knowledge that it'll be Tyvon and not Eleni. Dain side-eyes Matthias.
+She continues casually, "Tail Section, squad three from Second Wing is accompanying you guys, along with Tyvon Varen. You might want to keep an eye on Ridoc around that one, by the way."
+
+Something in Dain churns at the knowledge that it'll be Tyvon and not Eleni. He side-eyes Matthias.
 
 "Why's that?"
 
-"They've been in and out of each other's beds since our first year."
+"They've been aquainted since last year."
 
 He grimaces and Matthias giggles, hands shooting up, defeated, and behind her Professor Kiandra saunters to where Professor Devera is waiting with her arms crossed, "Look, Ridoc is *not* choosy; the stipulations are good face, great body, good enough." When Dain's face scrunches up in distaste Matthias grins widely, "His words, not mine."
 
@@ -22,39 +26,55 @@ The two of them stand just ahead of the small formation, and Cath, looming over 
 
 "Are you and Sawyer not a—"
 
-She slices across her throat with her hand before jackknifing it toward Sawyer, who's being clapped on the back in celebration of something Dain isn't privy to. "We've had our share of fair weather, no Sir."
+She slices across her throat with her hand before jackknifing it toward Sawyer. He's being clapped on the back in celebration of something Dain isn't privy to. 
 
-"Didn't mean to assume." Dain does a final head count as the last of the fliers emerge and Professor Kiandra assumes her position to the left of the formation. He swallows and feigns relatability. His attention drifts from the two squads ahead of him to the gryphons standing to Cath's left.
+"We've had our share of fair weather, no Sir."
+
+"Didn't mean to assume." 
+
+Dain does a final head count as the last of the fliers emerge and Professor Kiandra assumes her position to the left of the formation. He swallows and feigns relatability. His attention drifts from the two squads ahead of him to the gryphons standing to Cath's left.
 
 "Wait, why are there..." He counts them again. "Ten additional fliers?"
 
-The largest gryphon present, one which is rich, chocolate brown in color with reddish wings, only reaches to about halfway up Cath's shoulder; its feathered head, swiveling about, stops just a foot or two before his Swordtail's knee. Upon further viewing, the valley is filled with magnificent colors.
+Matthias's face lifts from where she'd been scanning Devera's heavily annotated approval of independent training for Sloane.
 
-Matthias's face lifts from where she'd been scanning Devera's written approval of his proposal for Mairi, "Oh, Professor Kiandra pulled the fliers from one additional squad per Wing before muster this morning. As of now numbers are forty-four, including the additional fliers, and, since a wingleader is accompanying, you're first-in-command to them all with Varen to hold you up."
+"Oh, Professor Kiandra pulled some additional bodies before muster this morning. As of now numbers are forty-four, including the additional fliers, and, since a wingleader is accompanying, you're first-in-command to them all with Varen to hold you up."
 
 *"Are you commanding the riot?"*
 
 Cath's chin lifts, *"I have no desire. We will defer to Sliseag for communications with the others."*
 
-*"Huh."* Dain peeks at the other Red Swordtail who is crouched between Cath and the rest of the riot. 
+*"Huh."* 
+
+Dain peeks at the other Red Swordtail who is crouched between Cath and the rest of the riot. 
 
 "Did she tell you why?" he presses his tongue against his canines, checking for any leftovers from his scant breakfast.
 
-"They speak Krovlish. Apparently a good bit of the locals that hadn't evacuated the day of the attack are older or loyalists and were left behind again. Naturally they're reluctant to accept the help of Navarre's mass-manufactured death weapons." Matthias goes back to reading Devera's scroll, "And I was thinking it'd be only some dozens left, but according to the return Riot's report, there's actually a few hundred."
+"Poromiel is requesting more Krovlish speakers. Apparently a good bit of the locals that hadn't evacuated the day of the attack are older or refusing and were left behind again. Naturally they're reluctant to accept the help of riders." Matthias goes back to reading Devera's scroll, "And, I was thinking it'd be only some dozens left, but according to the return Riot's report, there's actually a few hundred."
 
 Dain grimaces.
 
-Part of him immediately understands the Krovlan citizens' reluctance to venture into Navarre's provinces, considering the lies they've been fed and the treatment of fliers. He wouldn't be keen to go himself and would likely opt for the more dangerous alternative: north to Cygnisen. You'd have to be crazy or desperate to waltz into the territories of a kingdom concealing the true nature of what lies beyond its borders from its own people while subjecting yours to a cruel death.
+Part of him immediately understands the Krovlan citizens' reluctance to venture into Navarre's provinces, considering the lies they've been fed and the treatment of fliers. He wouldn't be keen to go himself and would likely opt for the more dangerous alternative: north to Cygnisen.
 
-"There's tons of Braevi Drifts in the Outer Quarter setting up makeshift housing for the citizens coming in. Hopefully they'll have everything ready in enough time." Dain informs, brought back to Aretia by the rustling of parchment as Matthias rerolls Devera's scroll, "But I have a feeling they'll be migrating along the cliffside once they're all stable enough to."
+Naturally you'd have to be crazy or desperate to waltz into the territories of a kingdom concealing the true nature of what lies beyond its borders from its own people while subjecting yours to a cruel death.
+
+"There's tons of Braevi Drifts in the Outer Quarter setting up makeshift housing for the citizens coming in. Hopefully they'll have everything ready in enough time." Dain informs; he's brought back to Aretia by the rustling of parchment as Matthias rerolls Devera's scroll, 
+
+"I have a feeling they'll migrate back to the southern cliffsides once they're all stable enough to."
 
 Matthias whistles, "You planning on bringing them all in?"
 
-"I've got four days, it's more than enough time." Dain declares. "It's Navarre's turn to provide reparations for sentencing them to a certain death."
+"It's Navarre's turn to provide reparations for sentencing them to a certain death." Dain declares.
 
-Her brows float upwards, "I like where your head's at, and Sloane's too." she points to the neatly stood ranks, where Sloane's turned and speaking animatedly with Tink Halson. Dain stiffens a bit, worried. "Don't worry, she's just apologizing," Matthias assures him with a dismissive shrug, "She gets entirely too reactive around you and I think Imogen has been climbing in her ass about it."
+Her brows float upwards, "I like where your head's at, and Sloane's too." she points to the neatly stood ranks, where Sloane's turned and speaking animatedly with Tink Halson. Dain stiffens a bit, worried. 
 
-Dain knows she means that aggressive part of Sloane that he'd never seen in her brother, but all his mind comes up with is the furious blush on her face when he'd praised her last night for almost breaking Cianna's neck.
+"Don't worry, she's just apologizing," Matthias assures him with a dismissive shrug, "She gets entirely too reactive around you and I think Imogen has been climbing in her ass about it."
+
+He knows she means that confrontational part of Sloane that he'd never seen in her brother, but all his mind comes up with is the furious blush on her face when he'd praised her last night for almost breaking Cianna's neck.
+
+
+
+ediy from heee
 
 "Is Imogen better?" he wonders aloud while watching her ahead, arms crossed and expectant behind Sloane, whose eyes are still lowered in apology while speaking to Halson, "I was with Tavis a few mornings ago—"
 

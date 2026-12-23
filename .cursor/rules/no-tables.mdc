@@ -1,0 +1,12 @@
+---
+description: Prohibits tables in all agent responses
+alwaysApply: true
+---
+
+# No Tables
+
+Do not use markdown tables, HTML tables, or table-like layouts in responses.
+
+Present comparisons, revisions, options, and line-level feedback using prose, headings, or bullet lists instead.
+
+This prohibition applies even when another rule recommends or requires a table. The no-table preference takes precedence.
