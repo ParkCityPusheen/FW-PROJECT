@@ -1,8 +1,8 @@
 The integration of gryphons into a riot's ranks never fails to interest Dain.
 
-He and Cath both prefer gryphons at the front and flanks, where their bursts of speed let them navigate airspace more efficiently and covertly than dragons. They can leave and rejoin formation with little disruption, making them ideal for peripheral security and reconnaissance. Alone, gryphons are formidable in their own right, but operating in tandem with dragons, the combined formations are nearly unparalleled.
+He and Cath both prefer gryphons at the front and flanks, where their bursts of speed let them navigate airspace more efficiently and covertly than dragons. They can leave and rejoin formation with little disruption, making them ideal for peripheral security and reconnaissance. Alone, gryphons are formidable, but operating in tandem with dragons, the combined formations are nearly unparalleled.
 
-The fliers, assembled separately from their furred and feathered bonds, seem considerably more poised and composed than their counterparts who don rider black and prefer impenetrable scale. 
+The fliers, assembled separately from their furred and feathered bonds, seem considerably more poised and composed than the riders. 
 
 In formations of their own, dragons and gryphons watch their respective humans with apparent disinterest, excluding Cath, who's strayed further from his peers.
 
@@ -22,9 +22,11 @@ She waggles her eyebrows.
 
 "They've been aquainted since last year."
 
-He grimaces and Matthias giggles, hands shooting up, defeated, behind her Professor Kiandra saunters to where Professor Devera is waiting with her arms crossed, "Look, Ridoc is *not* choosy; the stipulations are good face, great body, good enough." 
+He grimaces. Matthias giggles, hands shooting up in defeat. Behind her, Professor Kiandra saunters to where Professor Devera is waiting with her arms crossed.
 
-When Dain's face scrunches up in distaste Matthias grins widely, "His words, not mine."
+"Look, Ridoc is *not* choosy; the stipulations are good face, great body, good enough."
+
+When Dain's face scrunches up in distaste, Matthias grins widely. "His words, not mine."
 
 The two of them stand ahead of the small formation, and Cath, looming over the gryphons beyond the ranks of humans, watches both his rider and Feirge's with sharp eyes.
 
@@ -34,15 +36,17 @@ She slices across her throat with her hand before jackknifing it toward Sawyer b
 
 "We've had our share of fair weather, but no."
 
-"Didn't mean to assume." 
+"Didn't mean to assume."
 
-Dain does a final head count as the last of the fliers emerge and Professor Kiandra assumes her position to the left of the formation. He swallows and feigns relatability. His attention drifts from the two squads ahead of him to the gryphons standing to Cath's left.
+He swallows and feigns relatability.
+
+Dain does a final head count as the last of the fliers emerge and Professor Kiandra assumes her position to the left of the formation. His attention drifts from the two squads ahead of him to the gryphons standing to Cath's left.
 
 "Wait, why are there..." He counts them again. "Ten additional fliers?"
 
 Matthias's looks away from where she'd been scanning Devera's heavily annotated version of Dain's training plan for Sloane.
 
-"Oh, Professor Kiandra pulled some additional bodies before muster this morning. As of now numbers are forty-four, including the additional fliers, and, since a wingleader is accompanying, you're first-in-command to them all with Varen to hold you up."
+"Oh, Professor Kiandra pulled some additional bodies before muster this morning. As of now numbers are forty-four, including the additional fliers, and, since a wingleader is accompanying, you're first-in-command to them all with Varen supporting you."
 
 *"Are you commanding the riot?"*
 
@@ -60,13 +64,13 @@ Dain grimaces.
 
 Part of him immediately understands the Krovlan citizens' reluctance to venture into Navarre's provinces. He wouldn't be keen to go himself and would likely opt for the more dangerous alternative: north to Cygnisen. You'd have to be crazy or desperate to waltz into the territories of a kingdom concealing the true nature of what lies beyond its borders from its own people while subjecting yours to a cruel death.
 
-"There's tons of Braevi Drifts in the Outer Quarter setting up makeshift housing for the citizens coming in. Hopefully they'll have everything ready in enough time." Dain informs; he's brought back to Aretia by the rustling of parchment as Matthias rerolls Devera's scroll, 
+"Some of the displaced Braevi fliers are also in the Outer Quarter setting up hostles for the citizens coming in. Hopefully they'll have everything ready in enough time." Dain informs; the rustling of parchment draws him back as Matthias rerolls Devera's scroll, 
 
 "I doubt the housing will need to be permanent. Most will probably migrate back towards the southern cliffsides once they’re stable enough to return."
 
 Matthias whistles, "All few hundred of them?"
 
-“All of them, if they’ll come. It’s Navarre’s turn to provide reparations for sentencing them to certain death, though I doubt that will make them feel safe here,” Dain declares.
+“Every last one, if they’ll come. It’s Navarre’s turn to provide reparations for sentencing them to certain death, though I doubt that will make them feel safe here,” Dain declares.
 
 Her brows float upwards, "I like where your head's at, and Sloane's too." she points to the neatly stood ranks, where Sloane's turned and speaking animatedly with Tink Halson. Dain stiffens a bit, worried. 
 
@@ -78,17 +82,15 @@ He knows she means that confrontational part of Sloane that he'd never once seen
 
 "Were you?" Matthias's eyes are wide, round with shock, "Did Violet tell you?"
 
-He nearly asks for clarification.
-
-Dain shakes his head, he prepares a "don't tell me either," but Matthias isn't the type and proves his point further by dropping the subject entirely.
+He nearly asks for clarification, but catches himself. Dain shakes his head and Matthias drops the subject entirely. Clearly, there are other things not meant for him circulating; fine.
 
 "She's getting better, still grieving."
 
-Dain wishes he could help her without getting cracked across the jaw for suggesting she train a second signet that she never wanted him to know about. Then again, maybe he should do it regardless; not like anyone really wanted to hear him speak besides Kaia and Ri. And Tavis had provided incentive that Dain wasn't sure he wanted to pursue yet.
+Dain wishes he could support Imogen in more ways than getting cracked across the jaw for suggesting she train a second signet that she never wanted him to know about. Then again, maybe he should do it regardless; not like anyone really wanted to hear him speak besides Kaia and Ri. And Tavis had provided incentive that Dain wasn't sure he wanted to pursue yet.
 
-*"You should recruit more allies."*
+*"Recruit more allies."*
 
-Cath's voice pulls his focus and his dragon regards him with lazy marigold eyes and the rider looks back over at the two marked ones.
+Cath's voice pulls his focus to where his dragon regards him with lazy marigold eyes,
 
 *"For what?"*
 
@@ -102,39 +104,39 @@ Dain's head swings side to side, *"My signet-"*
 
 *"No, not signet. If magic were the only measure of might, the King of your Kingdom would bear none yet his word is final for even those privileged to ride dragonback, is it not?"* Dain's answer is a knowing quiet and Cath tucks his tail against his body, pleased that his point has been made, *"But you can only achieve so much on your own, Hatchling."*
 
-Of course, Cath isn't wrong; he's not even sure exactly how he and Cath are supposed to be helping Andarna and therefore Violet but apparently that was happening successfully enough, and, from the sounds of it, with the help of Cath's own friends.
+Cath isn't wrong; he's not even sure exactly how he and Cath are supposed to be helping Andarna and therefore Violet, but apparently that was happening successfully enough, and, from the sounds of it, with the help of Cath's own friends.
 
-*"Maybe next time I get a moment with her."* Dain acquiesces timidly, *"Do you... like her dragon?"*
+*"Maybe next time I get a moment with Imogen, I'll try and talk with her again."* Dain acquiesces timidly, *"Do you... like her dragon?"*
 
-Cath snorts up ahead this time and Sliseag's eyes slide from Red Swordtail to human, Dain Aetos, *"Like Glane? A better question might be does Glane fancy me, and will her human, you?"*
+Cath snorts up ahead this time and Sliseag's eyes slide from Red Swordtail to Dain, *"Like Glane?"* He repeats, slowly, incredulously, *"A better question might be does Glane fancy me, and will her human, you?"*
 
 *"I think Imogen likes me."*
 
 *"As do I."*
 
-Their eyes lock, and eventually Dain looks away, eyes zeroing on Sloane again when Matthias speaks, "See, that went well."
+Their eyes lock, and eventually Dain looks away, eyes zeroing on Sloane again as Matthias speaks, "See, that went well."
 
-Imogen is walking away from Halson and Sloane, who are shaking hands. It seems amicable enough; Dain smiles,
+Imogen is walking away from Halson and Sloane; the first-years are shaking hands. It seems amicable enough; Dain smiles,
 
 "Enough to be left unattended."
 
 "Seems like it," She turns to Dain, handing him the scroll, "And the two of you together for four days?"
 
-He tips his head side to side whimsically thinking about how hungry Sloane was to hear his proposal to Devera, "You with the Wing?"
+He tips his head side to side, thinking about how hungry Sloane was to hear his proposal to Devera, "You with the Wing?"
 
 She scoffs and claps his shoulder.
 
 "Our wingleader organizes patrols and watches up to a week in advance, and down to emergency relief-so that's handled. Regarding class attendance, he also has additional duty written up for deviants, as well as supplementary duty."
 
-Dain sucks his teeth, "And what even are the Aretian additional assigned duties?"
+Dain sucks his teeth, testing her idly, "And what even are the Aretian additional assigned duties?"
 
 "Mess Hall, or kitchen duty. Service Quarter; laundry and cleaning." She taps her chin, "Newly assigned, since Draithus; Barracks Post, or floor watch."
 
-"Good." he swears Sloane looks right at him, "It's not any more or less of a workload in comparison to Basgiath."
+"Good." he swears Sloane is looking right at him as she also breaks away from Halson, "It's not any more or less of a workload in comparison to Basgiath."
 
 Matthias tracks his gaze, "Well you've figured it out for me even after we've returned to campus."
 
-"Should be easy to stay ahead then?" Matthias nods and they both look back to Sloane; she waves to Dain and he clears his throat before waving back.
+"Should be easy to stay ahead then?" She nods and they both look to Sloane; she waves at Dain and he clears his throat before waving back, peturberd.
 
 "Looks like you two really will be fine."
 
@@ -150,61 +152,60 @@ He has no doubt Matthias can navigate similar circumstances, but it doesn't stop
 
 *"Mind your superiors, Hatchling."*
 
-The concern for Matthias slips and Dain looks over to where the professors have begun speaking ahead of their ranks.
+His concern for Matthias slips, and Dain's attention tunnels to the professors speaking ahead of their ranks.
 
-"We'll take to the skies in the next ten minutes and maintain our encampment between Medaro Pass and Draithus for four days as a final attempt in evacuating the city." She points to Dain, "Wingleader Aetos, all findings and reports reach your desk before mine, understood?"
+"We'll take to the skies in the next ten minutes and maintain our encampment between Medaro Pass and Draithus for four days as a final attempt in assissting with evacuating the city." She points to Dain, "Wingleader Aetos, all findings and reports reach your desk before mine, understood?"
 
 Dain buttons up his posture before responding, "Yes, Professor." 
 
-Devera claps her hands together and holds them clasped at the palms against her chest, "Perfect, Cadet Varen will be your acting second-in-command. Further instruction will be given to the two of you upon arrival. Prepare for departure at once."
+Devera claps her hands together and holds them clasped at the palms against her chest, "Cadet Varen will be your acting second-in-command. Further instruction will be given to the two of you upon arrival. Prepare for departure at once."
 
 He stays planted ahead of the two squads until Devera rejoins Professor Kiandra several yards away. The two exchange a few words before ascending into the skies, the first flier and rider to hover above the formation.
 
-Dain lets Cath's magic thunder through his flesh, wielding his lesser magic to amplify his voice as Devera had.
+Dain lets Cath's magic thunder through his flesh, wielding to amplify his voice as Devera had.
 
-"Anyone missing anything?" He begins, jerking a thumb to Cath as the Red breaks away from the formation and towards Dain, "I can get you a few more minutes." 
+"Anyone forgetting anything?" He begins, jerking a thumb to Cath as the Red breaks away from the formation and towards Dain.
 
-There's a collective swinging of heads, a few thumbs hoisted upwards, and some whispering before Dain speaks again, and the squads break away for their own bonds to avoid Cath's slow approach, "We're assuming a double-diamond formation while launched; gryphon at a higher altitude, and dragons just below."
+There's a collective swinging of heads, a few thumbs hoisted upwards, and some whispering before Dain speaks again. The squads break away for their own bonds to avoid Cath's slow approach, "We're assuming a double-diamond formation while launched; gryphon at a higher altitude, and dragons just below."
 
-He brandishes a hand to Sawyer, "Henrick will lead the Riot there, Bragen likewise for the drift, as discussed prior, and Cath and I flanking both. That's all."
+He brandishes a hand to Sawyer, "Henrick will lead the Riot there, Bragen likewise for the drift, as discussed prior, Tyvon and I will scout. That's all; they're yours Sawyer."
 
-"For our flight," Dain hears Sawyer call out, "Make sure you've shit or pissed if you need to. First years will be center soaring and second years surrounding, riot and drift." Their formation has broken and formed a semicircle around the freckled Luceran while he gives a secondary briefing, "I think we're good to go now then, if everyone's ready?"
+"Clock's ticking," Sawyer call out, "Make sure you've shit or pissed if you need to. First years will be center soaring and second years surrounding, riot and drift." Their formation has broken and formed a semicircle around the freckled Luceran while he gives a secondary briefing, "I think we're good to go now then, Dain, if everyone's ready?"
 
 "You know, I think I'd prefer to stand around the remaining five minutes." Ridoc pipes up while pulling on his flight jacket. His curls are unruly and unkempt, probably not brushed since the wind will claim them all, much like Dain's own. He usually didn't attempt to tame his own hair whenever flight was a first priority of the day.
 
-Tyvon makes a strangled noise of disapproval before casting a disapproving look upon Ridoc, "You got your orders, Gamlin."
+Tyvon makes a strangled noise of concern before casting a disapproving look upon Ridoc, "You got your orders, Gamlin."
 
-"I like when you're mean to me, *Tyvon.*" Ridoc coos with two hands over his mouth, shoulders jumping with feigned interest, "Can't wait to see you in action."
+"I like when you're mean to me, *Tyvon.*" Ridoc coos with two hands over his mouth, shoulders jumping with feigned offense, "Can't wait to see you in action."
 
-"Doing what? Helping old people out of their crumbling houses?" Tyvon begins, sarcastic and irritated, "Please be serious."
+"Doing what? Helping truamatized civilians out of their crumbling houses?" Tyvon begins, sarcastic and irritated, "Please be serious."
 
-Ridoc wiggles his neat brows, "I am being serious. You can come bathe me in the river when-"
+Ridoc wiggles his neat brows, "I am being serious. Once all is good and well, you can come bathe me with me in the river and-"
 
-"Okay." Tyvon spins on his heels and forces out an exasperated breath. To Dain, with a glowing red face, he weakly mutters, "See you in the sky."
+"That's enough." Tyvon spins on his heels and forces out an exasperated breath. To Dain, with a glowing red face, he weakly mutters, "See you in the sky."
 
 Dain takes just a second before grinning and shrugging, "See you in the river, Tyvon."
 
-Ridoc skips over to Sawyer, giggling when Tyvon punches the wingleader in the shoulder. Dain mounts Cath with a smile, and they launch, the last duo to leave the valley for Draithus.
+Ridoc skips over to Sawyer, giggling when Tyvon punches the wingleader in the shoulder and the cadets all watch while the gryphon ascend the skies first, then the dragons with their riders once the space is afforded to them.
+
+Dain mounts Cath with a smile, and they launch, the last duo to leave the valley for Draithus.
 
 ---
 
-*"We will help Andarna."*
+*"Andarna has formally requested our assistance."*
 
 Dain likes to tell himself he knows his Red better than other cadets know their own dragons because Cath had been willing to entertain Dain's curiosities to a much greater extent than his draconic peers had with their own riders. Semantics, for example, are important when conversing with Cath.
 
-He speaks forwardly, without rhyme and only reason when on official business, and painfully sardonically regarding personal matters. So, the way he'd just randomly blasted this mandate regarding Andarna flags all of Dain's existence to the bond. His Swordtail's wings pin perfectly at the sides of his scaled body as they glide across the rolling plains that lead to Medaro Pass.
+He speaks forwardly, with only reason and no rhyme when on official business, and painfully sardonically regarding personal matters. So, the way he'd just randomly blasted this mandate regarding Andarna puts all of Dain on alert through the bond. His Swordtail's wings pin perfectly at the sides of his scaled body as they glide across the rolling plains that lead to Medaro Pass.
 
-His new flight jacket is stiff as fuck and the seam along the collar is irritating his neck, but Dain forces himself to ignore it. He has no idea how to tailor his own clothing and doesn't plan to start now.
 
 *"Not Tairn?"* Dain carefully begins, *"Or Violet?"*
 
-Cath's wings plunge downwards and thrust them upwards to where the drift soars above scales, *"It is all the same."*
+His new flight jacket is stiff as fuck and the seam along the collar is irritating his neck, but Dain forces himself to ignore it. He has no idea how to tailor his own clothing and doesn't plan to start now.
 
-Dain squeezes his thighs against Cath, *"Does it not make a difference for only you?"*
+Cath plunges his wings downwards and thrusts them upwards to where the drift soars above scales, *"It is all the same. You have been tasked by the Empyrean and will do as commanded, as per your Codex."*
 
-*"You have been tasked by the Empyrean and will do as commanded, as per your Codex."*
-
-*"Heard."* his hands twitch against the pommels, *"So what exactly are my orders then?"*
+*"Heard."* his hands twitch against the pommels and Dain squeezes his thighs against Cath, *"...So what exactly are my orders then?"*
 
 Cath's head turns enough to glare at Dain over his ruby shoulder, *"To obey mine."*
 
@@ -214,209 +215,253 @@ Cath's head turns enough to glare at Dain over his ruby shoulder, *"To obey mine
 
 Dain's brows pinch and his mouth twists downwards, *"I do not."*
 
-*"Remember the unnecessary bragging about that swine organizing the sabotage that had been carried out in these very mountains?"* Cath hisses, tipping diagonally towards the Esben Mountains southeast of them, *"And your promotion to wingleader, and-"*
+*"Remember the unnecessary bragging about that swine organizing the year end assessment?"* Cath hisses, tipping diagonally towards the Esben Mountains southeast of them, *"And your promotion to wingleader, and-"*
 
-*"Okay, I get it."* He slaps his hand against a scale, *"But I'd like to testify that who I was able to be then and who I am now are entirely different."*
+*"Alright, alright, I get it."* He slaps his hand against a scale so hard that his hand stings, then rubs over it softly after Cath chuckles at him, *"But I'd like to testify that who I was able to be then and who I am now are entirely different."*
 
-*"I would like to agree."*
+*"Yes, you have shown impressive growth, though, later than I would have liked."*
 
-*"Then maybe you could test me? Trust me even. Because you want to."*
+*"I could plan and prepare better with more information."*
+
+Cath sniffs, *"Only your participation is required, and you will."*
+
+*"Yes obviously,"* Dain responds with the same venemous irritation, *"But I could plan and prepare for her, and subsequently Tairn and Sgaeyl, if they all need me to, don't you think?"*
 
 *"I do."*
 
 *"...Then what am I actually doing?"*
 
+His Swordtail is quiet, but he relents and Dain can't help but grin.
+
 *"Relocating my den from the Vale to the Aretian caves."*
 
-Dain's entire body tingles.
-
-His head lifts, pulled upwards as Cath drops low and behind the first diamond, then entirely underneath it. Dain peers upwards and makes out Sloane, tucked low against Thoirt to keep her seat.
+Dain's entire body tingles. His head lifts as Cath drops low and behind the first diamond, then entirely underneath it. Dain peers above them and makes out Sloane, tucked securely against Thoirt to keep her seat.
 
 *"I'm absolutely not saying that I don't want to help or participate but-"*
 
-*"You do not get a choice,"* Cath snarls, neck twisting so he can cast a steel glare on his rider, *"I am not leaving you in Tairn's den whilst I'm away for over a week. Nor will I leave mine unattended."*
+*"Again, you do not get a choice,"* Cath snarls, neck twisting so he can cast a steel glare on his rider, *"I am not leaving you in Tairn's den whilst I'm away for over a week, you will not go unattended."*
 
 Dain rubs his thumbs into the pommels, *"Why would we be gone for a week? It's only an eighteen-hour flight."*
 
 *"You shall see."* Is all Cath gives.
 
-Dain naturally has more questions. 
+Dain, naturally, has more questions. 
 
-Like how exactly is relocating a den of Reds helping the only irid on the Continent, and one of the only Black dragons all the same.
+Like how exactly is relocating a den of Reds helping the only irid on the Continent, and one of the only Black dragons all the same. And how many Reds are in this den? If there are any other riders bonded to Reds in Cath's den, are they coming too?
 
-Who will permit him to miss a week of class?
+Will the Empyrean demand Basgiath permit him to miss a week of class?
 
-Are they transporting eggs too?
-
-Couldn't they *please* just fly?
+Are they transporting the den's eggs too?
 
 If they're traveling by foot, talon, then did they plan to scale the escarpment separating Tyrrendor from the rest of Navarre? Unless there was a path for dragons, the Crowne's Steppe was over a one-thousand-foot drop from Tyrrendor into Deaconshire or Calldyr depending on where you were coming from. And while dropping down could be considerably less challenging, climbing it seemed a much more futile option. Assuming a dragon was going to climb it.
 
 The wingleader steals a glance at Sloane and Thoirt again. 
 
-Sloane's wearing armor he'd never seen her in before, and her left arm is mostly exposed. Her winding rebellion relic is visible swirling up her arm from beneath sleek vambraces to where it's hidden again under twin pauldrons. Dain's head tips forward to get a better look and Cath allows him to borrow his eyes, this way the rider can properly make out the engraved swirls identical to the relic itself.
+Sloane's wearing armor he'd never seen her in before. Her left arm is mostly exposed and he follows her winding rebellion relic, swirling up her arm from beneath sleek vambraces to where it's hidden under thin, twin pauldrons. Dain's head tips forward to get a better look and Cath instincively lends his eyes. This way, Dain can properly make out the engraved swirls identical to the relic itself.
 
 It looks expensive.
 
-Cath jerks to the right suddenly, and Dain grips the pommels so he's not flung into Malek's domain.
+Cath breaks right suddenly, and Dain grips the pommels so he's not flung into Malek's domain.
 
 *"What the fuck was that for?!"* he thunders at Cath, "Dick!"
 
-Cath snickers at Dain and ahead of them Thoirt drops out of formation; Cath is careful that their wings don't touch, but even so the two are unnecessarily close.
+The Red snickers at Dain as Thoirt drops out of formation; Cath is careful that their wings don't touch, but even so the two are unnecessarily close.
 
 *"I'm just helping you get a better look."*
 
-Dain blinks, practically squeezing his eyelids together as the magic seeps away from his eyes and his eyesight shifts from Cath's back to his own.
+Dain blinks, practically squeezing his eyelids together as the magic seeps and his eyesight shifts from Cath's back to his own.
 
-*"No, you may observe as you see fit."*
+*"Now, you may observe as you see fit."*
 
-*"This is completely unnecessary. Did you even ask Sliseag if we could break formation?"*
+Dain feels his neck get hot, and then his face. *"This is completely unnecessary. Did you even ask Sliseag if we could break formation?"*
 
-*"We are not in formation to begin with, Hatchling."*
+*"We are not in the formation to begin with, Hatchling."*
 
 Fuck, he's right.
 
-Dain's jaw works once and he turns to where Sloane is watching him with a concerned look, then back to her spot in the formation that has already been absorbed to keep the riot tight.
+Dain's jaw works once and he turns to where Sloane is watching him with a concerned look, and back to her spot in the formation that has already been absorbed to keep the riot tight.
 
-*"Now she's going to be here the rest of the flight, for no reason."*
+*"Now they're going to be here the rest of the flight, for no reason."*
 
 *"Hardly for no reason."* Cath remarks nefariously, *"You have permission to ogle Thoirt instead, if you so please."*
 
-Dain draws back in his seat and Cath yanks him back into the proper position for their current speed, *"No offense, but I'd rather not."*
+Dain draws up in his seat and Cath yanks him back into the proper position for their current speed, *"No offense, but I'd rather not."*
 
 Cath's jaw drops open and smoke billows ahead of Dain. He covers his face as they fly through it.
 
-*"Oh, I am very much aware, Dain Aetos."*
+*"Keep your manners. They will not improve your tastes."*
 
 ---
 
-"Professor Devera denied your POA?"
+"Professor Devera denied your request?"
 
-Sloane's to Dain's left, so close that he couldn't prop a hand on his hip without elbowing her. He doesn't scratch the itch that tortures him. It begs and whines for him to remind her that she's too close. She's at risk this close. He fights the urge best he can and opts to step around the desk ahead of them; he's glancing through prior logs within their triage's field headquarters.
+Sloane is to Dain's left, so close that he couldn't prop a hand on his hip without elbowing her. The urge to tell her she's too close tortures him. He says nothing and steps around the desk ahead of them, glancing through prior logs in the field headquarters.
 
-She slinks around the desk on the opposite side, eyes flicking across the page of the thick notebook the same as Dain, "I'm not surprised, I didn't feel like your reason was good enough to keep us in Aretia."
+She slinks around the other side of the desk and settles in next to him again, eyes flicking across the page in time with Dain. "I'm not surprised. I didn't feel like your reason was good enough to keep us in Aretia."
 
-"You didn't?" Dain hums, careful not to touch her, forehead creasing when he feels Cath stretch the distance between the two of them again. He twitches and Sloane definitely notices it.
+"You didn't?" Dain hums, careful not to touch her, forehead creasing when he feels the distance between himself and Cath lengthen instead. "You never said anything about it last night."
+
+Sloane purses her lips. She bats his hand away to turn the page and reads the times patrols left and returned during the previous rotation.
+
+"I didn't want you to think I was being difficult."
+
+Dain grounds and thickens the walls that keep him contained to his bond with Cath. He sags momentarily as the magic crowds his head. He can feel his signet pulling at him, daring him to read her.
+
+"I might not have thought that; collaboration is important in learning environments," he scolds carefully.
+
+"I understand that." Sloane shrugs. "But I'm the one failing. How would anything sound coming from me?"
+
+Dain pulls his hands away from the log, flexing them open and closed. "That's... valid."
+
+"See?"
+
+Cath is farther away than he's been yet, and Dain twitches; Sloane *definitely* notices it.
 
 "What was that?"
 
-Dain chews the inside of his cheek. He could lie here, he could say it was a chill or something, but he's not sure if she'd buy it. Even if she did, would she believe it? "You're close."
+Dain feels weak. He could lie here. He could say it was a chill or something, but he's not sure if she'd buy it.
 
-He opts for honesty. He likes being honest and people being honest with him.
+"You're close."
 
-Sloane looks over at him from the record log and then rakes her focus from his wrist up to his face where they hold each other's gaze until she speaks again, "Is it an issue? You and proximity? I can move."
+Sloane looks up from the log. Her gaze flicks to his wrist before she meets his eyes.
 
-"Right now, yes, a little bit." He squirms, "It's not you or anything like that, it's me."
+"Is it an issue? You and proximity? I can move."
 
-More honesty.
+"Right now, yes, a little bit." He squirms. "It's not you or anything like that, it's me."
 
 "Why?"
 
-Dain lets silence bloom between them again. Sloane waits patiently for him to continue, "My signet." He licks his middle finger to help turn to the next page in the log and glances over at Sloane, "Cath and Thoirt are headed back up Medaro Pass to chaperone the fliers on their way down. They're further away."
+Dain lets silence bloom between them again. Sloane waits patiently for him to continue.
 
-"Right," Sloane teeters right, away from him, "Why mention it?"
+"My signet."
+
+Dain's lips press into a concerned line. "Cath and Thoirt are headed back up Medaro Pass to chaperone the fliers on their way down. They're further away."
+
+"Right." Sloane steps aside, granting him a foot or two more space. "Why mention it?"
 
 "My shields are getting weaker the farther up the mountain he goes, and I'm not particularly keen on testing the limits of my control with you around."
 
 "Don't want to poke around in my head?"
 
-The question makes him flinch and whip his head to face her, but her voice lacks a certain aggression it would usually carry. Dain bites off a smart remark, his head moving ever so slightly from side to side, "Not if you don't want me to."
+The question makes him whip his head to face her, but her voice lacks a certain aggression it would usually carry. Dain bites off a smart remark.
 
-He doesn't mean to say that so gently, and he's a little taken aback by the tenderness with which he answers her. 
+"Not if you don't want me to."
 
-Sloane wets her lips and blinks a few times, "I don't have anything to hide. I'm not saying I want you in here, not accidentally and not by choice." Her shoulders wobble, "Want me to go?"
+The gentleness of his answer takes him a little by surprise.
 
-"You've got a briefing with Devera after Draithus and before Basgiath, so no, not really..." He smoothes his hand down the page they've stopped reading, "I'll tell you what I've seen if I've seen anything; would you be okay with that?"
+Sloane turns fully toward him. "I don't have anything I would consider worth guarding. But I'm also not inviting you to go snooping, not accidentally and not by choice." She lifts one shoulder. "Want me to leave?"
+
+"No," he says, smoothing his hand down the page they've stopped reading. "I'll just tell you what I've seen if I see anything; would you be fine with that?"
 
 "They're only going to be gone about an hour and a half; this past week the remains of the Braevi drifts have all been ordered to assist evacuation efforts. They've widened the pass enough to have wagons and horses traverse through. The fliers are moving mounted."
 
-Dain works his jaw and looks at her properly, "Who told you that?"
+Dain works his jaw and looks at her properly. "Who told you that?"
 
-"Kai." She grins menacingly, "If you hung out with more riders you'd know this."
+"Kai." She grins menacingly. "If you hung out with more riders you'd know this."
 
 "Kai's a flier."
 
 "You know what I mean, don't play stupid."
 
-"You didn't answer my question."
+"You still haven't answered my question, Mairi."
 
-Sloane's mouth opens to speak, but words never leave her lips, instead she stares at the records log.
+Sloane's mouth opens to speak, but words never leave her lips. Instead she stares at the records log.
 
-"Would you be honest about what you'd have seen?"
+"Would you be honest about what you've seen?"
 
-Dain snorts, "I'm only ever honest."
+Dain snorts. "I'm only ever honest."
 
-"I feel like what lurks in my memories might haunt you more than me. But, yes, if it helps swallow down the guilt you're shouldering, I'll accept the terms of nonconsensual inntinnsic wielding. As long as I get trained up."
+"Then I'll accept the terms of your accidental wielding if it happens." She rocks slightly on the balls of her feet. "You're really wielding without having to initiate touch?"
 
-Dain's hand slips from the pages of the records log and he turns to face the triage and the swarm of cadets before it; Tyvon is away, the only rider over the pass with his dragon, overseeing the drift's descent. He considers Sloane's inexperience for all of a split second before deciding to drop her into something that will make her plan and execute without exactly calling it training.
+Dain glances at her and nods.
 
-"This logbook is used primarily for the muster and tracking of cadets and evacuees; we've been grounded now for about five minutes, and guess what isn't done?"
+"That's impressive."
 
-"A headcount." Sloane's eyes drag upwards from where he taps the pages of the logbook, "Aren't you gonna do that?"
+"No, it's horrifying. I'm not sure how much longer they'll let me live once they find out."
 
-"Tyvon's over the pass. I've got third-years and two squad leaders in the camp with me; why haven't they brought me a report yet?"
+Sloane is quiet.
 
-Her lip twitches upwards, "They're fucking around."
+Dain's hand slips from the pages of the records log and he turns toward the swarm of cadets before the tents. Tyvon is the only rider over the pass, overseeing the drift's descent with his dragon. He considers Sloane's inexperience for a split second before deciding to drop her into something that will make her plan and execute without exactly calling it training.
 
-Sawyer is attempting to corral his peers, which means it's not entirely fair for the two of them to stand back and blame him for the lack of progression regarding their duties. But, the fact that he makes no progress, especially as a newly selected squad leader, doesn't exactly speak well of his budding repertoire. Dain peers at Sloane from the corner of his eye, waiting for any sort of reply. He scents smoke suddenly, the kind from arson, a mixture of different types of matter burning all at once. He glimpses right, towards the city, tracing fumes that billow upwards.
+"This logbook is used primarily for the muster and tracking of cadets; we've been grounded now for about five minutes, and guess what isn't done?"
+
+"A headcount." Sloane gives him a look. "Aren't you going to do that?"
+
+"Tyvon's over the pass. I've got third-years and two squad leaders in the camp with me; why haven't *they* brought me a report yet?"
+
+Her lip twitches upwards. "They're too busy fucking around."
+
+Sawyer is attempting to corral his peers, which means it's not entirely fair for the two of them to blame him for the work that hasn't been done. But, the fact that he makes no progress, especially as a newly selected squad leader, doesn't exactly speak well of his budding reputation. Dain peers at Sloane from the corner of his eye, waiting for any sort of reply.
+
+He suddenly scents smoke, a mixture of materials burning all at once. He glances right, towards the city, tracing fumes that billow upwards.
 
 Odd.
 
-"What exactly are our orders upon landing?"
+"What exactly were our orders upon landing?" he prompts.
 
-"Administration, post assignment and rotation, rendezvous with the drift, and then reporting unit readiness to the Braevi drifts in the town center to receive further instruction. That was put out just before the fliers began landing at the pass."
+Sloane sticks her lips out and dodges his scrutinizing stare when the quiet becomes too heavy.
 
-He observes her body language, recollection making her rigid, "I remember; so you need a headcount. And, all of these things need to be done prior to your exclusivity to me?"
+"Post assignments and rotation, rendezvous with the drift, and then reporting unit readiness to the Braevi drifts in the town center to receive further instruction. That was put out just before the fliers began landing at the pass."
+
+She stiffens. "I remember. So you need a headcount before you can start assigning the posts."
 
 "Yes."
 
-Dain's eyebrows lift past the clouds when Sloane swaggers away from him and winds through the encampment and straight to the group of riders, her braid whipping around her waist.
+Sloane points to herself. "And all of these things need to be done prior to your exclusivity to me?"
 
-His curiosity sinks its teeth so deep into his throat that Dain's mouth falls open enough and he subconsciously breathes through it. He hadn't suggested anything, he doesn't think, and an infamously stubborn first year could only achieve so much, but especially in Sloane's position.
+"That's right."
 
-She's uniquely abhorrent to Second Wing, or at least most of them. Dain's more than aware of how uncomfortable it is for marked ones in that wing. Since he'd split the Citadel into two riots they'd gotten even worse, and it led him to believe his father had something to do with the most fiercely loyal Navarrian cadets being placed into that particular wing.
+Dain's eyebrows lift past the clouds when Sloane swaggers across the encampment to the group of riders, her braid whipping around her lower back.
 
-Still, she walks, and to say what, who fucking knows; Sloane Mairi is Maorsite and every explosive property it retains. When she reaches the backside of the group Dain forces himself to look away, instead choosing to poke around the administrative tent's bookkeeping more.
+His curiosity sinks its teeth deep into his throat. He hadn't suggested anything, he doesn't think. An infamously stubborn first-year could only achieve so much, particularly one in Sloane's position.
 
-As he speed-reads through the scrawl in the logbook meant to track which civilians are immigrating from Draithus to Aretia, he sees only the names and birthdates of adults, but not of children. Kids are counted with bold tallies to the right of the parent's name.
+She's uniquely abhorrent to Second Wing, or at least most of them. Since he'd split the riot, loyalists had gotten even more intolerable within the Citadel. He's inclined to believe his father had something to do with so many of them being placed in Second Wing. Dain's more than aware of how uncomfortable it is for marked ones there, as if it hadn't been bad enough before.
+
+Still, she walks. To say what? Who fucking knows. Sloane Mairi is Maorsite and all of its explosive properties.
+
+When she reaches the back of the group, Dain forces himself to look away and resumes poking around the administrative tent's bookkeeping.
+
+He speed-reads through the scrawl in the logbook tracking civilians being evacuated from Draithus to Aretia. Only the adults have names and birthdates recorded. Kids are counted in bold tallies beside a parent's name.
 
 There's a single stroke of an ink pen to embody the beating heart of unforeseen potential.
 
-Another logbook includes the groups that he assumes this riot and drift combination will be organized into; one Braevi officer per five cadets sent to each end of the city. Four venin were discovered and promptly exterminated near the eastern townhomes.
+Another logbook lists what he assumes are the joint assignments for the riot and drift: one Braevi officer per three cadets, with groups headed to both ends of the city. It's noted that four venin have been discovered and promptly exterminated near the eastern townhomes around where he and Cath were cornered.
 
-That *had* to have been where he and Cath were cornered.
+He doesn't fight the urge to watch Sloane when it comes, and he finds his tiny terror with her arms crossed and one hip cocked. She's facing down two others, third-years like himself, with an irritating calm. Then she rejoins the loose ranks *with* those same third-years. The headcount itself is quick, falling to Sawyer who is then accompanied by Sloane to report the numbers to Dain.
 
-He doesn't fight the urge to watch Sloane this time, when it comes, and he finds his tiny terror with her arms crossed and hips staggered. She's facing down two others, third years like himself, with irritating calm before falling into loosely made ranks herself with those same third years. The headcount itself is quick, falling to Sawyer who is then accompanied by Sloane to report the numbers to Dain.
+He's not surprised none of the third-years assumed responsibility for the task.
 
 "Dain," he begins, "Eight from Iron Squad, and all of Second Wing, they're thirteen, currently present."
 
-Dain nods, "Great, thank you. Have the first-years start integrity checks on all of the tents and organize a hunting schedule to get enough food ready for tonight and the morning. Second-years can take their pick of where they want to man these stations," he points to the triage and headquarters' tents, "Admin and medical, I think we should be expecting the Braevi officers in the next hour; it's lunch for them."
+Dain nods. "Great, thank you. Have the first-years start integrity checks on all of the tents and organize a hunting schedule to get enough food ready for tonight and the morning. Second-years can take their pick of which stations they'd prefer to be at." He points to the triage and headquarters' tents. "Make sure admin and medical are arranged first; I think we should be expecting the Braevi officers in three hours."
 
-Sawyer offers a quick succession of "heard" and head nods, "And the third-years?"
+Sawyer punctuates each instruction with a nod and a quick "heard." "And the third-years?"
 
 "Stand by to receive our drift, they'll be here in no time, I'm sure."
 
-"Got it." He turns to beam at Sloane with an expectant smile, "Let's go you."
+"Got it." He turns to Sloane with an expectant smile. "Let's go, you."
 
-Sloane tips her head to Dain and tuts, carefully addressing her freckled senior, "I actually have orders to shadow our wingleader."
+Sloane tips her head toward Dain and tuts. "I actually have orders to shadow our wingleader."
 
-Sawyer's head swivels to Dain, "She does." Dain admits to him.
+Sawyer's head swivels to Dain. "She does," Dain admits.
 
-"Well then, guess I'll go find someone else to clean the latrine." He fakes a disappointed frown, slapping his knee and grinning at Sloane, then limping away to join the masses when she rolls her eyes at him.
+"Well then, guess I'll go find someone else to clean the latrine." He fakes a disappointed frown and slaps his knee. He grins at Sloane, then limps away to join the masses when she rolls her eyes at him.
 
-Sloane is quiet until the group of riders scatters about after Sawyer returns to where they had all been, "Thought you two would be friendlier with each other."
+Sloane waits  until the group of riders scatter about after Sawyer returns to where they had all been, "Thought you two would be friendlier with each other."
 
-"Not any more than the next rider." Dain coolly corrects her, gently slipping past the comment, "I was thinking we'd start that training of yours once the drift is accounted for, and we can start with Tyvon if you're open to that."
+"Not any more than the next rider." Dain coolly admits, then awkwardly slipping past the comment.
+
+"I was thinking we'd start that training of yours once the drift is accounted for, and we can start with Tyvon if you're open to that."
 
 "I wouldn't mind, but doing what, if you don't mind me asking?"
 
-"I'll act as a generator, you just keep him supplied enough that he can keep wielding around the camp." Dain's eyes track up to the sky, "The whole time we're here it's supposed to rain pretty badly, rough winds too, so I was thinking some coverage would be nice."
+"I can act as a generator, you just keep him supplied enough that he can keep wielding around the camp." Dain's eyes track up to the sky, "The whole time we're here it's supposed to rain pretty badly, rough winds too, so I was thinking some coverage would be nice."
 
 Sloane looks perplexed.
 
 "Are you gonna have him grow trees overhead or something?"
 
-Dain chuckles and rasps out a breathy response, "No, but I've seen him enlarge roots and leaves in vining plants; I was thinking he could create some makeshift rain shelters for the evacuees while they're waiting to be received up the pass."
+Dain chuckles and rasps out a breathy response, "No, but I've seen him enlarge roots and leaves in vining plants; I was thinking he could create some makeshift canopy for the evacuees while they're waiting to be received up the pass."
 
 "Oh." Sloane's eyes rise to the clouds, staring into the very color her irises capture, "That's very considerate of you."
 
@@ -458,7 +503,7 @@ Tyvon plants his hands on his hips and hangs his head in shame, "My point exactl
 
 "Tyvon, we're getting an hour-long lunch and maybe longer depending on if the Braevi fliers come to collect us on time. Break everyone for lunch then we can talk more."
 
-The other looks heartbroken, "Okay fine, but you have to go to our tent," his head swivels left then right, "Is it that one?" He decides for himself before Dain can answer, "Yeah, our tent; people love to bother you during meal hours, and I only just had this epiphany. I need to tell you before I forget."
+The other looks heartbroken, "Sure, but you have to go to our tent," his head swivels left then right, "Is it that one?" He decides for himself before Dain can answer, "Yeah, our tent; people love to bother you during meal hours, and I only just had this epiphany. I need to tell you before I forget."
 
 "Does it have to be me?" Dain murmurs, mostly jokingly.
 
@@ -700,7 +745,7 @@ While awaiting further correspondence, she minutely adjusts her footing, hands a
 
 When she swings her body back north, her eyes find Dain and she stalks across the trodden pathway towards him, chin still high, arms swinging at her sides. She looks more like an irritated princess than a rider bred for warfare, and somehow her demeanor is no less threatening for it.
 
-"Okay." her jeweled eyes are on Tyvon, "He's done too, let's go."
+"Oh," her jeweled eyes are on Tyvon, "He's done too, let's go."
 
 Together they make their way to the larger, northernmost part of camp, where Tyvon is speaking with the Braevi Summit Wings, what's left of them anyway. Dain pays particular attention to the triage area. The whole thing could be encased if it were possible; he decides that would be the first in their order. Then he squints past a gathering of gryphons towards the bottom of the pass, where the long vertical wagons have gathered to help transport the elderly, the exhausted, and children.
 
@@ -810,9 +855,7 @@ Dain pulls the Itinerarium from the large cargo pocket against his thigh, "How w
 
 Tyvon isn't looking at them, but he speaks to them, "You know it kind of sounds like you're experiencing a secondhand hangover. I'm close to tapping out, so you get thirsty. Aetos is overflowing, so you get dizzy. Someone who's had too much, versus someone paying for it after."
 
-"Exactly that." Sloane moves to stand directly to Tyvon's right.
-
-"I'm going to start transferring his magic to you, okay?"
+Sloane moves to stand directly to Tyvon's right, "I'm going to start transferring his magic to you now."
 
 Tyvon nods and grins over his shoulder at Dain, "Please."
 
