@@ -696,9 +696,9 @@ Above them Amari's temple looms further into Aretia, where it's the most congest
 
 He tucks his flight goggles into his trouser pouch by his wallet and begins traversing the Outer Quarter's villages. There's food stands, a growing open market, and townspeople scaled above him on the plant covered terraces of their homes that are pressed close together in most places along cobblestone streets where horses and carriages pass him by occasionally. His eyes track business signs, and he finds *Pepper's Postages* just after a cobbler's bright yellow workshop, and before a printing press called *Aretia Locale.*
 
-It smells oddly... medicinal inside of Pepper's, of cough syrups that hide the underlying scent of papers and inks. A bell rings above his head as he enters the shop, and Dain looks around curiously before moving away from the entrance, he's eventually hunted down by the shopkeeper who points him to the back left wall of the store, advising him that all journeybook related items can be found there,
+It smells oddly... medicinal inside of Pepper's, of cough syrups that hide the underlying scent of papers and inks. A bell rings above his head as he enters the shop, and Dain looks around curiously before moving away from the entrance, he's eventually hunted down by the shopkeeper who points him to the back left wall of the store, advising him that all journeybook related items can be found there.
 
-"You're a cadet?" she says, softly, "We have a bundling incentive for any students: buy two, get a third item of equal value half off, buy three and get a fourth of equal value free, five purchases will grant you a sixth and seventh item of equal value at no cost."
+"You're a cadet?" she says softly. "We have a bundling incentive for any students: buy two, get a third item of equal value half off, buy three and get a fourth of equal value free, five purchases will grant you a sixth and seventh item of equal value at no cost."
 
 Dain's excitement fills the bond, stirring Cath, who makes a sound of mutual deference.
 
@@ -706,79 +706,81 @@ It's a small pocket of heaven for Dain; everything he could utilize to the right
 
 He spends a quarter of what's in his wallet while chewing the inside of his cheek.
 
-*"That was painful."* Dain peers inside of the linen bag given to him to hold his items, *"But, maybe worth it."*
+*"That was painful."* Dain peers inside of the linen bag given to him to hold his items. *"But, maybe worth it."*
 
-Cath's response is a demand, *"Come back, I can smell them preparing the last meal. And you will eat."*
+Cath's response is a demand: *"Come back, I can smell them preparing the last meal. And you will eat."*
 
 He exits the store while eyeballing the contents of his indulgence, missing the other person just outside the door.
 
-"Whoa there, son." a man his height and size hollers, "Eyes up and forward, you're distracted!" Dain's neck straightens upright, his mouth launches an apology before his eyes can make out who he's almost run into.
+"Whoa there, son," a man his height and size hollers. "Eyes up and forward, you're distracted!" Dain's neck straightens upright, his mouth launches an apology before his eyes can make out who he's almost run into.
 
-"Sorry, sir." he croaks, careening left so that the man can hulk past him without colliding into his side.
+"Sorry, sir," he croaks, careening left so that the man can hulk past him without colliding into his side.
 
 Once they've shimmied around each other Dain gives the civilian an apologetic nod, ducking his head in a display of social submission, hoping to then duck out of the store—but the man looks so familiar it stops him dead in his tracks.
 
 Darius?
 
-"Something wrong?" the look-alike coos, though not in robes, his clothes are expensive and share the same mint hues a healer would wear within the quadrant, "Oh! Maybe you're looking for the Apothecary? It's on the backside of this building; it's the length of all six shops here, on the backside of this street; you can't miss it."
+"Something wrong?" the look-alike coos. He's not in robes, but his clothes are expensive and share the same mint hues a healer would wear within the quadrant. "Oh! Maybe you're looking for the Apothecary? It's on the backside of this building; it's the length of all six shops here, on the backside of this street; you can't miss it."
 
 A smile cracks across Dain's face as he carefully deduces the only possible explanation for what he observes. "You must be Darius's father?"
 
-"You know my son?!" his newfound friend's father claps his hands together, hollering into the space between them.
+"You know my son?!" His newfound friend's father claps his hands together, hollering into the space between them.
 
-Darius's father is simply an older version of his son. They feature the same high cheekbones, ivory white teeth that look brighter and almost glowing against their umber skin, and he even has the same long, locked hair, only pulled into a braid that curtains past his chest and stops just at his waist,
+Darius's father is simply an older version of his son. They feature the same high cheekbones, ivory white teeth that look brighter and almost glowing against their umber skin, and he even has the same long, locked hair, only pulled into a braid that curtains past his chest and stops just at his waist.
 
-"I do!" Dain chuckles, holding out a hand in greeting, "He's been taking care of me. He's—I'm not used to it."
+"I do!" Dain chuckles, holding out a hand in greeting. "He's been taking care of me. He's—I'm not used to it."
 
-"Ruehn Mulder," he slaps his palm against Dain's and yanks the rider forward, their chests meet and his other arm wrenches across Dain's back with a series of smacks, "Darius is particular about his company; must mean you're a good kid too."
+"Ruehn Mulder." He slaps his palm against Dain's and yanks the rider forward. Their chests meet and his other arm wrenches across Dain's back with a series of smacks. "Darius is particular about his company; must mean you're a good kid too."
 
 Dain mumbles his name into Ruehn's shoulder with a grin, "Dain Aetos."
 
-Ruehn releases the cadet then tucks his fingers underneath his chin, "Oh? The one and only?"
+Ruehn releases the cadet then tucks his fingers underneath his chin. "Oh? The one and only?"
 
-Dain shakes his head, grimacing, "Yes."
+Dain shakes his head, grimacing. "Yes."
 
-"Darius wouldn't befriend a loyalist." Ruehn ponders aloud, eyes narrowed, "Aren't you?"
+"Darius wouldn't befriend a loyalist," Ruehn ponders aloud, eyes narrowed. "Aren't you?"
 
 "No, sir."
 
 "Why? Is your mother a sympathizer?" Ruehn slides the question in without missing a beat.
 
-The cadet jitters about, pausing, then finally, "She's from Deaconshire."
+The cadet jitters about, pausing, then finally: "She's from Deaconshire."
 
-"Oh. So, also a loyalist. This is just getting worse." Dain winces at the audacity of Ruehn's comment, "And yourself?"
+"Oh. So, also a loyalist. This is just getting worse." Dain winces at the audacity of Ruehn's comment.
+
+"And yourself?" Ruehn asks.
 
 She argued a lot about the decisions Navarre made with his Dad and had slowly grown into such a pacifist she'd left them both quietly in the night. She'd removed nearly every item that belonged to her to the point that it'd been as if she never existed in the first place. Loyalist, Dain thinks painfully of her letters stopping once he'd joined the quadrant, probably not.
 
-"Cygnisen, from the Celestine Basin. But, I grew up all over Navarre myself." Dain tells him.
+"Cygnisen, from the Celestine Basin. But, I grew up all over Navarre myself," Dain tells him.
 
-Ruehn lifts a brow and doesn't let it fall the way he does the topic of hailing, "Are you taking a liking to Tyrrendor?"
+Ruehn lifts a brow and doesn't let it fall the way he does the topic of hailing. "Are you taking a liking to Tyrrendor?"
 
-"Very much so..." Dain looks away to a pile of books on the shopkeeper's counter and then back to Ruehn, "I'd rather not return to Basgiath."
+"Very much so..." Dain looks away to a pile of books on the shopkeeper's counter and then back to Ruehn. "I'd rather not return to Basgiath."
 
 "Ah, that's a tough one. Well, I always tell Ri: there's life after the Quadrant."
 
 Dain snorts, eyes pitching left.
 
-Maybe for a healer, but certainly not for a rider or even a flier; Ruehn seems to figure that as the words leave his mouth, and he spins on his heel after grabbing Dain by the arm again, "Come with me, since you're headed back you can take these things to Ri; he won't need to waste anytime stopping home tomorrow."
+Maybe for a healer, but certainly not for a rider or even a flier; Ruehn seems to figure that as the words leave his mouth, and he spins on his heel after grabbing Dain by the arm again. "Come with me, since you're headed back you can take these things to Ri; he won't need to waste anytime stopping home tomorrow."
 
 Dain doesn't fight, he lets himself be dragged to the street behind the printing press and the stationery shop, beholding Darius's home. Ruehn wiggles his eyebrows at Dain as it appears in the distance.
 
 It's fucking *massive.*
 
-He'd said it was one of three apothecaries in all of Aretia, but he might've failed to add, or so Dain assumes, that it's also the largest one he's ever seen. He's dragged through the front door, made to greet several staff, given a cup of tea that sloshes around in his hands while he trails behind Ruehn to an office tucked deep into the apothecary. Outside the rain begins to come down in fingernail sized drops, and the petrichor mixes with scents of cough syrups and salves of the Mulder residence. Dain drinks his tea while Ruehn pulls textbook sized drawers open from a dispensing cabinet that takes up an entire wall, each labeled neat, and *all* in Darius's handwriting,
+He'd said it was one of three apothecaries in all of Aretia, but he might've failed to add, or so Dain assumes, that it's also the largest one he's ever seen. He's dragged through the front door, made to greet several staff, given a cup of tea that sloshes around in his hands while he trails behind Ruehn to an office tucked deep into the apothecary. Outside the rain begins to come down in fingernail sized drops, and the petrichor mixes with scents of cough syrups and salves of the Mulder residence. Dain drinks his tea while Ruehn pulls textbook sized drawers open from a dispensing cabinet that takes up an entire wall, each labeled neat, and *all* in Darius's handwriting.
 
-"Here, another bag of shit. Darius will know what to do with all this, and for your time—" Ruehn flips three gold pieces off his thumb at once, impressively catching them all between a different pair of fingers as they fall back to his hand, "That should do."
+"Here, another bag of shit. Darius will know what to do with all this, and for your time—" Ruehn flips three gold pieces off his thumb at once, impressively catching them all between a different pair of fingers as they fall back to his hand. "That should do."
 
 The bag is a rucksack, and Dain slings it over his shoulder to counterbalance the weight of it properly.
 
-"I can't——"
+"I can't—"
 
-"——I don't care," the man sing-songs, shrugging his shoulders and flicking his jeweled fingers dismissively.
+"I don't care," the man sing-songs, shrugging his shoulders and flicking his jeweled fingers dismissively.
 
-Dain looks away, choosing to eyeball glass siphons and beakers, tables covered in neatly stacked scrolls, the late evening light filtering through floor to ceiling windows that are stained in shades of green and gold. There are heavy drapes fixed open with braided ropes bordering each window, and paintings of all sorts of herbs and concoctions fixed against the walls,
+Dain looks away, choosing to eyeball glass siphons and beakers, tables covered in neatly stacked scrolls, the late evening light filtering through floor to ceiling windows that are stained in shades of green and gold. There are heavy drapes fixed open with braided ropes bordering each window, and paintings of all sorts of herbs and concoctions fixed against the walls.
 
-"Consider it 'a piece for your pondering,' yeah? You've got a heart carved by Loial herself if you've been raised by loyalists and aren't a classist bigot yourself. I'm proud of you, Dain." Ruehn squeezes his shoulder, "You have a home here now, and I have three spare bedrooms with their own bathing chambers. I expect to see you next time my son is here with his little troupe, understood?"
+"Consider it 'a piece for your pondering,' yeah? You've got a heart carved by Loial herself if you've been raised by loyalists and aren't a classist bigot yourself. I'm proud of you, Dain." Ruehn squeezes his shoulder. "You have a home here now, and I have three spare bedrooms with their own bathing chambers. I expect to see you next time my son is here with his little troupe, understood?"
 
 "Yes sir."
 
