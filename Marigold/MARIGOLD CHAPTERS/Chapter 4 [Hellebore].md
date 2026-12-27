@@ -444,7 +444,7 @@ Their eyes meet, seconds after hers fly to his, and his voice goes low and comma
 
 Her eyes drop to the table and Dain lets the harshness fade in his tone, "I know you couldn't care less about myself and my experiences, but when I first manifested it was terrifying. I eventually found a way to utilize it for good, but it wasn't... righteous and I didn't get an option. Later I realized the direction I was headed in wasn't a good one."
 
-His Dad told him how he'd be using his signet, otherwise there'd be consequences to suffer, like losing his life, for presenting as inntinnsic.
+His Dad told him how he'd be using his signet, otherwise there'd be consequences to suffer.
 
 "You don't have to choose that path for yourself, you understand? You don't have to be evil to use what you've been given." He taps the table with his pen then pokes upwards towards his face with it, "Hey, *up here.*"
 

@@ -82,7 +82,7 @@ Tyvon glares at Eleni, and if his face weren't so smooth and void of blemishes, 
 
 Eleni's guffaw is indignant and charged, "You think I'm old-fashioned? Have you *met* this guy?" She points at Dain, "He was literally Navarre's poster child for compliance."
 
-"Was." Tyvon sneers; his eyes index Dain head to toe, "He's never acted on prejudice or operated according to the biases of Navarrian loyalists. He's also *inntinnsic,* and Navarre hates inntinnsics. They can't be weapons. They also hate marked ones, and Dain hasn't ever denied a marked one's requests, they used to whisper about it when he made squad leader his second year."
+"Was." Tyvon sneers; his eyes index Dain head to toe, "He's never acted on prejudice or operated according to the biases of Navarrian loyalists. Navarre hates marked ones, and Dain hasn't ever denied a marked one's requests, they used to whisper about it when he made squad leader his second year."
 
 Dain flinches and looks away. The worst night of his life flies to the front of his mind and Cath whisks away the preceding thoughts with a wave of thick magic.
 
@@ -206,7 +206,7 @@ They look like a competent duo with Andarna's disguise, Dain considers lighthear
 
 It helps, but the differences are there and Dain recognizes these facts far too well.
 
-Maybe she feels the same shame and guilt about not being able to carry Violet that Dain experiences over having an inntinnsic signet. A different signet might've kept Cath from being backed into a corner with him, tired and anxious and weak because Cath always has to fight for two, and not just himself.
+Maybe she feels the same shame and guilt about not being able to carry Violet that Dain experiences over having a signet that can't protect *or* harm. A different signet might've kept Cath from being backed into a corner with him, tired and anxious and weak because Cath always has to fight for two, and not just himself.
 
 Cath watches Andarna with a face full of annoyed impatience that isn't masked well. Dragons have a range of facial expressions that humans aren't privy to observing without being carbonized immediately afterwards, but here as a humble member of their unintended audience, Dain watches Cath go from mildly irritated to painfully overstimulated but his Red doesn't make any effort to remove himself from the object of his exasperation.
 
@@ -356,7 +356,7 @@ There's a possibility all of it's a front, and if it is...
 
 Given his Dad's influence and history of handling things he wants, Dain not knowing was the safest scenario for all of them. He swallows, but his tongue feels like it's expanded far beyond where it should remain in his mouth.
 
-His father had been the one who calmly allowed Dain to test his inntinnsic abilities, almost as calmly as the morning he'd broken the news that Mom had left. And, in just twelve hours, Alloces Aetos had determined the path his son would need to take to stay alive.
+His father had been the one who calmly allowed Dain to test his abilities, almost as calmly as the morning he'd broken the news that Mom had left. And, in just twelve hours, Alloces Aetos had determined the path his son would take as easily as he'd dismissed his wife's dissapearance.
 
 But had that been the objective?
 
@@ -640,7 +640,7 @@ Matthias stops eating. "Everything? Everything what?"
 
 "Me, you know." Violet murmurs. Her fork worries at the barely touched food on her plate before she leans back enough to catch Matthias's eye behind Sloane, she gives Dain a stony look.
 
-"You need to be careful; burnout doesn't work the same for everyone else as it does inntinnsics." She insists.
+"You need to be careful; burnout doesn't work the same for everyone." She insists.
 
 Dain winces at her apparent concern. It feels alien.
 

@@ -42,17 +42,17 @@ Dain stares at the halberd, and then over to the voice that shouldn't be this fa
 
 "Didn't mean to spook ya. Chradh wanted to talk to Cath."
 
-"Of course he did." Dain pants, eyes narrowing from saucers to slivers, "Let me guess, you got here from Draithus in what? Two hours?"
+"Of course he did," Dain pants, eyes narrowing from saucers to slivers. "Let me guess, you got here from Draithus in what? Two hours?"
 
 Tavis carries himself with a demeanor that insists nothing exists outside of peace and unbothered tranquility. Dain wonders if he's actually expected to believe it when his superior's eyes sit deep above hollowed cheekbones, the usual fullness of his face worn away enough to make every bit of nonsensical verbiage look even less convincing.
 
-Tavis chuckles, "Whatcha doing out here? Where's your flight jacket?"
+Tavis chuckles. "Whatcha doing out here? Where's your flight jacket?"
 
-Dain remembers that he'd stupidly dropped his flight jacket outside of Cath's den for no reason at all, "Probably torn to shreds, somewhere."
+Dain remembers that he'd stupidly dropped his flight jacket outside of Cath's den for no reason at all. "Probably torn to shreds, somewhere."
 
-Tavis picks up the glaive, after bowing to Cath and ducking his eyes, bounces it from one huge hand to the other, and drops it right back into the dirt. He goes for the halberd next, eyeballs the tree Dain had abused, then swings a friendly hazel glance Dain's way before gripping it and sending it careening against the trunk. The tree tips towards them and Tavis hops backwards, mouth dropping open when Dain doesn't do the same. The Second Lieutenant goes to retrieve the halberd, but it doesn't budge,
+Tavis picks up the glaive, after bowing to Cath and ducking his eyes, bounces it from one huge hand to the other, and drops it right back into the dirt. He goes for the halberd next, eyeballs the tree Dain had abused, then swings a friendly hazel glance Dain's way before gripping it and sending it careening against the trunk. The tree tips towards them and Tavis hops backwards, mouth dropping open when Dain doesn't do the same. The Second Lieutenant goes to retrieve the halberd, but it doesn't budge.
 
-"How the *fuck* were you beating this shit up like that?" He whines, pressing his foot against the trunk, "Xaden said physical prowess was not a strong suit of yours."
+"How the *fuck* were you beating this shit up like that?" he whines, pressing his foot against the trunk. "Xaden said physical prowess was not a strong suit of yours."
 
 Dain's eye twitches because *of course* he did.
 
@@ -70,61 +70,61 @@ The other male's face shrinks with disinterest and he wipes at his uniform for a
 
 Dain turns away from him, dragging his boots through the dirt and grass until he's at the widest stance he's taken all morning. He grounds, pulling his magic and pressing it into the halberd. His windup is slow, and he steeps the weapon as much as he can before swinging it forward against the tree for a final time. The blade cleaves clean through the tree trunk, then breaks away from its shaft. The freed head slashes through the remaining four feet of trunk and vanishes into the night, then the now severed tree top falls forwards, and towards them.
 
-Tavis looks puzzled as the tree begins its descent, glancing at where the halberd blade had tumbled end over end into the black sky, up at the tree, at Dain, and up again, and back to Dain,
+Tavis looks puzzled as the tree begins its descent, glancing at where the halberd blade had tumbled end over end into the black sky, up at the tree, at Dain, and up again, and back to Dain.
 
 "So, uh, you're gonna move right?"
 
 Dain glares at him and drops the broken shaft, glances at the tree and then Cath.
 
-"The tree," Tavis explains, "It's gonna fall on us."
+"The tree," Tavis explains. "It's gonna fall on us."
 
-Dain's face tilts up, eyes widened, voice embellished with disbelief, laced with childish sarcasm, "The tree?"
+Dain's face tilts up, eyes widened, voice embellished with disbelief, laced with childish sarcasm. "The tree?"
 
-"Aetos, a lot of things are wrong with you, but I don't think that your eyes are one of them." Tavis growls, eyes bouncing from tree to Dain, and from Dain to tree.
+"Aetos, a lot of things are wrong with you, but I don't think that your eyes are one of them," Tavis growls, eyes bouncing from tree to Dain, and from Dain to tree.
 
-"I think so too." Dain snaps.
+"I think so too," Dain snaps.
 
 The tree is halfway to the ground before Tavis moves them both, setting Dain at the base of Cath's tail with his composure entirely undisturbed. Even as the tip of Cath's tail slices through the falling trunk where he'd been standing, Dain doesn't so much as flinch. Tavis, however, watches with his jaw hinged open and locked into place; his gaze passes between Dain and his Daggertail with piqued interest as the tree finishes collapsing into the earth behind them.
 
-"Since when could you do that?" Dain asks evenly, arms crossed, while turning to the marked one pretending to be surprised at the exposure to Tavis's second signet again, "You and Imogen. Maybe Mairi too? Riorson even, certainly?"
+"Since when could you do that?" Dain asks evenly, arms crossed, while turning to the marked one pretending to be surprised at the exposure to Tavis's second signet again. "You and Imogen. Maybe Mairi too? Riorson even, certainly?"
 
-Tavis plays the role of indifference this time and tips a shoulder, but Dain sees the surprise and concern that dances behind his green-brown irises, "I think you should stick to the halberd," he responds instead.
+Tavis plays the role of indifference this time and tips a shoulder, but Dain sees the surprise and concern that dances behind his green-brown irises. "I think you should stick to the halberd," he responds instead.
 
 "And why's that?" Dain says flatly.
 
-Cath's tail flicks and the trunk goes slinging backwards into a grouping of trees across the clearing, the force of the thrown trunk causing the tree it hits to explode on impact, and Tavis grimaces at it, "The glaive is too plain. If you get a halberd that's not from the armory I bet you could find some real nice ones. You gotta look good in your gear,"
+Cath's tail flicks and the trunk goes slinging backwards into a grouping of trees across the clearing, the force of the thrown trunk causing the tree it hits to explode on impact, and Tavis grimaces at it. "The glaive is too plain. If you get a halberd that's not from the armory I bet you could find some real nice ones. You gotta look good in your gear."
 
 He moves to pick up the halberd shaft after Cath's tail settles back against his body.
 
-"You know? Looking good gets you laid so you don't have to get up in the middle of the night and beat innocent trees to let off the steam." Tavis spins it in his hand,
+"You know? Looking good gets you laid so you don't have to get up in the middle of the night and beat innocent trees to let off the steam." Tavis spins it in his hand.
 
-Dain cuts his eyes to the destroyed tree, "I don't like being fleeting like that."
+Dain cuts his eyes to the destroyed tree. "I don't like being fleeting like that."
 
-Tavis sucks his teeth, "I figured. I've only ever heard of one woman talk about bedding you." He scratches his square jaw, "Shame, you've got the looks to live like Tavis." He winks, and flexes his arms at Dain.
+Tavis sucks his teeth. "I figured. I've only ever heard of one woman talk about bedding you." He scratches his square jaw. "Shame, you've got the looks to live like Tavis." He winks, and flexes his arms at Dain.
 
-Cath snorts behind them, *"Chradh is embarrassed."*
+Cath snorts behind them. *"Chradh is embarrassed."*
 
 *"So am I."* Dain breathes out slowly despite himself, irritated.
 
-Tavis bends the conversation suddenly and takes on an air of awkward seriousness, "Heard you're having trouble with Sunshine."
+Tavis bends the conversation suddenly and takes on an air of awkward seriousness. "Heard you're having trouble with Sunshine."
 
 Dain puzzles, but figures it out the intention of the senior's question quickly; Tavis could've easily seen Imogen at any point in time prior to seeing himself. He assumes she's told him about Sloane's performance, or lack thereof.
 
-"Yes," his answer slides past his teeth austerely and cautiously; he's certain too much of him will not be received well by Tavis.
+"Yes." His answer slides past his teeth austerely and cautiously; he's certain too much of him will not be received well by Tavis.
 
 "Gonna help her out?"
 
-"If she asks." Dain hedges coolly.
+"If she asks," Dain hedges coolly.
 
-Tavis nods slowly and looks up with the same haste, "How do you reckon she'll do?"
+Tavis nods slowly and looks up with the same haste. "How do you reckon she'll do?"
 
-Dain pulls in a troubled breath, "As well as she wants to."
+Dain pulls in a troubled breath. "As well as she wants to."
 
-"I know you wouldn't do anything but your damn best by her. You tried your best for Violet," the lumbering rider mutters, "Please try again for Sunshine."
+"I know you wouldn't do anything but your damn best by her. You tried your best for Violet," the lumbering rider mutters. "Please try again for Sunshine."
 
 Dain nods. He would spend the rest of his life in aid of Sloane, and no one was due any fucking explanation for that.
 
-"Obviously." Dain seethes, stepping away and back towards Cath and pulling his flight goggles on.
+"Obviously," Dain seethes, stepping away and back towards Cath and pulling his flight goggles on.
 
 Tavis watches him mount, and as Cath lifts himself to standing with his wings spread wide, calls out to Dain one last time:
 
@@ -140,15 +140,15 @@ Polearms are all mostly the same, fundamentally, so Dain begins with foundationa
 
 He sets the group of cadets that swarm him during weapons training into a staggered formation. He counts about... nineteen of the fifty attending the class. Their instructor, a flier from a Summitwing Drift who uses a compact crossbow that looks expensive and well-maintained, encourages Dain to teach alongside him. They go to opposite ends of the fields flanking Riorson House, just before the valleys, and begin their training. Dain stands in the middle of the two rows he's organized, initiating the session with a confession rather than instruction.
 
-"I can only give you mild fundamentals regarding these weapons. I would encourage you all to find a superior or senior experienced in handling them before relying solely on me, since obviously I was using swords before." He brandishes his halberd, newly acquired from the Fortress's armory, "Regardless, I hope what I can offer you today is enough to stand on."
+"I can only give you mild fundamentals regarding these weapons. I would encourage you all to find a superior or senior experienced in handling them before relying solely on me, since obviously I was using swords before." He brandishes his halberd, newly acquired from the Fortress's armory. "Regardless, I hope what I can offer you today is enough to stand on."
 
-The needle tip of this halberd makes it a bit harder to maneuver, but he's looking forward to the challenge. Around him he has his peers begin swinging their polearms for the sake of form, as he had once when he'd first been handed a sword. He uses the spear-end to point at a flier in the row behind him, the cadet is a redheaded male with a heart-shaped mouth and eyelashes that grow upwards upon clearing his eyelids,
+The needle tip of this halberd makes it a bit harder to maneuver, but he's looking forward to the challenge. Around him he has his peers begin swinging their polearms for the sake of form, as he had once when he'd first been handed a sword. He uses the spear-end to point at a flier in the row behind him, the cadet is a redheaded male with a heart-shaped mouth and eyelashes that grow upwards upon clearing his eyelids.
 
 "It's important to consider stance and footwork together with the distance between yourself and your target."
 
 Dain taps the spear on the ground at the flier's steel-toed boots after he's situated ahead of Dain and the gesture makes the other cadet spread his legs and lower his torso.
 
-"Good," Dain tells him, rewarding his posture correction, "Your name?"
+"Good," Dain tells him, rewarding his posture correction. "Your name?"
 
 "Case Greer."
 
@@ -158,17 +158,17 @@ The flier goes rigid, grabbing the glaive he'd retrieved from the mobile armory 
 
 Dain launches into an explanation regarding rationality in selecting a beginning stance, the importance in considering the opponent and how they might approach based on the first stance the polearm wielder slips into. There are nods, questions, call-outs, additional observation, and corrections that keep them all accountable in feeling out their new weapons. Dain only needs to correct a few sideways remarks between rider and flier, but nothing out of the ordinary.
 
-"Consider augments too," Dain bellows, forcing his voice to blanket his peers with lesser magic, he ducks a superbly timed jab from Greer that nearly catches the edge of his uniform blouse and grins, "Good, Greer," Dain bounds backwards, resetting the space between them to continue speaking,
+"Consider augments too," Dain bellows, forcing his voice to blanket his peers with lesser magic. He ducks a superbly timed jab from Greer that nearly catches the edge of his uniform blouse and grins. "Good, Greer." Dain bounds backwards, resetting the space between them to continue speaking:
 
-"Personalizing your weapons is highly encouraged within Navarre's ranks," Dain muses on Eleni's serrated daggers and the sadistic curve that they portrayed, "So make use of what you have."
+"Personalizing your weapons is highly encouraged within Navarre's ranks." Dain muses on Eleni's serrated daggers and the sadistic curve that they portrayed. "So make use of what you have."
 
 "I would think you wouldn't need anything outside of standard issue when you have a signet."
 
-Both Greer and Dain's eyes swing to the third-year who seems pleased with magic alone, Dain shakes his head in tangible disappointment,
+Both Greer and Dain's eyes swing to the third-year who seems pleased with magic alone. Dain shakes his head in tangible disappointment.
 
 "And your signet?" Dain contests.
 
-The rider smirks, "Fire—"
+The rider smirks. "Fire—"
 
 "Actually, it doesn't matter, drop your weapon and fight me. Halberd versus whatever it is you can do."
 
@@ -176,27 +176,27 @@ The rider only rolls his eyes, and as he moves to step forward to accept the tau
 
 "Hope whatever fire you can summon is hot enough to melt steel."
 
-Dain dismisses Greer with some stern words of praise, ignoring the gasps from the group, then summons another flier to scrimmage with him after the fire-wielder returns his halberd. He points at her with the spear end of his halberd and beckons her close,
+Dain dismisses Greer with some stern words of praise, ignoring the gasps from the group, then summons another flier to scrimmage with him after the fire-wielder returns his halberd. He points at her with the spear end of his halberd and beckons her close.
 
 "Your name?" he demands while spreading his feet and lowering his center of gravity.
 
 The flier is apprehensive. He'll have to do away with that.
 
-"Tink Halson!" she mimics his stance and Dain watches her eyes flick to the third-year she'd been huddling close to while watching himself and Greer.
+"Tink Halson!" She mimics his stance and Dain watches her eyes flick to the third-year she'd been huddling close to while watching himself and Greer.
 
 "You're jumpy, why?"
 
-Halson waves a palm at herself and then to her war axe, "I use a long bow."
+Halson waves a palm at herself and then to her war axe. "I use a long bow."
 
-"Prefer distance?" Dain asks, circling her, forcing her to do the same, "And when you're face-to-face with venin, then what?"
+"Prefer distance?" Dain asks, circling her, forcing her to do the same. "And when you're face-to-face with venin, then what?"
 
-Halson sneers, "Then I die."
+"Then I die," Halson sneers.
 
-"What a shame for your gryphon," he mocks, as if he weren't just (and still) questioning his entire existence, "Going to waste my time too, then?"
+"What a shame for your gryphon," he mocks, as if he weren't just (and still) questioning his entire existence. "Going to waste my time too, then?"
 
 There are a few hoots fired into the air, but Dain quells it with a quiet glare in the direction they come from. This is a training environment, not a petty show.
 
-"I'm not trying to," Halson snaps, her eyes ignite and she tips forward at the waist, Dain watches her hands slide down the war axe shaft,
+"I'm not trying to," Halson snaps. Her eyes ignite and she tips forward at the waist. Dain watches her hands slide down the war axe shaft.
 
 "That's why I'm here trying to learn how to use farm equipment to defend my life!"
 
@@ -204,49 +204,49 @@ She barrels forwards and he watches with an impressed smile as she takes a gigan
 
 She *really* took a page out of his book, Dain chuckles to himself.
 
-"Complacency might get you killed too though, Sir." Halson snarls, a smile shadows her face, revealing a snaggletooth hidden behind plush lips.
+"Complacency might get you killed too though, Sir," Halson snarls. A smile shadows her face, revealing a snaggletooth hidden behind plush lips.
 
 The bond ignites, burning the back of Dain's head enough that he whips around to witness her axe catapulting back towards them with the same velocity it was dispatched with.
 
-"——what in *Amari's name?*"
+"What in *Amari's name?*"
 
 Dain is forced to dive this time, to avoid being cleaved in half, and so is Halson. They tumble across the grassy floor, both staring at her polearm, blade first exactly where she'd been standing.
 
-"You said consider augments, right? Well I have," she gets up, takes his hand, plants both of her feet on the toe of one of his boots, and leans back so her weight hauls him upright, "Riders might get all the cool death magic, but they don't know how to weave runes to save their lives. Ironic, isn't it?"
+"You said consider augments, right? Well I have." She gets up, takes his hand, plants both of her feet on the toe of one of his boots, and leans back so her weight hauls him upright. "Riders might get all the cool death magic, but they don't know how to weave runes to save their lives. Ironic, isn't it?"
 
-She huffs out a well-to-do breath and crosses her arms, "That runes are saving our lives now, yet the majority of the best of you can't weave them?"
+She huffs out a well-to-do breath and crosses her arms. "That runes are saving our lives now, yet the majority of the best of you can't weave them?"
 
-Halson dusts them both off, and beams at him, she's just about a foot shorter than him, just a bit taller than Sloane, "Modifying weapons and augmenting them are allowed; but how about with runes?"
+Halson dusts them both off, and beams at him. She's just about a foot shorter than him, just a bit taller than Sloane. "Modifying weapons and augmenting them are allowed; but how about with runes?"
 
-She unearths the axe and rotates the shaft against her hand to expose a runed path of metal nailed into the wooden handle. Dain bursts out laughing and Halson peers at him through eyes squinted with distress, "I almost killed you, are you okay?"
+She unearths the axe and rotates the shaft against her hand to expose a runed path of metal nailed into the wooden handle. Dain bursts out laughing and Halson peers at him through eyes squinted with distress. "I almost killed you, are you okay?"
 
 There's cheering around them, mostly from the fliers—not because they both nearly died, he thinks, probably because their first-year just bested a senior rider.
 
-"That was great," Dain gasps, "Teach me how to do that."
+"That was great," Dain gasps. "Teach me how to do that."
 
-Halson looks over at the third-year flier again, "It's just runes. If you—I mean, would you actually want to learn how to?"
+Halson looks over at the third-year flier again. "It's just runes. If you—I mean, would you actually want to learn how to?"
 
-"Yes." Dain nods, "I can only make an unlocking rune and a mage light."
+"Yes." Dain nods. "I can only make an unlocking rune and a mage light."
 
-"Respectfully, sir, it's *weave,* not make," she smiles sweetly and he's regarded with sweet brownish-blue eyes, "And, it would be an honor to weave with you, if you can help me get over my fear of face-to-face combat."
+"Respectfully, sir, it's *weave,* not make." She smiles sweetly and he's regarded with sweet brownish-blue eyes. "And, it would be an honor to weave with you, if you can help me get over my fear of face-to-face combat."
 
-Dain nods, holding his hand out in the space between them, "Easy."
+Dain nods, holding his hand out in the space between them. "Easy."
 
-Tink Halson shakes his hand and skips off to her third-year, who jerks his chin up at Dain before the wingleader turns to find his next opponent. At the edge of the first row is Baylor, and he smiles at Dain when they make eye contact,
+Tink Halson shakes his hand and skips off to her third-year, who jerks his chin up at Dain before the wingleader turns to find his next opponent. At the edge of the first row is Baylor, and he smiles at Dain when they make eye contact.
 
 "Morning, Aetos!"
 
-Dain blinks at his first-year, "Good morning, Baylor."
+Dain blinks at his first-year. "Good morning, Baylor."
 
-"Glad you didn't get made into kindling just now," Baylor shivers and swallows roughly, "You should've seen it turn mid-air, I was so confused."
+"Glad you didn't get made into kindling just now." Baylor shivers and swallows roughly. "You should've seen it turn mid-air, I was so confused."
 
 Dain does wish he could've seen that.
 
 What kind of rune returns a weapon to its wielder?
 
-"Also, thanks for doing all of whatever research for us, to get us trained up..." the hulking man explains, "I didn't mean to start that fight before with Sloane, and I shouldn't have put you on the spot."
+"Also, thanks for doing all of whatever research for us, to get us trained up..." the hulking man explains. "I didn't mean to start that fight before with Sloane, and I shouldn't have put you on the spot."
 
-Dain winces, taken aback that he feels the need to apologize for the actions of those around him, "Why would you apologize for that? You haven't done anything wrong."
+Dain winces, taken aback that he feels the need to apologize for the actions of those around him. "Why would you apologize for that? You haven't done anything wrong."
 
 Baylor looks at Dain nervously, and then to the other group of training cadets across the field with their instructor. Dain glances over to where the first-year's concern pivots to and discovers Sloane being lambasted by Imogen. Even from where he and Baylor stand, in the midst of metal clanking against itself as the others around them train, Imogen's voice carries through the fields and Sloane stands with her face dropped and her hands clasped at her thighs.
 
@@ -254,23 +254,23 @@ Baylor looks at Dain nervously, and then to the other group of training cadets a
 
 Matthias begins immediately after Imogen, more quietly, but not any less intense, and Sloane seems to close in on herself. More so, if at all possible.
 
-"Oh yes she did," Baylor disagrees while rising to his full height with the lance he's chosen as leverage, "She's failing out, even though she's one of the smartest first-years on paper."
+"Oh yes she did," Baylor disagrees while rising to his full height with the lance he's chosen as leverage. "She's failing out, even though she's one of the smartest first-years on paper."
 
 Imogen's hand swings towards Dain and Sloane begins bridging the gap between them. He glances behind him, eyes zipping from cadet to cadet in hopes that there might be someone she's headed to besides him. When his eyes find her figure in the distance again, Sloane is still trudging in their direction.
 
-"Oh, she's headed this way." Baylor whistles, turning to wave at her.
+"Oh, she's headed this way," Baylor whistles, turning to wave at her.
 
-Dain steps away, denial eating his thoughts away, "No she's not."
+Dain steps away, denial eating his thoughts away. "No she's not."
 
 Please *Gods,* no.
 
-Baylor side eyes his wingleader, "Yes, she is. Cardulo and Matthias too, look." He points at them, and Matthias lifts an arm to flag him.
+Baylor side eyes his wingleader. "Yes, she is. Cardulo and Matthias too, look." He points at them, and Matthias lifts an arm to flag him.
 
 There's no dimensional plane where this isn't about Sloane's performance, Dain grimaces, or lack thereof.
 
 *"Oh look, another side quest."*
 
-Dain wants to crawl into the bond and throw another halberd at him, *"You think this is funny?"*
+Dain wants to crawl into the bond and throw another halberd at him. *"You think this is funny?"*
 
 *"I'm afraid so, Hatchling."*
 
@@ -278,11 +278,11 @@ Dain retreats, fading away from his group to meet Sloane, with Imogen and Matthi
 
 "Wait! Aetos!"
 
-He swivels slightly from his path to see Halson bounding towards him, "I was being serious, by the way," she huffs, "but I have another stipulation."
+He swivels slightly from his path to see Halson bounding towards him. "I was being serious, by the way," she huffs, "but I have another stipulation."
 
-Imogen, Matthias, and Sloane are just a few steps away now, and Dain crosses his arms, "What might that be?"
+Imogen, Matthias, and Sloane are just a few steps away now, and Dain crosses his arms. "What might that be?"
 
-"I want to know what your signet is." She nearly squeaks, reaching out to poke the compass on his uniform, "What can you do that's so terrifying that you're forced to hide it?"
+"I want to know what your signet is," she nearly squeaks, reaching out to poke the compass on his uniform. "What can you do that's so terrifying that you're forced to hide it?"
 
 Is that what fliers think, Dain deliberates, do they think he's being forced to hide his signet?
 
@@ -292,21 +292,21 @@ He feels he's pulling his weight out here currently, teaching his Wing to fend f
 
 How unbearably ironic.
 
-"You know, on second thought, I don't really think it's my place to be ruminating——" Halson blurts, voice lilting when Dain doesn't respond quick enough and the discomfort gets the best of her while he dissociates in front of her like a freak,
+"You know, on second thought, I don't really think it's my place to be ruminating—" Halson blurts, voice lilting when Dain doesn't respond quick enough and the discomfort gets the best of her while he dissociates in front of her like a freak.
 
-"——Good, because it *isn't.* Riders don't sit around discussing fliers' gifts, after all. What makes you think you've got the——"
+"Good, because it *isn't.* Riders don't sit around discussing fliers' gifts, after all. What makes you think you've got the—"
 
 He could recognize that voice in a room full of riders. It should irritate him, devastate him really, knowing that she despises him as much as Violet probably does. But, Dain finds his eyes locked onto the feisty first-year before his mind can process that he's turned toward her.
 
-*"——Sloane. Mairi."* Imogen barks, voice rasping and her eyes just as haggard.
+*"Sloane. Mairi,"* Imogen barks, voice rasping and her eyes just as haggard.
 
 Loial's sake, it looks like she and Tavis had been tortured in the same room.
 
-Sloane eases up, her body uncoiling instantaneously at Imogen's shouting; her face is bright pink all the way up to her ears but somehow her demeanor isn't any less fiery, "*Ugh,* Aetos, I would like to speak with you."
+Sloane eases up, her body uncoiling instantaneously at Imogen's shouting; her face is bright pink all the way up to her ears but somehow her demeanor isn't any less fiery. "*Ugh,* Aetos, I would like to speak with you."
 
 Halson gives Sloane a weary look, likely to snap at the insolence of the other first-year, but Imogen is faster.
 
-*"Sloane."* she barks, arms crossed and brow pinched, "Fix it, *now.*"
+*"Sloane,"* she barks, arms crossed and brow pinched. "Fix it, *now.*"
 
 "Sir, I would like to speak with you, respectfully, if you have the time."
 
@@ -324,13 +324,13 @@ Dain scowls, and Sloane's indifferent face hardens into a glower.
 
 *"Whilst you pet, do inform her to watch that fearsome mouth of hers,"* the dragon continues, voice climbing sarcastically, *"Wingleader."*
 
-He casts a sideways look at Imogen. She nods, then gestures to Sloane. Matthias speaks this time,
+He casts a sideways look at Imogen. She nods, then gestures to Sloane. Matthias speaks this time:
 
 "Please, Aetos, if you've got a moment for her."
 
-Dain pulls in a heavy breath, "Alright."
+Dain pulls in a heavy breath. "Alright."
 
-"Privately," Imogen sighs, "Please."
+"Privately," Imogen sighs. "Please."
 
 "Sure, the belvedere by the Fortress entrance," he suggests. It's a while after the terrace on the left of the main entrance, an area he'd like to frequent more often. He knows there's nothing but rocky depths and edges beneath Riorson House, but still, it's an area unexplored to him.
 
@@ -342,55 +342,55 @@ Dain casts a sound shield with a singular wave of his hand; it envelops the whol
 
 His head turns to look down the side of the cliff the Aretian Fortress is chiseled out of, leaning against a bannister that bears the same intricate artisan details as the double staircase at the center of the grand hall. Beneath is white and grey rock, as he suspected, continuing down forever until the early morning mists obscure the depths.
 
-"Carr and Emetterio's course exclusion requests... " Sloane begins, pulling his attention back to her, "You denied them?"
+"Carr and Emetterio's course exclusion requests..." Sloane begins, pulling his attention back to her. "You denied them?"
 
 "I did."
 
-Her face falls, nose pointed at her feet, "Thank you, firstly."
+Her face falls, nose pointed at her feet. "Thank you, firstly."
 
 Imogen nods, slowly, once.
 
-"General Aetos will override it in due time," he admits; it's not to be spiteful or malicious, and he's not sure if she'll grasp that. It's just the unfortunate reality of her situation. He can't protect her from the truths of it,
+"General Aetos will override it in due time," he admits; it's not to be spiteful or malicious, and he's not sure if she'll grasp that. It's just the unfortunate reality of her situation. He can't protect her from the truths of it.
 
 "But not if I perform. If I use my signet, if at all?"
 
-Dain shakes his head and Matthias fidgets to the left of Sloane, "You'd have to provide exceptional execution in both signet wielding and weapon usage in a formal match."
+Dain shakes his head and Matthias fidgets to the left of Sloane. "You'd have to provide exceptional execution in both signet wielding and weapon usage in a formal match."
 
-Matthias cocks her head, "Did you know that?" she asks Sloane, then to Dain: "How much time does she have?"
+Matthias cocks her head. "Did you know that?" she asks Sloane, then to Dain: "How much time does she have?"
 
-"...I can't say," Dain divulges weakly, that hadn't been disclosed to him, "I can only tell you Draithus has almost all of Navarre on edge and preoccupied, even more than when Venin infiltrated Basgiath, and you should be using this time to get it together."
+"...I can't say," Dain divulges weakly. That hadn't been disclosed to him. "I can only tell you Draithus has almost all of Navarre on edge and preoccupied, even more than when Venin infiltrated Basgiath, and you should be using this time to get it together."
 
-Matthias pulls Sloane ahead of her by the shoulders, "Do you mind if we're excused from the instructional days to train her?"
+Matthias pulls Sloane ahead of her by the shoulders. "Do you mind if we're excused from the instructional days to train her?"
 
 "That's fine. I'll pass on a writ to the Aretian professors, I'm confident they'll agree."
 
-Imogen nods twice then interjects,
+Imogen nods twice then interjects:
 
 "And for her signet, could you step in?"
 
-His eyes squeeze shut involuntarily, his face tipping toward the sky, "I think that's a horrible idea."
+His eyes squeeze shut involuntarily, his face tipping toward the sky. "I think that's a horrible idea."
 
-"Why?" Sloane squeaks, eyes flaring, "You seemed to know exactly what I needed to do when you saved Mira."
+"Why?" Sloane squeaks, eyes flaring. "You seemed to know exactly what I needed to do when you saved Mira."
 
 "That was you, not me. If you hadn't been there we would've just witnessed the death of another rider."
 
 "Under *your guidance,* without it I would've drained you dry and killed you and probably Brennan too."
 
-Dain stands up straight, pushing off the balcony, "We both know that's not true."
+Dain stands up straight, pushing off the balcony. "We both know that's not true."
 
-"I've used my signet a total of two times. The first to kill General Sorrengail——"
+"I've used my signet a total of two times. The first to kill General Sorrengail—"
 
-"——she *chose* that. She chose that and you know it," Dain spits, crossing his arms the same as Imogen, "You know that's exactly what had to happen to keep that wardstone up."
+"She *chose* that. She chose that and you know it," Dain spits, crossing his arms the same as Imogen. "You know that's exactly what had to happen to keep that wardstone up."
 
-Sloane lifts onto her toes—why does she even do that, it's cute not intimidating, "The second to save Mira. And guess who was there for that?"
+Sloane lifts onto her toes—why does she even do that, it's cute not intimidating. "The second to save Mira. And guess who was there for that?"
 
 "Well it's unfortunate, really; I don't use my signet either, and we can't have the blind leading the blind, now can we?"
 
-"You don't use your signet?" Matthias presses. Her face is blanched with concern and surprise, "Like, at all?"
+"You don't use your signet?" Matthias presses. Her face is blanched with concern and surprise. "Like, at all?"
 
 "One-hundred percent of my magic is invested in shields to keep myself from seeing anything I don't want to see. And I don't fucking want to see anything. I don't touch anyone, I don't read anyone, I don't use *anything.*" He glances back towards the cliffs; it's not entirely a lie. "No one wants to be exploited. And the less I know the better."
 
-Imogen holds her hands out, palms up, "Then the two of you could train your signets together."
+Imogen holds her hands out, palms up. "Then the two of you could train your signets together."
 
 "Ah." Dain shakes his head vigorously, glares at Imogen, and gives Sloane a scathingly pointed glance. "No, last I checked you have *two* other seniors, right here, who could be training you."  
 
@@ -402,23 +402,23 @@ Dain laughs. Godsdamnit Imogen. Tavis must've put her up to this.
 
 "Makes sense; I killed her brother with mine, she could finish the circle under the guise of training, don't you think?"
 
-Sloane flinches and Imogen points at him with a hand that he's sure she wishes held a dagger, "Stop fucking saying that." Actually, she could probably just command the earth to kick him in his dick right where he stands.
+Sloane flinches and Imogen points at him with a hand that he's sure she wishes held a dagger. "Stop fucking saying that." Actually, she could probably just command the earth to kick him in his dick right where he stands.
 
-"Why?" Dain snaps, "You all said it first, after all."
+"Why?" Dain snaps. "You all said it first, after all."
 
-"I shouldn't have, the circumstances and trusting someone is a tricky thing——"
+"I shouldn't have, the circumstances and trusting someone is a tricky thing—"
 
-"——Malek didn't care about the circumstances when Liam died, Imogen."
+"Malek didn't care about the circumstances when Liam died, Imogen."
 
 Sloane, oddly enough, doesn't say anything at all. Dain had been sure, had been hoping she'd take the bait at his mishandling of Violet and his situation in regard to his signet but she doesn't.
 
 "But you didn't mean for it to happen though, did you?" is what she mutters instead.
 
-He looks at her. She's standing in the middle of all of them, clutching her bicep with the opposite hand, staring up at him with eyes that beg for an honest answer. She's standing here surrounded by people who all want her to succeed but she seems so alone and solemn. There are no tears waiting to fall; her tear ducts are entirely dry, her face is soft and expressionless, but her voice carries the weight of that whole segment of his life. Right there in that trembling voice, coming from that little body is *everything,*
+He looks at her. She's standing in the middle of all of them, clutching her bicep with the opposite hand, staring up at him with eyes that beg for an honest answer. She's standing here surrounded by people who all want her to succeed but she seems so alone and solemn. There are no tears waiting to fall; her tear ducts are entirely dry, her face is soft and expressionless, but her voice carries the weight of that whole segment of his life. Right there in that trembling voice, coming from that little body is *everything.*
 
-"No. I didn't." The words rush out against his will, and they don't fucking stop, "And I can't let anything happen to you, either, so please, please train your signet."
+"No. I didn't." The words rush out against his will, and they don't fucking stop: "And I can't let anything happen to you, either, so please, please train your signet."
 
-Sloane nods. She takes another step forward, breaching his personal space,
+Sloane nods. She takes another step forward, breaching his personal space.
 
 "I will, but I need you."
 
@@ -442,33 +442,33 @@ Maybe, he supposes, maybe he'd really been exhausted when he began telling himse
 
 Until this war is over, Dain decides he'll provide the best he can where he can, with what he can.
 
-*"On your terms."* Cath encourages, sharp in the bond, fiery and alive.
+*"On your terms,"* Cath encourages, sharp in the bond, fiery and alive.
 
 Right, yes.
 
-He nods curtly, *"On my terms."*
+He nods curtly. *"On my terms."*
 
 "You talking to your dad again?"
 
-Dain's head twists, facing Darius with a distracted frown, "My Dad?"
+Dain's head twists, facing Darius with a distracted frown. "My Dad?"
 
 Darius had been making it a personal mission to stake out Dain in the crowded Mess Hall during dinner. He sits directly across from Dain, occasionally asking a question or two, sometimes inviting his own friends to join them. It's nice, and Dain doesn't mind all of their questions either.
 
-"No," he wiggles his index finger in the air, "Not that one," Darius points at his head, poking through his long hair, "this one."
+"No." He wiggles his index finger in the air. "Not that one." Darius points at his head, poking through his long hair. "This one."
 
 "Oh, Cath?"
 
 "Is that his name? Is it okay if I refer to him that way?"
 
-Dain scowls, face screwed up in detestation, "Cath is fine. Let's not call him Dad."
+Dain scowls, face screwed up in detestation. "Cath is fine. Let's not call him Dad."
 
 *"Why? Have I not endured you since you were scarcely more than a hatchling yourself. I believe I've earned the title."*
 
-Dain's annoyance blends into their bond, *"Are you saying I'm not your Hatchling anymore?"*
+Dain's annoyance blends into their bond. *"Are you saying I'm not your Hatchling anymore?"*
 
 *"Insolence."*
 
-Darius shrugs, then presses Dain's plate against what Darius has begun calling his "Itinerarium," the leather-bound notebook that once belonged to his mother, "Do you normally use journeybook systems?"
+Darius shrugs, then presses Dain's plate against what Darius has begun calling his "Itinerarium," the leather-bound notebook that once belonged to his mother. "Do you normally use journeybook systems?"
 
 "Journeybook systems?" Dain gives in and eats a whole chicken breast, in just a few bites, which prompts an annoyed snarl from Cath, and Darius shoves his water against his plate. "When did I use that?"
 
@@ -480,15 +480,15 @@ Darius shrugs, then presses Dain's plate against what Darius has begun calling h
 
 Dain glances over the notebook, suddenly relieved at the idea of being able to reuse this infinitely.
 
-"I had no idea, this is great." He smiles, "Thought I'd have to stop using this once it was full."
+"I had no idea, this is great." He smiles. "Thought I'd have to stop using this once it was full."
 
 Darius shakes his head. Today his hair is pulled into a high ponytail that makes the slightest of movements send his hair moving; there are a few golden cuffs fitted around his locs as well that the lights catch and glint off of.
 
-"Nah, this only has four books in it. Based on the size of this cover," he prods the leather trifold, "you are severely underestimating how much can be stuffed into this thing." He drinks the rest of his own water then clears his throat, "What are you writing in there anyway?"
+"Nah, this only has four books in it. Based on the size of this cover—" He prods the leather trifold. "—you are severely underestimating how much can be stuffed into this thing." He drinks the rest of his own water then clears his throat. "What are you writing in there anyway?"
 
 "An Individualized Development Plan."
 
-Darius threads his fingers together and pulls his elbows onto their table, then places his chin atop of his hands, "For who and why?"
+Darius threads his fingers together and pulls his elbows onto their table, then places his chin atop of his hands. "For who and why?"
 
 "One of my first-years. She's a bit peeved by her signet and won't use it, and previously struggled greatly during her sparring matches."
 
@@ -496,19 +496,19 @@ Darius threads his fingers together and pulls his elbows onto their table, then 
 
 Dain lets a sigh tear out of him. "Enough for two professors to run it up the chain. One wants her out of his classes entirely and the other thinks she's profoundly misplaced in the quadrant."
 
-"Yeah that's pretty harsh, middle of the year too..." Darius whistles, "You think she'll come around?"
+"Yeah that's pretty harsh, middle of the year too..." Darius whistles. "You think she'll come around?"
 
 "I have no doubt."
 
 "Do you get anything if she succeeds, or however this would positively pay out?"
 
-Dain sets down his ink pen to drink more water, "If she doesn't accept the plan, she repeats the class year; if she fails the assessments, we both repeat the class year."
+Dain sets down his ink pen to drink more water. "If she doesn't accept the plan, she repeats the class year; if she fails the assessments, we both repeat the class year."
 
-"What?" Darius goes rigid, sitting up straight, "That makes no fucking sense, how is that fair at all? What if she's *trying* to fail out?"
+"What?" Darius goes rigid, sitting up straight. "That makes no fucking sense, how is that fair at all? What if she's *trying* to fail out?"
 
-"It's not meant to be fair," Dain admits; his father's face shutters behind his eyes, "It's a process that goes all the way to the headmaster. I'm sure my father saw my name and smiled."
+"It's not meant to be fair," Dain admits; his father's face shutters behind his eyes. "It's a process that goes all the way to the headmaster. I'm sure my father saw my name and smiled."
 
-"Man, fuck that guy." Darius sneers, then waves at his plate, "I'm not even hungry anymore. That's not fucking fair, Dain."
+"Man, fuck that guy," Darius sneers, then waves at his plate. "I'm not even hungry anymore. That's not fucking fair, Dain."
 
 There's a pull in the bond from Cath's end; he might not repeat Darius's words but he definitely shares his sentiments.
 
@@ -516,17 +516,17 @@ Dain sighs again, threads his hands through his hair and hisses when his curls s
 
 "Just means she'll really have to try."
 
-"Or risk everything for you, when you've only finally just *almost* finished," the other scrapes out. His voice climbs exponentially, "What the fuck is wrong with your quadrant?"
+"Or risk everything for you, when you've only finally just *almost* finished," the other scrapes out. His voice climbs exponentially. "What the fuck is wrong with your quadrant?"
 
 For some reason he can't bring himself to look Darius in the eyes as he rants. It's just easier to listen to his griping.
 
 "I'm sorry for getting worked up but this is literal horseshit."
 
-His throat collapses in on itself when he tries to speak, "I——"
+His throat collapses in on itself when he tries to speak: "I—"
 
-Darius's head tips, "You alright?"
+Darius's head tips. "You alright?"
 
-Dain clears his throat, but his voice still rips as he speaks, "I think I'm gonna head to bed. We have a half-day tomorrow."
+Dain clears his throat, but his voice still rips as he speaks: "I think I'm gonna head to bed. We have a half-day tomorrow."
 
 Darius reaches for him under the table, grazing Dain's knee with the back of a few of his fingers.
 
@@ -552,7 +552,7 @@ He's been considering buying some civilian clothing with the few coins he has.
 
 *"I am just before the courtyard, come."*
 
-He pauses, rolling his shoulders and dropping his head back to stare at the ceiling as if Cath would be there,
+He pauses, rolling his shoulders and dropping his head back to stare at the ceiling as if Cath would be there.
 
 *"Cath you're injured, I'm healed, I can walk."*
 
@@ -570,17 +570,17 @@ He means primarily to stop at one of the stationery shops to buy refills for the
 
 He's got approximately four hours to muster back within Riorson House boundaries, so Dain makes haste upon exiting his barracks room. Though, hail Zihnal and all his miracles—Catriona Cordella is here to piss him off likely for all fucking four of those hours.
 
-Lucky for her, nothing ever goes his way anyway, so he squares out his shoulders and sucks in the sigh that chips his teeth in its retreat,
+Lucky for her, nothing ever goes his way anyway, so he squares out his shoulders and sucks in the sigh that chips his teeth in its retreat.
 
 "Catriona."
 
-"Aetos." she kicks off the wall a few rooms down from his, uncrossing her arms and going rigid, "Before you start mouthing off, listen to me."
+"Aetos." She kicks off the wall a few rooms down from his, uncrossing her arms and going rigid. "Before you start mouthing off, listen to me."
 
-He shuts his door and presses his back to it, adopting her abandoned stance, "Go ahead."
+He shuts his door and presses his back to it, adopting her abandoned stance. "Go ahead."
 
 "The last few days have been rough for me. I don't care if you forgive me or get over it, but the way I handled my own fear was irresponsible."
 
-Dain nods, jerks his chin up in greyed assent and turns to make his way down his floor's hall, "Heard." he responds as he passes her by, "You have watch at Aretia's eastern boundaries tonight, twenty-hundred."
+Dain nods, jerks his chin up in greyed assent and turns to make his way down his floor's hall. "Heard," he responds as he passes her by. "You have watch at Aretia's eastern boundaries tonight, twenty-hundred."
 
 Catriona, a very persistent person, doesn't let up; not in her sparring, her flying, and definitely not now.
 
@@ -596,15 +596,15 @@ He maintains his speed, striding down the hallway with steps that take nearly a 
 
 "To the Outer Quarter."
 
-Her voice is displaced against the climbing ceilings, lilting with irate displeasure and dispersing against the exposed rafters, "For who?"
+Her voice is displaced against the climbing ceilings, lilting with irate displeasure and dispersing against the exposed rafters: "For who?"
 
-"For no one. I need stationery." She reaches for his uniform, pawing out to grab at his forearm, but Dain jerks away, flicking out his hand so harshly it catches her own and forces her backwards,
+"For no one. I need stationery." She reaches for his uniform, pawing out to grab at his forearm, but Dain jerks away, flicking out his hand so harshly it catches her own and forces her backwards.
 
 "*Don't* touch me."
 
 The words explode from his mouth, jagged and harsh, loud enough to make her flinch and loud enough for more than a few people around them to stop what they're doing and stare.
 
-Catriona's hands fly up, surrendering immediately before speaking again, "I won't touch you again. But I need you to listen to me. I—" she grinds her teeth together, jaw straining where it connects to her skull, "I don't think I can properly convey this to anyone else who is also so closely involved with Riorson and Sorrengail without being removed for it."
+Catriona's hands fly up, surrendering immediately before speaking again. "I won't touch you again. But I need you to listen to me. I—" She grinds her teeth together, jaw straining where it connects to her skull. "I don't think I can properly convey this to anyone else who is also so closely involved with Riorson and Sorrengail without being removed for it."
 
 Her facial expression, the names mentioned, and her tone of voice is enough to make him concerned. How fucking unfortunate for them both.
 
@@ -620,47 +620,49 @@ He turns to continue his path to the Fortress entryway.
 
 Dain doesn't mean for the delivery of his exasperated remark to carry such a snarky tone, but the amount of weight she puts into Riorson has to be biased. There's an assembly, a Fortress, a whole city and now—the strangest twinge of pride braids into the bond and Dain blinks—an Aretian Riot. A riot because *he* split the quadrant, *not* Xaden Riorson. There's more than one person praying for her people and it seems like she doesn't want to recognize that.
 
-She shakes her head, hair bouncing as she churns out the steps to keep up with his own, "That doesn't feed anyone, Aetos. Draithus is being evacuated, the townsfolk and surrounding locals are coming here where the borders have only just opened, not to mention the Unnbrish infantry that are also meant to be quartered here. Who signs off on any of that besides the provinces Duke, if not its King?"
+She shakes her head, hair bouncing as she churns out the steps to keep up with his own. "That doesn't feed anyone, Aetos. Draithus is being evacuated, the townsfolk and surrounding locals are coming here where the borders have only just opened, not to mention the Unnbrish infantry that are also meant to be quartered here. Who signs off on any of that besides the provinces Duke, if not its King?"
 
 Dain breaks through troughs of staff, riders, fliers, and the occasional passing nobility, feet thumping against the ornate rug nailed into the length of the Grand Hall.
 
 It's a terribly steep influx of mouths to feed and housing to provide that Aretia may or may not have; Aretia is a location still recovering from a previous tragedy itself. He's heard some of the staff muttering about how difficult it can be to obtain the food just to feed Basgiath's cadets, and even more once Cliffsbaine's fliers were absorbed into the college.
 
-His eyes watch her braided hair swing from side-to-side as she shuffles impatiently in place, "And it means nothing to Navarre's King to pull the rug out any second—"
+His eyes watch her braided hair swing from side-to-side as she shuffles impatiently in place.
+
+"And it means nothing to Navarre's King to pull the rug out any second—" she adds.
 
 The Fortress doors yawn open, gaping outwards and letting weak, diffused sunlight flood inwards, he and Catriona continue on. Cath is just ahead, a far walk away, but the Swordtail is large enough to be plainly perceived from the castle entrance. He's sitting like a cat, with his tail flicking about in annoyance behind him just like one too.
 
-"—he can't. He'd risk Tyrrendor, Riorson wouldn't allow that. The Aretian cadets wouldn't return to Basgiath."
+"He can't. He'd risk Tyrrendor, Riorson wouldn't allow that. The Aretian cadets wouldn't return to Basgiath."
 
-"And?" She tosses him a profoundly disturbed glance from over her shoulder, "Riorson isn't here to enforce any of that. Neither is Bodhi. Do you see what I'm getting at? Those who answer for Tyrrendor are *gone.* Who do we answer to when we reside in their house?"
+"And?" She tosses him a profoundly disturbed glance from over her shoulder. "Riorson isn't here to enforce any of that. Neither is Bodhi. Do you see what I'm getting at? Those who answer for Tyrrendor are *gone.* Who do we answer to when we reside in their house?"
 
-Dain's gait continues, passing her while clearly recognizing panic playing into her actions and expecting it to feature again, "I'll... do what I can. I can at least try talking to Violet."
+Dain's gait continues, passing her while clearly recognizing panic playing into her actions and expecting it to feature again. "I'll... do what I can. I can at least try talking to Violet."
 
-"Please." Catriona drops her chin a bit, "I can't casually ask these things." Her face is shadowed with frustration and desperation, eyes quivering as they lance through him, "I have my own orders. I can't be in all of these places and I can't be there for all of these people all at once. And I can't make these decisions for everyone. We need Riorson to do his part so we can do ours."
+"Please." Catriona drops her chin a bit. "I can't casually ask these things." Her face is shadowed with frustration and desperation, eyes quivering as they lance through him. "I have my own orders. I can't be in all of these places and I can't be there for all of these people all at once. And I can't make these decisions for everyone. We need Riorson to do his part so we can do ours."
 
 Cath stretches his neck to its full length, lowering his head from dozens of meters behind Dain to pin Catriona with a thoroughly unimpressed glare. They're stopped at the middle of the courtyard and Catriona bows before her eyes can finish perceiving Cath's movement. Dain's plate is crammed full of things for other people that he's nauseous just thinking about it without even having taken his first bite, but still he accepts Catriona's addition.
 
 But, still, it feels different.
 
-"I don't want to ask this of you," her shoulders sink, defeated, agitated, and weak, "But you're just as capable as those two in your own ways. It's a shame no one else wants to make good on what they have."
+"I don't want to ask this of you." Her shoulders sink, defeated, agitated, and weak. "But you're just as capable as those two in your own ways. It's a shame no one else wants to make good on what they have."
 
-She doesn't mention that he's mostly a victim of association, she never would. He's Violet's self-proclaimed childhood friend and Riorson is hers, "It's fine. I don't really want them to anymore." he mutters.
+She doesn't mention that he's mostly a victim of association, she never would. He's Violet's self-proclaimed childhood friend and Riorson is hers. "It's fine. I don't really want them to anymore," he mutters.
 
 For Catriona, Dain suspects, getting to Riorson while bypassing Violet is only possible with himself. Only, he looks at the flier with cindering eyes that could burn through Riorson House's reinforced doors behind her, she has no idea how wrong and how unknown he and Violet are to each other.
 
 She has no idea how much Basgiath changes people.
 
-"It's too late to be a coward." Catriona belts, brandishing him with a stiff hand between the two riders,
+"It's too late to be a coward," Catriona belts, brandishing him with a stiff hand between the two riders.
 
 "I'll talk to you tomorrow."
 
 There's silence dancing between them, playing around the stiff demeanor that they both take on to protect themselves before the flier takes her leave back into the cliff-carved castle. Dain steeps in the quiet, moving for a few civilians passing by muttering in a frenzy at Cath's ridiculous proximity to the Fortress.
 
-His dragon snorts, raising his head back to the skies and filling it with that unmistakably draconic, sulfuric stench, *"What are you thinking?"*
+His dragon snorts, raising his head back to the skies and filling it with that unmistakably draconic, sulfuric stench. *"What are you thinking?"*
 
-The civilians begin to scurry as far as the reasonably can to pass by his dragon who's only mildly concealed by Aretian pines nearly as tall as he is. Dain peers upwards, opting to watch Cath's extended neck and head instead of Catriona's shrinking figure as she reenters the Fortress,
+The civilians begin to scurry as far as the reasonably can to pass by his dragon who's only mildly concealed by Aretian pines nearly as tall as he is. Dain peers upwards, opting to watch Cath's extended neck and head instead of Catriona's shrinking figure as she reenters the Fortress.
 
-*"Missing superiors, missing eggs."* he drawls, *"The optics are horrible. I'm more than certain my Dad will take advantage of this once it reaches him."*
+*"Missing superiors, missing eggs,"* he drawls. *"The optics are horrible. I'm more than certain my Dad will take advantage of this once it reaches him."*
 
 Suddenly, Violet's memories and their conversation in Brennan's office is much, *much* more of a tell. There's no way Violet isn't being affected by this. Dain makes his way to Cath, trudging through pine needles, gravel, and grass to get to his Swordtail.
 
@@ -668,11 +670,11 @@ He can't assume anything because he doesn't even *know* anything.
 
 *"You're already here, come. It is but a five minute flight compared to your one hour limp."*
 
-*"It's a thirty-five minute walk, Cath."* Dain mumbles, but begins his climb up the side of the swordtail regardless, and once Dain has fitted himself to the notch at the base of Cath's neck, he gets situated, pulling his flight goggles down over his eyes,
+*"It's a thirty-five minute walk, Cath,"* Dain mumbles, but begins his climb up the side of the swordtail regardless, and once Dain has fitted himself to the notch at the base of Cath's neck, he gets situated, pulling his flight goggles down over his eyes.
 
 *"The Empyrean toils so. Worry not."*
 
-Dain pauses, *"What do you mean by that?"*
+Dain pauses. *"What do you mean by that?"*
 
 Cath stands, wings stretching outwards; the personnel passing by them begin to duck away, shielding their faces from the Red's inevitable ascent.
 
@@ -1208,7 +1210,7 @@ Dain rolls his eyes.
 
 Kaia's eyes are big and round and bright green, "Like mind reading?"
 
-"No," Dain pushes his plate away on the tray and picks up the two biscuits wrapped neatly in a linen cloth, "I'm not *that* Inntinnsic. I can traverse a person's mind, with natural limitations, and review a memory of my choice, or other times I see them... but by accident."
+"No," Dain pushes his plate away on the tray and picks up the two biscuits wrapped neatly in a linen cloth, "I'm *not* inntinnsic. I can traverse a person's mind, with natural limitations, and review a memory of my choice, or other times I see them... but by accident."
 
 "Accident?" Kaia repeats, "Like involuntarily?"
 
