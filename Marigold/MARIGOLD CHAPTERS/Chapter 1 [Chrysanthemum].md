@@ -86,15 +86,15 @@ The bond levels itself, worked free of Dain's panic thanks to Cath's calm and ir
 
 "I'm fine, sorry about that," he tells the healers.
 
-The newly arrived healer tilts his head warily, "Pinpoint pupils and visible shaking," he pauses, grips Dain's wrist, "elevated heart rate, and cold sweats are far past the point of fine."
+The newly arrived healer tilts his head warily, "Pinpoint pupils and visible shaking." He pauses, grips Dain's wrist. "Elevated heart rate, and cold sweats are far past the point of fine."
 
-"Dragon in my head, he makes my eyes like that," not entirely a lie, "Just remembered seeing a few people die." Also not a lie, and Dain wrenches his hand away, no longer smiling.
+"Dragon in my head, he makes my eyes like that." Not entirely a lie. "Just remembered seeing a few people die." Also not a lie, and Dain wrenches his hand away, no longer smiling.
 
-*"Do not blame me for your self-inflicted torment."* Cath grinds out through clamped canines.
+*"Do not blame me for your self-inflicted torment,"* Cath grinds out through clamped canines.
 
 His signet glimpses a moment from the healer's past but Dain forces himself to look past it. He still feels the memory in his mind; it's one of warmth and pain, something Dain's doing is reminding the healer of another time in his life. He ignores it: it's not his nostalgia to ponder.
 
-*"Don't willingly sit audience for it then?"* Dain's hands flap, dismayed and stoked by the Red, *"Get out of my fucking head if all you're going to do is invalidate me."*
+*"Don't willingly sit audience for it then?"* Dain's hands flap, dismayed and stoked by the Red. *"Get out of my fucking head if all you're going to do is invalidate me."*
 
 There's a moment, and then, *"Hatchling, you have persisted long enough in this incessant lamentation. Wallow in your sleep."*
 
@@ -124,7 +124,7 @@ In hasty observance he also recalls he hasn't designed anything except his own d
 
 The healers glance at each other, some kind of understanding passing between them.
 
-"You should head outside maybe, for a bit. I don't mean to like order you around or anything, I know you're leadership. But you've been stuck on the dais for about ten minutes." the woman pipes up, "I'm Kaia, by the way. This is Darius, we'll be around for the remainder of the week."
+"You should head outside maybe, for a bit. I don't mean to like order you around or anything, I know you're leadership. But you've been stuck on the dais for about ten minutes," the woman pipes up, "I'm Kaia, by the way. This is Darius, we'll be around for the remainder of the week."
 
 Darius nods a few times after Kaia's offered advice, and keeps nodding even after she's done talking.
 
@@ -134,13 +134,13 @@ Dain pauses,
 
 "—not *Aetos.*"
 
-"Dain, then." Darius accepts with a slight shrug of his broad shoulders, "Courtyard, if you know what's good for you. Maybe go see your dragon or something. Seen some in the worst conditions I've ever witnessed today alone."
+"Dain, then," Darius accepts with a slight shrug of his broad shoulders, "Courtyard, if you know what's good for you. Maybe go see your dragon or something. Seen some in the worst conditions I've ever witnessed today alone."
 
-*"No, but thank you."* Cath hisses, already provoked by Dain's newfound intentions.
+*"No, but thank you,"* Cath hisses, already provoked by Dain's newfound intentions.
 
 Kaia looks towards the theatre entrance, then back to Dain, "Don't stay out there too long, there's only a few hours left in the day."
 
-*"Stop me then."* Dain quips back, then to Kaia, "Alright."
+*"Stop me then,"* Dain quips back, then to Kaia, "Alright."
 
 The rider waits for Cath to present more push back or indignation, but surprisingly there is none. The Red only remains aware, tucked around the edges of Dain's mind, calmly without an actual concern for what his human might do. *Dain* isn't sure what he'll do in Cath's presence without some sort of prior discussed prerogative, but anything was better than sinking farther into himself.
 
@@ -158,9 +158,9 @@ Cath's den is located just beneath Riorson House, nestled in the amalgamation of
 
 *"Not very intelligent, are you?"* Cath harks after moments have passed by so quietly and peacefully that Dain jumps hearing his dragon's deep bravado clambering around his brain.
 
-*"That's been established."* Dain, trying to find a comfortable stance with his injured hip, chuckles inwardly,
+*"That's been established,"* Dain, trying to find a comfortable stance with his injured hip, chuckles inwardly,
 
-*"Of course."* the swordtail bites out in impatience, *"Now stay put."*
+*"Of course,"* the swordtail bites out in impatience, *"Now stay put."*
 
 Dain can make out Cath's rumble as it leaks from the inside of the cave entrance and his earth-shaking steps across the stone floor from where Dain can't even sense his presence yet. His mind slides away again, he thinks in awe of the size of dragons. Cath isn't considered a larger one, smaller than both Movlic and Sgaeyl, much more so than Tairn and Codagh but still the floor quakes at his arrival.
 
@@ -176,9 +176,9 @@ Finally, when Cath does arrive, swordtail dragging behind him on the den floor, 
 
 Dain shrugs, *"Maybe I'll sleep out here."*
 
-*"You will miss the muster."* Cath declares.
+*"You will miss the muster,"* Cath declares.
 
-*"I know, it's fine. They'll..."* Dain's sight drops down, low to where his feet are shoved into busted leather boots, *"They usually don't need me."*
+*"I know, it's fine. They'll..."* Dain's sight drops down, low to where his feet are shoved into busted leather boots. *"They usually don't need me."*
 
 *"And what will you tell them? Your whereabouts; will you tell them you were dallying around a dragon den?"*
 
@@ -190,21 +190,21 @@ Cath is the closest to mangled he'd ever seen him. Claw marks shooting up his ch
 
 He's so hurt and Dain watched him receive each wound, each of which he was helpless to protect Cath from.
 
-"I'm sorry." Dain blurts, voice blaring across the opening between them.
+"I'm sorry," Dain blurts, voice blaring across the opening between them.
 
-*"No more of this Hatchling, stop."*
+*"No more of this, Hatchling, stop."*
 
 He steps forward, hobbles away from his rock crutches and points at the Red, "I've been running around like a fucking idiot and you're just letting me. It's pathetic that I've amounted to absolutely *nothing* in your presence the last three years and you've just had to sit there and watch silently because you're too above it to care."
 
 *"You fret too much of status and one's proper place for—"*
 
-"Cath no, please listen to what I'm saying."
+"Cath, no, please listen to what I'm saying."
 
 The Red closes his eyes and sinks minutely to the floor, his scaled forelegs outstretched with ruby red talons gleaming unnervingly in the final light of the setting sun, and now cushioning his enormous head, *"Speak your truths then."*
 
 "Everything I know I've based off what I've been taught, what I've worshipped, eaten, read, seen; *consumed.*" Dain takes a breath, stumbles closer to Cath's talons to brace himself against them. His dragon's boulder sized eyes peek downwards in appraisal of his rider,
 
-"It's all been lies, whether directly or out of omission. I realized that, at the cost of the only friendship I actually had... and then my reputation, doing the *right* thing. My only family." Dain's voice splits into a soft whisper, "All I have is you, really."
+"It's all been lies, whether directly or out of omission. I realized that, at the cost of the only friendship I actually had... and then my reputation, doing the *right* thing. My only family," Dain's voice splits into a soft whisper, "All I have is you, really."
 
 Cath doesn't answer, but the bond fills with tension and his eyes close again.
 
@@ -224,7 +224,7 @@ Liability isn't really the right word, Dain considers acridly. He's useful only 
 
 He doesn't look Cath in the eye when the words launch out of his mouth, he can't anyway, everything is all blurry and grey,
 
-"Wouldn't it be better," he gasps out, clutching his uniform at the chest, "To find someone more capable?" He blinks rapidly while staggering forwards, mind washing for the moment he'd been hit in the chest——it's too hard to breathe, and he's regretting not getting medically evaluated himself.
+"Wouldn't it be better," he gasps out, clutching his uniform at the chest, "to find someone more capable?" He blinks rapidly while staggering forwards, mind washing for the moment he'd been hit in the chest—it's too hard to breathe, and he's regretting not getting medically evaluated himself.
 
 *"I'm quite pleased with whom I've chosen."*
 
@@ -234,7 +234,7 @@ He doesn't look Cath in the eye when the words launch out of his mouth, he can't
 
 Dain allows his unconvinced laughter to ring across the mountain clearing, *"You d—"*
 
-*"He's stern. Caring, but far beyond necessity. Ostentatious; though this comes with the territory of simply being better. A hatchling, learning like we all once had, as I did,"* a gust of wind from the Red's nostrils knocks Dain fully onto his ass, he grunts as pain shoots up his body and Cath regards him with lazy marigold sclera, *"As we all continue to."*
+*"He's stern. Caring, but far beyond necessity. Ostentatious; though this comes with the territory of simply being better. A hatchling, learning like we all once had, as I did."* A gust of wind from the Red's nostrils knocks Dain fully onto his ass, he grunts as pain shoots up his body and Cath regards him with lazy marigold sclera. *"As we all continue to."*
 
 *"But—"*
 
@@ -244,17 +244,17 @@ From his place on the floor, palms surely bleeding by what he's feeling undernea
 
 *"Why not find someone worthy?"*
 
-*"You deign think any human is worthy of the magic you can so barely tolerate?"* Cath's draconic snicker is sickening, *"You are just as much a fool as any other, worthy or not."*
+*"You deign think any human is worthy of the magic you can so barely tolerate?"* Cath's draconic snicker is sickening. *"You are just as much a fool as any other, worthy or not."*
 
-*"Help me."* is all Dain can manage.
+*"Help me,"* is all Dain can manage.
 
 *"I am."*
 
-*"Talk to me more."* he demands, eyes stinging.
+*"Talk to me more,"* he demands, eyes stinging.
 
 *"So I will."*
 
-*"Don't leave me."* he begs.
+*"Don't leave me,"* he begs.
 
 Embarrassment.
 
@@ -264,7 +264,7 @@ The Red allows his bond to coil in his mortification, chuffing at him.
 
 *"Come,"* Cath raises his chin for Dain to walk between his forelegs, *"Always so difficult."*
 
-*"No, not really."* Dain grumbles, stumbling between walls of red scales, then collapsing against Cath's chest and the crook of one of his arms, far away from where wyvern have injured him. Cath only vibrates one of his dragon sounds, lowering his head, caging Dain in ruby tranquility where not even the coming moonlight could seep through,
+*"No, not really,"* Dain grumbles, stumbling between walls of red scales, then collapsing against Cath's chest and the crook of one of his arms, far away from where wyvern have injured him. Cath only vibrates one of his dragon sounds, lowering his head, caging Dain in ruby tranquility where not even the coming moonlight could seep through,
 
 *"Always. Historically, actually."*
 
@@ -272,7 +272,7 @@ Dain ignores the dig, while emotionally bare and exposed, he reaches for Cath in
 
 *"Tairn sleeps, but I will pass along that you were looking for him."*
 
-*"Please I think I would rather die."*
+*"Please, I think I would rather die."*
 
 Cath snorts, *"And you think I'd let you?"*
 
@@ -280,9 +280,9 @@ Cath snorts, *"And you think I'd let you?"*
 
 *"Tomorrow, Hatchling."*
 
-*"Cath I—"*
+*"Cath, I—"*
 
-The Red shields, dropping a guillotine of magic so thick Dain can hardly sense the dragon's presence in his mind at all. These shields are the very kind Cath had nearly killed Dain with in his first year. It's a brutal coagulation of magic, packed densely and excessively; held long enough and Dain would find himself wiping away a sudden nosebleed or suffering from the longtime side effects of an inevitable migraine. They were utilized between the two regularly and as standard practice back then, when Dain's inntinnsic ability had first manifested and he'd brought Cath to understand the consequences of wielding such a signet.
+The Red shields, dropping a guillotine of magic so thick Dain can hardly sense the dragon's presence in his mind at all. These shields are the very kind Cath had nearly killed Dain with in his first year. It's a brutal coagulation of magic, packed densely and excessively; held long enough and Dain would find himself wiping away a sudden nosebleed or suffering from the longtime side effects of an inevitable migraine. They were utilized between the two regularly and as standard practice back then, when Dain's ability had first manifested.
 
 Exhausted from the emotional war raging in his mind, and the one that had previously ravaged his body just hours ago in Draithus, Dain concedes at Cath's ramparts. He sinks farther against warm scales nearly his size, and finally, at some point, into a deep, dreamless sleep.
 
@@ -344,17 +344,17 @@ Dain's brow furrows.
 
 Surely dragons don't have nightmares, or struggle to sleep—there's not a light in Malek's domain that would shine at the idea that Cath was being *told* he can't sleep.
 
-*"You haven't been thinking about your Wingleader duties."* Cath rumbles out.
+*"You haven't been thinking about your Wingleader duties,"* Cath rumbles out.
 
 *"It's intentional."*
 
 The heat from Cath's magic dissipates elsewhere, and Dain misses the heat around his hips and leg for a passing moment before refocusing,
 
-*"...Remember when I was first made a Squad Leader? You told me not to let titles define me? Probably shouldn't have blown you off."* Dain tucks his hands away against the pommels, recognizing from the way Cath's body dips back to his hind legs that their flight will be easy and slow, *"Leadership doesn't have to be where my life ends and begins, right? Not much of a leader anyway really, I think most of the Wing openly disregards me. They just put up with me because of rank, and protocol. Human stuff."*
+*"...Remember when I was first made a Squad Leader? You told me not to let titles define me? Probably shouldn't have blown you off."* Dain tucks his hands away against the pommels, recognizing from the way Cath's body dips back to his hind legs that their flight will be easy and slow. *"Leadership doesn't have to be where my life ends and begins, right? Not much of a leader anyway really, I think most of the Wing openly disregards me. They just put up with me because of rank, and protocol. Human stuff."*
 
 Cath's injured wing bends and thrusts downwards despite its painfully forced angle.
 
-*"Human stuff."* he echoes into the bond.
+*"Human stuff,"* he echoes into the bond.
 
 Once suspended above the den, Dain relaxes against Cath. He pulls his flight goggles from his trouser pocket and shoves them on sloppily, wincing when they slide over a scar hidden against his hairline.
 
@@ -430,7 +430,7 @@ Cath is obviously unconvinced, as per usual. But he is occasionally like Dain's 
 
 *"Do not compare me to that fiend. I have never treated you in such a way."*
 
-——Dain shakes his head, runs his hands across his jaw and down his throat, presses in the hard notch of his adam's apple, *"I'm not saying the two of you are alike. You're not, you know this."*
+—Dain shakes his head, runs his hands across his jaw and down his throat, presses in the hard notch of his adam's apple, *"I'm not saying the two of you are alike. You're not, you know this."*
 
 *"...you do not lie often. Continue to choose not to."*
 
@@ -444,7 +444,7 @@ Cath chuffs, *"Evidently, one of the worst."*
 
 *"—right. You just, kind of remind me of him sometimes. And I don't miss him—"*
 
-*"And I did not ask for this monologue."* Cath gripes, lukewarm in the bond, but yet, all present in his senses. Dain drops his arms to his side and his knuckles sweep across the dais floor.
+*"And I did not ask for this monologue,"* Cath gripes, lukewarm in the bond, but yet, all present in his senses. Dain drops his arms to his side and his knuckles sweep across the dais floor.
 
 *"—and I'm disgusted with his decisions—"*
 
@@ -452,13 +452,13 @@ The swordtail releases a metallic chortle into Dain's mind, *"The decisions he a
 
 *"—but I—"*
 
-*"But you nothing."* his dragon bellows, *"I will not allow you the empathetic capacity for a man who shunned his own blood."* Cath's words are sharp, but his emotions in the bond are *sharper.* They are spat out with intention and disdain, cured in their nature by the sharp draconic dragging of Cath's voice, heavy with contempt that hasn't passed since even the first time Cath had observed his father.
+*"But you nothing,"* his dragon bellows, *"I will not allow you the empathetic capacity for a man who shunned his own blood."* Cath's words are sharp, but his emotions in the bond are *sharper.* They are spat out with intention and disdain, cured in their nature by the sharp draconic dragging of Cath's voice, heavy with contempt that hasn't passed since even the first time Cath had observed his father.
 
 Through Cath's molten aggression there's the soft underbelly of the fondness he holds for Dain and he doesn't spare effort to hide it. It's warm and glittering.
 
 His dragon *likes* him.
 
-*"You, are an imbecile."* Cath snaps, then shields, cutting Dain out entirely.
+*"You, are an imbecile,"* Cath snaps, then shields, cutting Dain out entirely.
 
 And, as if Zihnal were sitting in the audience of bruised and broken active duty officers and volunteer fliers listening to Dain's mind speak aloud his frets at the edge of the dais in a pathetic, desperate performance: some of Iron Squad appears. The thirds stumble in with their juniors right after, neatly, and all looking properly disheveled. His problem miraculously resolves itself, a cruel declaration from the Gods; Dain notes, they hadn't even needed him to cover for them.
 
@@ -466,39 +466,39 @@ And, as if Zihnal were sitting in the audience of bruised and broken active duty
 
 He takes a page from Cath's book and cuts the conversation short, "It's fine. You're all accounted for." Matthias is at Ridoc's heel, with Sawyer hobbling behind her, her face is painted with colors of disbelief and suspicion,
 
-"Violet has a message for you regarding our whereabouts." she states, calmly while brushing back her long, braided hair.
+"Violet has a message for you regarding our whereabouts," she states, calmly while brushing back her long, braided hair.
 
-"It's fine." Dain rushes out, sitting up straight as a few of their first-years pile in behind them, "I understand."
+"It's fine," Dain rushes out, sitting up straight as a few of their first-years pile in behind them, "I understand."
 
 Sloane, peeking out from behind Ridoc sneers, "You sure you don't want to *hear* the message? So that you can actually understand it?"
 
-Dain doesn't spare her a glance. Mostly because it's easier to ignore her goading——
+Dain doesn't spare her a glance. Mostly because it's easier to ignore her goading—
 
 *"Did you mean that you're easy for her?"*
 
 Dain's poised stance nearly falters, *"Fuck off."*
 
-——because she likes banter, lives for it, *thrives* underneath his skin. It's unbearable facing the reality that something could've happened to her when she made her unauthorized flight back to Violet. Another Mairi might have been lost and ultimately he would have sent one to his death and failed to protect the other.
+—because she likes banter, lives for it, *thrives* underneath his skin. It's unbearable facing the reality that something could've happened to her when she made her unauthorized flight back to Violet. Another Mairi might have been lost and ultimately he would have sent one to his death and failed to protect the other.
 
 He can't acknowledge that, not right now when everything in his heart just feels so... *wrong* lately.
 
-"Alright." He responds, entirely stoic, then primes his shields by overloading them with his magic; he also doesn't want to see the man he's killed in Sloane's face, and especially not in her memories.
+"Alright," he responds, entirely stoic, then primes his shields by overloading them with his magic; he also doesn't want to see the man he's killed in Sloane's face, and especially not in her memories.
 
 He doesn't count Aaric there with them all and makes note of that.
 
-*"You need more sleep."* Cath begins, pulling at Dain's thoughts, *"Your preference in receiving it only after collapsing from exhaustion is an ill-adapted habit."*
+*"You need more sleep,"* Cath begins, pulling at Dain's thoughts, *"Your preference in receiving it only after collapsing from exhaustion is an ill-adapted habit."*
 
 *"I'm fine."*
 
 Dain's eyes slide shut momentarily and defeat escapes him in the form of a long winded sigh. He lets his gaze fall over Sloane, then onto Ridoc and back to Matthias.
 
-"She wanted to let you know she'll be with the Assembly until further notice." Matthias announces, shifting her weight when Sawyer moves to awkwardly lean on her.
+"She wanted to let you know she'll be with the Assembly until further notice," Matthias announces, shifting her weight when Sawyer moves to awkwardly lean on her.
 
 Dain nods and makes eye contact with his Squad Leader, "Right."
 
 Cath has now busied himself, first, by bypassing his shields, and then thumbing through Dain's notions. The Red is inescapable, sharp at the front of his rider's mind and not letting a single conscious thought escape his grasp,
 
-*"I'm fine Cath."*
+*"I'm fine, Cath."*
 
 "Don't you think you should go see the mender?"
 
@@ -510,7 +510,7 @@ Darius begins making his way down the seats towards Dain,
 
 "Yeah, but I was thinking it could fix you, and it didn't, and no ointment I have will heal that hip."
 
-*"There is no fixing him."* Cath snaps, back for commentary yet again, *"And I am not an it—"*
+*"There is no fixing him,"* Cath snaps, back for commentary yet again, *"And I am not an it—"*
 
 "Nope, we just talked a bit."
 
@@ -520,23 +520,23 @@ Dain chews his bottom lip, "We took a nap."
 
 "We?" Darius exclaims,
 
-*"We did."* Cath hums.
+*"We did,"* Cath hums.
 
 Darius squints at Dain; they're about the same height, but for a healer Darius is huge. There's never a reason for a healer to be as lean as he is. He stutters a bit, feeling odd at being the subject of Darius's incredulity.
 
 The healer interrogates, carefully, speaking slowly as if Dain would spook at some simple questioning, "Is it your dragon or your parent?"
 
-*"I will always remain eons better for him than that vile rodent who calls itself his father."* Cath rages, voice metallic and mystic, filled with ethereal irritance that momentarily blinds Dain in the bond,
+*"I will always remain eons better for him than that vile rodent who calls itself his father,"* Cath rages, voice metallic and mystic, filled with ethereal irritance that momentarily blinds Dain in the bond,
 
 *"Yeah, Cath, you're a great dad, now will you please relax?"*
 
 Cath does not relax.
 
-*"I don't need the likes of you telling me what I am, Hatchling."* his voice has become increasingly nefarious and his rider has now given up all hope in utilizing his shields to keep the swordtail out of his head. 
+*"I don't need the likes of you telling me what I am, Hatchling."* His voice has become increasingly nefarious and his rider has now given up all hope in utilizing his shields to keep the swordtail out of his head. 
 
 "He's a really great person. Dragon. Whatever." Dain winces and grabs his forehead; his fingers graze the cut across his hairline and to his left Ridoc pushes an inquisitive brow upwards. He would love to leave, he thinks, anywhere besides here, there are things to do.
 
-"Your dragon is a *great person?*" Darius repeats, voice low, level. He rubs at his chin, scratches his mustache, "You're going to infect that cut Dain, stop fucking rubbing it."
+"Your dragon is a *great person?*" Darius repeats, voice low, level. He rubs at his chin, scratches his mustache, "You're going to infect that cut, Dain, stop fucking rubbing it."
 
 "I just needed to get some more sleep so that I could start plan—"
 
@@ -550,19 +550,19 @@ Darius narrows his eyes as he steps just before the dais, neck bent up to percei
 
 "She's in medical, but—wait, have you even eaten since you've gotten back from Draithus?"
 
-"No..." Dain grumbles, rubbing at his eyes, "Had to organize the post rotations and—"
+"No..." Dain grumbles, rubbing at his eyes. "Had to organize the post rotations and—"
 
 "Don't you have a second-in-command or something?"
 
-"No, I don't." the thought hits him suddenly, "She was reassigned for—"
+"No, I don't." The thought hits him suddenly. "She was reassigned for—"
 
 Darius rubs a hand down his face, "Dain."
 
-"—I need to draft a recommendation writeup so that I can elect another Exec——"
+"—I need to draft a recommendation writeup so that I can elect another Exec—"
 
 Darius throws his hands up and swats the air, then points at the door, "Get out."
 
-"But someone has to be here." Dain mutters stupidly.
+"But someone has to be here," Dain mutters stupidly.
 
 Darius sticks his chin out, "Do yourself a favor and take care of you because no one else is. Get out before I have you designated unfit for duty."
 
@@ -616,7 +616,7 @@ In the armoire here he's got two hanging uniforms, the tattered one he'd worn in
 
 *"No. Now."*
 
-"I'm not well right now. I think if I sleep it'll be better for me." his voice fills the room, dry and rasping as he drops down onto the mattress, "I'll still be in pain after the mending too, and at this point showing up now or later doesn't make a difference."
+"I'm not well right now. I think if I sleep it'll be better for me," his voice fills the room, dry and rasping as he drops down onto the mattress, "I'll still be in pain after the mending too, and at this point showing up now or later doesn't make a difference."
 
 Cath, who Dain knows is aware that his Hatchling is running on a gold piece and a dream, sighs,
 
@@ -632,7 +632,7 @@ Dain blinks, sees the inky top of a woman's head, then lowers his chin enough to
 
 His eyes twitch a bit before his mind begins microanalyzing her; Catriona has never sought him out before so this must mean there's something to report, or so he'll assume for now.
 
-"I was sleeping." He tells her, plainly, "Are you okay?"
+"I was sleeping," he tells her, plainly, "Are you okay?"
 
 She presses a finger into his chest and shoves hard, "Am I okay? Are you okay? You've been unspoken for, for like six hours."
 
@@ -640,9 +640,9 @@ Dain scratches at his beard, "Just sleeping."
 
 The pain from the unnecessary prod makes him blister, he's half a mind to cuss her out, but that would be pointless and bad for his already deflated, public outlook.
 
-"Have you spoken to Violet?" her question spills out of her mouth venomously, perhaps irritated that she's got to speak to him at all,
+"Have you spoken to Violet?" Her question spills out of her mouth venomously, perhaps irritated that she's got to speak to him at all,
 
-"No, do you—" he yawns, eyes watering and his jaw cracking loudly, "Can you just come in or something; my hip is killing me."
+"No, do you—" He yawns, eyes watering and his jaw cracking loudly. "Can you just come in or something; my hip is killing me."
 
 Dain leaves it at that, saunters back to his bed hoping she'll shut the door if she decides not to come in. He hears it click after the hinges squeak as he carefully lowers himself back onto his mattress,
 
@@ -650,13 +650,13 @@ Dain leaves it at that, saunters back to his bed hoping she'll shut the door if 
 
 He's sure she's talking about his hip. After his shower he'd noticed the bruising had stretched much further across his abdomen and against his navel.
 
-"Probably is." Dain mutters, sneaking a glance at her.
+"Probably is," Dain mutters, sneaking a glance at her.
 
 There's a small table by the armoire shoved into the corner of his room and Catriona sits on one of the chairs occupying its thick edges. She doesn't look any better herself, hair straying wildly from its thick braid, her uniform tattered, boots busted. Dain brings the magelights suspended from his ceiling to life, allowing his eyes to adjust to amberlight as it slowly lightens the room.
 
 He looks down at where his hip disappears behind the thick fabric of his night pants and lets out a hiss; the skin has mottled past black and purple into a sick reddish brown where the muscle has begun to bruise above the bone. He might not be changing into his uniform to get to Brennan.
 
-"Look at your shoulder too while you're at it. It looks more busted now than it did in the Isles." she demands, "You've just been in here broken?"
+"Look at your shoulder too while you're at it. It looks more busted now than it did in the Isles," she demands, "You've just been in here broken?"
 
 "Yeah."
 
@@ -664,7 +664,7 @@ Her eyes bulge, "What the *fuck* is going on in here? Violet was fucking missing
 
 Dain bristles, his eyes pinballing in their sockets. Violet's business wasn't his, she'd made that clear to him. It behooved Dain to disregard anything until otherwise stated by Violet herself, so he's not sure why the fuck Catriona Cordella is in here pestering him about her ex and his significant other. It certainly wasn't something to wake him up for.
 
-"Did you come in here looking for pointers? Because I don't have any. I know less than you and want it to stay that way." his voice is still heavy with sleep, and he clears his throat to lessen the gravelly timbre, "Go look for them yourself or let me sleep; if you haven't noticed I'm not anyone's fucking keeper."
+"Did you come in here looking for pointers? Because I don't have any. I know less than you and want it to stay that way," his voice is still heavy with sleep, and he clears his throat to lessen the gravelly timbre, "Go look for them yourself or let me sleep; if you haven't noticed I'm not anyone's fucking keeper."
 
 He nearly lets out a bewildered laugh at the look on Catriona's face as he finishes speaking. What had she expected? That he'd bark at Violet's heels for the rest of his life when doing so proved as useful as not doing anything at all. His heart is beating loud in his ears as he waits for her response; all he can think of is snide remarks his own father had made regarding his relationship with Violet all up until Dain couldn't hear them anymore from legions away after killing Varrish and splitting the Quadrant. That's what he was, a dog for a Sorrengail.
 
@@ -686,11 +686,11 @@ Dain had only done everything he was told and expected of him... and it just...
 
 Catriona twists back just enough for Dain to catch, visibly offended at the rise she can't get out of him, "Are you kidding me?"
 
-"No," he sits up, wincing, "I'm tired of pissing into the wind. Feel free to take my place though," he points then, to his door and unsurprisingly the flier shoots up from his table, "enjoy playing mind games with someone more willing to win them."
+"No." He sits up, wincing. "I'm tired of pissing into the wind. Feel free to take my place though." He points then, to his door and unsurprisingly the flier shoots up from his table. "Enjoy playing mind games with someone more willing to win them."
 
-"*Now* is not the time to be feeling sorry for yourself, Aetos." Catriona's voice harpoons through him, curt and serrated to kill, "You're leadership for a reason, act like it!"
+"*Now* is not the time to be feeling sorry for yourself, Aetos," Catriona's voice harpoons through him, curt and serrated to kill, "You're leadership for a reason, act like it!"
 
-"Do you always need to be so conniving?" he sneers, "Why not try using your words and not your gift to win an argument for once Catriona? I'm not my fucking father, you could try trusting me."
+"Do you always need to be so conniving?" he sneers, "Why not try using your words and not your gift to win an argument for once, Catriona? I'm not my fucking father, you could try trusting me."
 
 Her eyes phase into wells full of unfettered vitriol, "At least you're aware of what we both are. Who knows what you've actually been up to."
 
@@ -708,7 +708,7 @@ Their bond stretches, expanding two-fold in Dain's mind, and he curls into himse
 
 *"If you cannot find camaraderie in the other fleshlings, seek it in scale."*
 
-"Cath," He moves around the chair, sits it upright and this time takes a seat in it, "Dragons would never acknowledge a human as kin."
+"Cath." He moves around the chair, sits it upright and this time takes a seat in it. "Dragons would never acknowledge a human as kin."
 
 *"And you know this how?"*
 
@@ -728,7 +728,7 @@ Brennan's office is situated between two intensive care rooms whose doors remain
 
 Dain looks to the room at their right, he sees an officer he doesn't recognize, the male is sitting upright, but his eyes are bloodshot red alongside the skin that's been split open across them from ear to ear right over his eyes. There's a remission worker at his side, and the sight of them makes Dain's jaw go tight.
 
-"I don't," he croaks, clearing his throat after answering Kaia, Brennan must've been unable to restore the officer's vision and the idea of never getting to see Cath again makes his skin prune, "I hope she heals up, though."
+"I don't," he croaks, clearing his throat after answering Kaia. Brennan must've been unable to restore the officer's vision, and the idea of never getting to see Cath again makes his skin prune. "I hope she heals up, though."
 
 "Apparently her dragon is in bad shape too. It's all so tragic."
 
@@ -740,23 +740,23 @@ Dain looks down at the brunette, "I do."
 
 "I see—well, I'll leave you to it, I'm sure you remember your way out?"
 
-"Right," Dain nods, jerking his head to the right where they'd come from, "Thanks for escorting me, Kaia."
+"Right." Dain nods, jerking his head to the right where they'd come from. "Thanks for escorting me, Kaia."
 
 "Stop at pharmacy after this, Darius procured a wellness regimen for you earlier."
 
 Dain's brows pinch together, "He didn't need to do that."
 
-"I'm sure there'll be more for you after this, so don't mention it. He says you remind him of someone, anyways." she kicks her heel against the stone floors and peers up at Dain through her eyelashes,
+"I'm sure there'll be more for you after this, so don't mention it. He says you remind him of someone, anyways." She kicks her heel against the stone floors and peers up at Dain through her eyelashes,
 
 "But we don't even know each other."
 
-"No." Kaia begins to exit the small foyer, speaking with her back turned away from him, "But *everyone* knows about you, Dain."
+"No." Kaia begins to exit the small foyer, speaking with her back turned away from him. "But *everyone* knows about you, Dain."
 
 Cath's curiosity collides with Dain's in the bond, but his Red says nothing of it as his rider pulls at the ornate handle of Brennan's office. He shuts the door carefully behind himself after he shuffles in while remembering he's in his sleeping clothes, it's awkward to be in front of a superior in casual clothes, knowing them personally or not.
 
 Brennan is at his desk, or near it, he's hunched over it and some scrolls, spinning an ink pen around his fingers while bouncing at the hip. He looks aged, he looks exactly like what war and death whittles a person down to: nerves and exhaustion, like many others in the last twenty-four hours. He seems completely focused on whatever he's reading, face set with a resting scowl before Dain hisses out in pain while hobbling closer,
 
-"Dain! Good, you're here!" the older man exclaims; he presents a wry smile and his shoulders sink a few inches. Amari's sake, he resembles Asher so much like this. He's also looking just as raggedy as the rest of the fortress, certainly not as awful as he did while mending Mira, but——
+"Dain! Good, you're here!" the older man exclaims; he presents a wry smile and his shoulders sink a few inches. Amari's sake, he resembles Asher so much like this. He's also looking just as raggedy as the rest of the fortress, certainly not as awful as he did while mending Mira, but—
 
 "Where is Mira? Is she okay?" Dain gasps. 
 
@@ -774,55 +774,55 @@ Brennan's lips pull into a tight, unsatisfied line, "She's been better, but as o
 
 Dain grits his teeth to drag himself forward.
 
-"—actually, just stay there. Did you just wake up?" Brennan gestures to Dain's attire, pulling at the heavy fabric of his sleeping shirt, prompting its removal, "You and Cath did fantastic handling all that the two of you had, good job kid, I'm extremely impressed."
+"—actually, just stay there. Did you just wake up?" Brennan gestures to Dain's attire, pulling at the heavy fabric of his sleeping shirt, prompting its removal. "You and Cath did fantastic handling all that the two of you had, good job, kid, I'm extremely impressed."
 
 "Thanks, Brennan."
 
-"You never came to see me for this shoulder did you?" Brennan's hands are warm, rough and calloused as they drag along Dain's shoulders, "This looks horrible. It's going to take a while to really heal properly now."
+"You never came to see me for this shoulder, did you?" Brennan's hands are warm, rough and calloused as they drag along Dain's shoulders. "This looks horrible. It's going to take a while to really heal properly now."
 
-"Mending makes the body reliant." Dain sighs, tensing as Brennan's signet activates, "And, you've got more people to take care of with more serious injuries."
+"Mending makes the body reliant," Dain sighs, tensing as Brennan's signet activates, "And, you've got more people to take care of with more serious injuries."
 
 "Shut up, you practically lived with us. You get injured, you come see me, understand?"
 
 "Okay, fine."
 
-His shoulder goes tight suddenly, and internally Dain hears his muscle and flesh fit against itself. His body moves on its own, jerking as the magic undoes the wound to a more proper state, "Shoulder's done and good. What's going on with your hip, let me see." Brennan commands.
+His shoulder goes tight suddenly, and internally Dain hears his muscle and flesh fit against itself. His body moves on its own, jerking as the magic undoes the wound to a more proper state, "Shoulder's done and good. What's going on with your hip, let me see," Brennan commands.
 
 Dain rubs at his injured shoulder, pulling at his skin and flesh awkwardly, pressing his fingers into it where the muscles ache at the unnaturalness of the magic. He can never quite adapt to mending,
 
-*"Stop fondling yourself like that."* Cath bellows, admonishing him like a disobedient child, *"Hurry up, and show him your hip Hatchling."*
+*"Stop fondling yourself like that,"* Cath bellows, admonishing him like a disobedient child, *"Hurry up, and show him your hip, Hatchling."*
 
 Dain groans, he drops his head to see the waistband of his pants, pulling at it and his undergarment to reveal an expanse of purpling-blackened skin. Brennan's mouth drops open as he softly runs the tips of his fingers across the blossoming pink at the edges of the wound,
 
-"Dain, seriously?" He guffaws, eyes wide and tired, "Just come by next time."
+"Dain, seriously?" he guffaws, eyes wide and tired, "Just come by next time."
 
 Dain lets his teeth clench, gripping his waistbands even lower when Brennan's hand presses into his hip,
 
-"You can't expect me to just walk up to you during an active time of battle and request you unfuck my minor injuries. Your trauma bays are *all* full of civilians." Dain snarls, eyes meeting Brennan's for a quick moment until the mending begins and Dain squeezes them shut in horrific pain,
+"You can't expect me to just walk up to you during an active time of battle and request you unfuck my minor injuries. Your trauma bays are *all* full of civilians," Dain snarls, eyes meeting Brennan's for a quick moment until the mending begins and Dain squeezes them shut in horrific pain,
 
-*"That's what you get."* Cath hisses.
+*"That's what you get,"* Cath hisses.
 
-"Ugh, you're so fucking spiteful!" Dain growls into the office in response, he misses Brennan raising a reddish-brown brow.
+"Ugh, you're so fucking spiteful!" Dain growls into the office in response. He misses Brennan raising a reddish-brown brow.
 
 Brennan chuckles, the asshole is completely unaware of how badly this shit hurts, "Do you always talk to Cath like that? Marbh would cook me."
 
 *"Marbh is snooty and likes to hear himself talk."*
 
-"I—" Whites and reds and yellows explode across his vision and he bites his bottom lip, teeth sinking into flesh so quickly he begins to bleed, "Brennan I need to sit down."
+"I—" Whites and reds and yellows explode across his vision and he bites his bottom lip, teeth sinking into flesh so quickly he begins to bleed. "Brennan, I need to sit down."
 
 He asks to sit, but Dain's knees buckle before he can even survey the space for a place to sit. He ends up panting on the polished wooden floors of Brennan's office. He takes a glance at the oldest Sorrengail; the Lieutenant Colonel looks stuck deciding whether or not to chortle or feign concern,
 
-"Yeah, by all means lay down." Brennan's voice lifts with curiosity and he flexes the outstretched hand that had been on Dain's hip, "Ready to go again?"
+"Yeah, by all means lay down." Brennan's voice lifts with curiosity and he flexes the outstretched hand that had been on Dain's hip. "Ready to go again?"
 
 *"Stop chewing on your lip."*
 
-"Fuck you guys." Dain spits, sweating profusely through the black fabric of his sleeping set.
+"Fuck you guys," Dain spits, sweating profusely through the black fabric of his sleeping set.
 
 He feels Brennan's signet activate on his hip and sucks in as much air as his lungs will manage.
 
 The hurt soars through Dain this time. Radiating pain through every cell in his body; he locks up, spasming like a fish out of water while the magic dismantles and reforges pelvic arrangement, forcing muscle to the side to make room for his displaced joint.
 
-"Almost done kiddo," Brennan coos, squatted down to compensate Dain writhing on his floor, "This is diabolical that you've been casually walking around like this. Did you disappear both times to sleep, because of the pain?"
+"Almost done, kiddo," Brennan coos, squatted down to compensate Dain writhing on his floor, "This is diabolical that you've been casually walking around like this. Did you disappear both times to sleep, because of the pain?"
 
 "I—"
 
@@ -838,7 +838,7 @@ He's forgetting his place.
 
 Dain sputters, knees bending and straightening out when his hip slides back into place with a sick *thock,* and the rest of Dain's argument dies in his throat.
 
-"All done." Brennan announces as he lifts his hands and holds his palms out by his head.
+"All done," Brennan announces as he lifts his hands and holds his palms out by his head.
 
 He gives Dain a moment, stretched across his floor and panting, hand shoved into his pants and cradling the mended hip against his palm. Dain himself is suspended in the painless afterglow of mending, he watches Brennan's boots click across the space. He's retrieved water and some kind of medicine in a smaller, cap-sized glass container and placed them directly in Dain's line of sight,
 
@@ -856,7 +856,7 @@ Dain lifts off the floor in a hazed, half-lidded movement that nearly knocks ove
 
 The stratification of his thoughts consolidate into proper streams of consciousness as Dain comes to, thanks to the bile lurking on his tastebuds. His eyes bug about behind his lids and he takes his clammy hands from where they rest in his lap, rubbing his face,
 
-"Gross." He gags out, stroking his tongue at his teeth; hoping to scratch the aftertaste away.
+"Gross," he gags out, stroking his tongue at his teeth; hoping to scratch the aftertaste away.
 
 "That bad?"
 
@@ -882,7 +882,7 @@ Dain scratches the inside of his palms, "Ask what, exactly?"
 
 "You don't know?"
 
-"Know what Vi?" He sways a bit, and Cath is quick as ever to comment,
+"Know what, Vi?" He sways a bit, and Cath is quick as ever to comment,
 
 *"Room. This is irrelevant in light of your new orders."*
 
@@ -902,7 +902,7 @@ That's it.
 
 Dain begins to rip his vision away from the space Violet occupies and freezes—because these are not memories carried by an individual planning on seeing a person shortly thereafter. Violet is almost actively reminiscing as if she's in mourning or worse, and Dain solidifies his shields alongside Cath's emotions now cindering in their bond,
 
-*"Be still,"* his dragon warns, *"remembering utilizing your power in such a way is still new."* Dain sucks in a clipped breath through grit teeth, staving off the pains of ransacking through his magic so suddenly in a display that makes him seem like he's simply recovering from his bodily injuries still.
+*"Be still,"* his dragon warns, *"Remembering utilizing your power in such a way is still new."* Dain sucks in a clipped breath through grit teeth, staving off the pains of ransacking through his magic so suddenly in a display that makes him seem like he's simply recovering from his bodily injuries still.
 
 He apologizes to Amari as he has recently when pilfering somewhere he doesn't belong, and then to Loial, because this is *Violet* and he shouldn't be intruding in a person who he adores' mind.
 
@@ -910,7 +910,7 @@ Violet shuffles in the armchair. She's so tiny she fits in the cushion even with
 
 "I'm confused. Is he somewhere he shouldn't be?" Dain responds, because based on Violet's memories, it certainly seems like he's somewhere he isn't returning from,
 
-"Where exactly have you been?" She deflects, and not smoothly, Dain notes that.
+"Where exactly have you been?" she deflects, and not smoothly, Dain notes that.
 
 He answers her only with his truths because that's all he's ever given Violet, "Draithus, then here, Cath's den, and sleeping when and where I can." 
 
@@ -924,7 +924,7 @@ She nods after a while, "What happened to you to land you in here?"
 
 He gets a smile from her for that, but it doesn't reach her eyes. He doesn't expect it to. It doesn't make him feel any less empty, either.
 
-"Thanks, Brennan was one of the first I saw." she presses her forehead into her knees, "We'll need to talk at some point, properly, but I have a feeling now isn't a good time."
+"Thanks, Brennan was one of the first I saw." She presses her forehead into her knees. "We'll need to talk at some point, properly, but I have a feeling now isn't a good time."
 
 There are many things to consider with what he's peeked at, but he washes it down and away; it's not his place, and it won't ever be. Inwardly, in hindsight, he kicks himself in the teeth, already regretting activating his signet at all.
 
@@ -946,9 +946,9 @@ To which Violet only nods, "See you around, Wingleader."
 
 Brennan shatters the silence, suddenly entering the office, his eyes spot Violet, who he seems to have expected to be there, and then Dain,
 
-"Dain you were just sleeping those two times you were missing?"
+"Dain, you were just sleeping those two times you were missing?"
 
-"I'll speak with a Truth-Sayer if I can't be trusted." he delivers his amendment nonchalantly while setting the glasses on the tea table just ahead of Violet, then turns to face Brennan.
+"I'll speak with a Truth-Sayer if I can't be trusted," he delivers his amendment nonchalantly while setting the glasses on the tea table just ahead of Violet, then turns to face Brennan.
 
 "I trust you. Well, I want to, but it's hard considering the sides we've played for y'know? Nothing personal?"
 
@@ -962,7 +962,7 @@ Brennan's words immediately breach a side of Dain's shrinking heart, they penetr
 
 "Gods, you haven't called me that in fucking ages."
 
-"Well," Dain clicks his tongue, "you've been dead."
+"Well." Dain clicks his tongue. "You've been dead."
 
 "Touche."
 
@@ -976,7 +976,7 @@ He lets it go, realizing his body is becoming much lighter to exist in, "I'm goi
 
 "Food will be right behind you, and you have to eat it before you go under, okay?"
 
-"Yes sir."
+"Yes, sir."
 
 ---
 
@@ -988,15 +988,15 @@ Dain blinks, responding immediately, "Just paper."
 
 *"No silly human story?"*
 
-"No," he bites his bottom lip but can't really feel it there,
+"No." He bites his bottom lip but can't really feel it there.
 
 *"And so this is what you will do now? Write human fables?"*
 
 Dain chuckles, "No... I was thinking maybe I'd start taking some notes."
 
-*"Notes regarding what Hatchling; there is no class to observe."*
+*"Notes regarding what, Hatchling; there is no class to observe."*
 
-"No there isn't. But there are people all around us; different characters with their own intentions."
+"No, there isn't. But there are people all around us; different characters with their own intentions."
 
 *"Yes."*
 
@@ -1016,7 +1016,7 @@ Yeah. Except Cath.
 
 *"Do you think the 'For Love' means for me, or 'for love?'"*
 
-*"I think it reads 'For Love.' Hatchling you read what was written, did you not?"*
+*"I think it reads 'For Love.' Hatchling, you read what was written, did you not?"*
 
 Dain rolls his eyes, and it makes him teeter a bit, *"No; I know what I read, it says: 'For Love,' but am I love? Am I her love or does she mean 'this notebook is for love?'"*
 
@@ -1036,9 +1036,9 @@ Dain lets loose a gust of air.
 
 He's not sure if Cath is requesting more information about his mother, he doesn't really have much anyway, but in the bond Cath's presence is huge and undeniably inviting. He's always been a moth to a flame when it came to Cath, during Threshing, and even now; he feels like he could close his eyes and lean into their bond and feel scales against his cheek right there in his bed. It *must* be this medication, and it's even got him thinking Cath might care to learn about Dain's mother. A Red swordtail has more befitting areas to investigate, right?
 
-"She was very opinionated, not the biggest fan of dragons. Always said they were to dangerous to be mingling with." he mutters into his thin pillow, eyes fighting and losing to exhaustion. The bits and pieces of sleep he'd gotten earlier did nothing to help.
+"She was very opinionated, not the biggest fan of dragons. Always said they were to dangerous to be mingling with," he mutters into his thin pillow, eyes fighting and losing to exhaustion. The bits and pieces of sleep he'd gotten earlier did nothing to help.
 
-*"Truly."* Cath responds, damn narcissist, *"Your mother was not a rider."*
+*"Truly,"* Cath responds, damn narcissist, *"Your mother was not a rider."*
 
 Dain's eyelids begin to fall, drooping as he slips further into comfort and peace, *"You know?"*
 
@@ -1050,9 +1050,9 @@ He's not sure what the communication is like between dragons, and he's sure not 
 
 *"You know, I didn't really believe him either."*
 
-*"You shouldn't believe anything he says."* A burning magic pings at Dain's ears, rustling him mentally, *"Stay awake, your food is coming."*
+*"You shouldn't believe anything he says."* A burning magic pings at Dain's ears, rustling him mentally. *"Stay awake, your food is coming."*
 
-*"Because he's evil. Because he's selfish, too."* Dain whispers, rubbing his face into the pillow.
+*"Because he's evil. Because he's selfish, too,"* Dain whispers, rubbing his face into the pillow.
 
 Cath's voice is low and gentle, *"Because he treats you poorly, before anything else."*
 
@@ -1064,15 +1064,15 @@ Regardless, Cath would be a great uncle, probably, he can't really picture him a
 
 *"Mind your own. You haven't had a mate in years."*
 
-*"Because I have no chance and two hands."* Dain jokes, never the pervert until now, *"And I did stuff. Y'know, remember with—"*
+*"Because I have no chance and two hands,"* Dain jokes, never the pervert until now, *"And I did stuff. Y'know, remember with—"*
 
 Cath shields haphazardly, *"Tell someone else."*
 
-*"But I'll fall asleep if you don't keep me awake, Cath."* he whines.
+*"But I'll fall asleep if you don't keep me awake, Cath,"* he whines.
 
-*"I'll drop you through those cirrocumulus clouds you like to admire during your patrols if you do not sustain yourself, Hatchling."* the Red threatens, sounding like he's breathed the words hot with irritation through grit fangs.
+*"I'll drop you through those cirrocumulus clouds you like to admire during your patrols if you do not sustain yourself, Hatchling,"* the Red threatens, sounding like he's breathed the words hot with irritation through grit fangs.
 
-"Don't be a jerk. I hate when you do that." Dain lulls, pushing himself up the bed to sit against the wood headboard, attempting to, actually.
+"Don't be a jerk. I hate when you do that," Dain lulls, pushing himself up the bed to sit against the wood headboard, attempting to, actually.
 
 Memories of Cath rotating one hundred and eighty degrees mid-flight and shaking himself free of his rider severs some of the comfort Dain had been wading in. By contrast, the bond swells with Cath's satisfaction at Dain's reaction,
 
@@ -1080,7 +1080,7 @@ Memories of Cath rotating one hundred and eighty degrees mid-flight and shaking 
 
 *"Can't you be nice to me? You've already healed up enough to be an asshole?"*
 
-*"How dare you call–"*
+*"How dare you call—"*
 
 *"I'm not even calling you an asshole, I'm just saying that you're treating me like one and—"*
 
@@ -1088,15 +1088,15 @@ Both Cath and Dain fall quiet at the sound of knocking on his barracks door, but
 
 *"Food."*
 
-"I know," Dain flexes his toes, glances at them from beneath his sheet, then moves to throw his legs over the side of the bed, "Can't they just leave it, I can't really move around correctly right now,"
+"I know." Dain flexes his toes, glances at them from beneath his sheet, then moves to throw his legs over the side of the bed. "Can't they just leave it? I can't really move around correctly right now."
 
 *"Just walk."*
 
-He lets his jaw drop in obvious offense before moving. He's loose limbed and quickly feeling more liquified as he gets to a standing position. Dain licks around the inside of his mouth. He can't feel his teeth but his tongue is thick and heavy in his mouth, "I can't even," blinking is an experience, slow and long in practice, shuttering him from one movement to the next as he finishes getting upright.
+He lets his jaw drop in obvious offense before moving. He's loose limbed and quickly feeling more liquified as he gets to a standing position. Dain licks around the inside of his mouth. He can't feel his teeth but his tongue is thick and heavy in his mouth, "I can't even." Blinking is an experience, slow and long in practice, shuttering him from one movement to the next as he finishes getting upright.
 
 Fuck.
 
-*"Stop that."* his Red commands tersely.
+*"Stop that,"* his Red commands tersely.
 
 When his bare feet finally sweep against the cold stone floor, Dain grabs forward at nothing to stop himself from falling, lunging and correcting just as quickly. His back snaps, jolting him upright though gravity pulls him sideways—his eyes follow, confused, and out of sync with both his mind and center of gravity.
 
@@ -1118,35 +1118,35 @@ Everything is done manually, one step, knee bending to follow through up to his 
 
 She thrusts the plate of food outwards and towards his chest, bumping him with the lacquered, wooden tray while keeping her piercing glare fixed on him as if he might shove it back. His motor skills are akin to a newborn baby so Dain slowly raises his hands to take it from her and she fucking pulls it away and back towards herself. Now he's standing there looking like a fool with his hands out,
 
-"Do you mind pulling up your fucking pants Aetos?" Sloane grates dryly.
+"Do you mind pulling up your fucking pants, Aetos?" Sloane grates dryly.
 
 Dain bends his head downwards, catching sight of his waistband fitted just beneath the cut of his hip bones and frowns. His hands from where they are at his chest, down to where his pants are slipping away, suggestively, would be quite the distance to clear. Not ideal.
 
-"No?" He answers, mistakenly, entirely unintentionally. He'd meant that his waistband was a particularly far distance to travel with his arms in this state, and that he'd have to lift up for the tray and turn around to take it into his room without tripping or something—only the explanation never leaves his mouth.
+"No?" he answers, mistakenly, entirely unintentionally. He'd meant that his waistband was a particularly far distance to travel with his arms in this state, and that he'd have to lift up for the tray and turn around to take it into his room without tripping or something—only the explanation never leaves his mouth.
 
 He just stares at her, and the new braids he's never seen on her that race from her hairline to the back of her head and descend as thick twin braids that hang off her breasts. She's in flight leathers, skin tight, not a dagger in sight; why doesn't she have anything to defend herself with?
 
 *"Fool."*
 
-Sloane's head cocks forward with a tilt, and her long bangs tucked messily behind her ear spill down the side of her face, somehow escaped from its plaited prison, "No?" she brings the tray back to waist height, her waist height, so down by where his pants have slid down to, where she can't stop looking,
+Sloane's head cocks forward with a tilt, and her long bangs tucked messily behind her ear spill down the side of her face, somehow escaped from its plaited prison, "No?" She brings the tray back to waist height, her waist height, so down by where his pants have slid down to, where she can't stop looking,
 
 "You're not hot. You're an asshole. Pull your fucking pants up, it's inappropriate."
 
 Dain blinks—akin to a frog, probably, because he swears he feels the left close first and the right follows shortly after—and drops an unamused glare on her,
 
-"No I'm not saying I won't pull them up—"
+"No, I'm not saying I won't pull them up—"
 
 "Then fucking pull them up, and take your food so I can go do something for someone that actually matters."
 
 Dain winces at that, and Cath reveals an onslaught of emotions that make the bond unbearably hot. The dragon probably irritated that she won't give him the food, Dain guesses while eyeballing the first-year.
 
-"Can you just give me the tray. And go, you don't have to see me if you go." He mumbles.
+"Can you just give me the tray. And go, you don't have to see me if you go," he mumbles.
 
 Sloane only stands her ground, hip dipping repeatedly in a display of obvious irritation. She gives him a slow once over, mostly watching him lower his arms to his sides very intentionally, and then at his hands as they take *hours* to clutch his waistband, and even fucking longer to pull it upwards and over his hips,
 
 "Are you *high?*"
 
-Her eyes are a simple flame, blue, the hottest point in any fire that burns him alive whenever he meets it, "I'm medicated." He bites, "Give me the tray and go, now."
+Her eyes are a simple flame, blue, the hottest point in any fire that burns him alive whenever he meets it, "I'm medicated," he bites, "Give me the tray and go, now."
 
 Dain reaches for the tray and Sloane takes a trifling step backwards, completely out of his door's threshold. She peeks up at him through golden lashes and her pouty lips carve a malicious smile across her face,
 
@@ -1164,7 +1164,7 @@ He doesn't say anything, just drops his hands back to his sides again and steps 
 
 "Remember, lying gets people killed?"
 
-Dain nods, "Yeah. Thanks for the food Mairi."
+Dain nods, "Yeah. Thanks for the food, Mairi."
 
 He closes the door in her face.
 
