@@ -794,55 +794,55 @@ Dain requests two new uniforms from the launderers bookkeeper once he makes it b
 
 Battle Brief is held shortly after breakfast on Sunday.
 
-The theatre is no longer being used as a spillover medical bay, and it's filled only partly to halfway. Cadets spill in individually and with squad or friends; Dain sits to the far right to track them as they enter. Eleni and Varen sit to his left, both yawning,
+The theatre is no longer being used as a spillover medical bay, and it's filled only partly to halfway. Cadets spill in individually and with squad or friends; Dain sits to the far right to track them as they enter. Eleni and Varen sit to his left, both yawning.
 
-"Dain," She sighs, rubbing her eyes, "you're wide awake."
+"Dain," she sighs, rubbing her eyes, "you're wide awake."
 
 "I was up early."
 
-Varen peeks over the top of Eleni's head, "But *why* on a Sunday when we only have one class."
+Varen peeks over the top of Eleni's head. "But *why* on a Sunday when we only have one class."
 
 "Gym, and I had to stop by medical."
 
 "You alright?" Varen questions with mild concern, releasing his own yawn as Eleni's mouth works itself shut from a second one.
 
-"I'm fine, I was delivering something for a friend." *For a friend* rinses in Dain's mouth like this morning's coffee; pleasantly, and Varen looks away,
+"I'm fine, I was delivering something for a friend." *For a friend* rinses in Dain's mouth like this morning's coffee; pleasantly, and Varen looks away.
 
 "You will always be a better man than me, Aetos."
 
-Eleni is entirely unimpressed, "Most other men are."
+Eleni is entirely unimpressed. "Most other men are."
 
-"Wow, *crazy,* Eleni." Varen coughs, spitting a reply right back.
+"Wow, *crazy,* Eleni," Varen coughs, spitting a reply right back.
 
-"Anyway," She turns to Dain, eyes suddenly twinkling, "We had a small uprising in our Wing yesterday."
+"Anyway." She turns to Dain, eyes suddenly twinkling. "We had a small uprising in our Wing yesterday."
 
-Varen twists at the waist to face Dain as well, alive with newly found vigor, "Oh shit, completely forgot, we even went looking for you, you weren't here!"
+Varen twists at the waist to face Dain as well, alive with newly found vigor. "Oh shit, completely forgot, we even went looking for you, you weren't here!"
 
 "...uprising?"
 
-Eleni threads her fingers together, "Previously Second and Fourth Wing's wingleaders hadn't seen eye-to-eye regarding fliers. I'm certain you can recall your fist meeting Aura Beinhaven's face a few months ago?"
+Eleni threads her fingers together. "Previously Second and Fourth Wing's wingleaders hadn't seen eye-to-eye regarding fliers. I'm certain you can recall your fist meeting Aura Beinhaven's face a few months ago?"
 
-Dain sucks his teeth, "I certainly do."
+Dain sucks his teeth. "I certainly do."
 
 Aura was her own version of Amber and he briefly considers avoiding women whose names begin with the letter *A.*
 
-"A few cadets lived through her sentiments vicariously and thought to bring back that mindset, while here in Tyrrendor——"
+"A few cadets lived through her sentiments vicariously and thought to bring back that mindset, while here in Tyrrendor—"
 
-"——Which is particularly brave of them." Varen muses.
+"Which is particularly brave of them," Varen muses.
 
 Dain agrees, "It is."
 
-"And were met with a bit of a beating. Challenges are still prohibited for time being, so I guess it ended turning into a scuffle."
+"—and were met with a bit of a beating. Challenges are still prohibited for time being, so I guess it ended turning into a scuffle."
 
-"Did anyone die?" asking if anyone got hurt would be stupid, so Dain opts for the more serious,
+"Did anyone die?" Asking if anyone got hurt would be stupid, so Dain opts for the more serious.
 
-"Not this time." Varen states, "Shame, if you ask me. I like when the trash takes itself out."
+"Not this time," Varen states. "Shame, if you ask me. I like when the trash takes itself out."
 
-"But causing issues so soon after a battle?" he muses, pressing his fingers into the wound, "Strange."
+"But causing issues so soon after a battle?" he muses, pressing his fingers into the wound. "Strange."
 
-Varen nods, "I thought so too. Back at Basgiath I could've been swayed by Amber considering your part in what happened with the Quadrant, but right now it just seems childish. Or desperate."
+Varen nods. "I thought so too. Back at Basgiath I could've been swayed by Amber considering your part in what happened with the Quadrant, but right now it just seems childish. Or desperate."
 
-"We couldn't have held Medaro's Pass if it weren't for the Gryphon and their Fliers," she kicks her feet out, "Even with most of them struggling to breathe."
+"We couldn't have held Medaro's Pass if it weren't for the Gryphon and their Fliers." She kicks her feet out. "Even with most of them struggling to breathe."
 
 Dain presses his new ink pen to his lips; desperate for what? To *prove* what?
 
@@ -850,7 +850,7 @@ Previously the uproar within the Quadrant had been plausible: many were unaware 
 
 "Aetos."
 
-The brunette lifts his head up to find Catriona peering down at him, she's opted to take the seat in the row directly ahead of him and the rest of Iron Squad files to take up the seats following hers. Violet and Ridoc are missing, as well as Aaric. Sloane sits between Lynx and Avalynn at the beginning of their row, with Imogen and Matthais just before Kai and Maren; Sloane makes eye contact with Dain and holds it before glancing away,
+The brunette lifts his head up to find Catriona peering down at him, she's opted to take the seat in the row directly ahead of him and the rest of Iron Squad files to take up the seats following hers. Violet and Ridoc are missing, as well as Aaric. Sloane sits between Lynx and Avalynn at the beginning of their row, with Imogen and Matthais just before Kai and Maren; Sloane makes eye contact with Dain and holds it before glancing away.
 
 "Catriona."
 
@@ -858,39 +858,39 @@ The brunette lifts his head up to find Catriona peering down at him, she's opted
 
 Dain nods and she turns to face the dais, seated in the same row as the rest of Iron Squad, directly in front of him.
 
-"You piss her off?" Eleni noses, whispering against her palm held up ahead of her face, "She might beat your ass."
+"You piss her off?" Eleni noses, whispering against her palm held up ahead of her face. "She might beat your ass."
 
-Dain leans back to escape the proximity, eyes bumping to Eleni, "No."
+Dain leans back to escape the proximity, eyes bumping to Eleni. "No."
 
-Devera enters, closing the theatre doors and strutting across the dais to begin the lecture. Eleni reclines, dropping her hand into her lap. Their lecture opens with threat assessments and force allocation, then devolves into command judgement and contingency planning,
+Devera enters, closing the theatre doors and strutting across the dais to begin the lecture. Eleni reclines, dropping her hand into her lap. Their lecture opens with threat assessments and force allocation, then devolves into command judgement and contingency planning.
 
-"When all available courses of action carry unacceptable risks, how should leadership respond?" Devera prompts, dragging the same chair Dain had panicked in up arrival in Aretia after Draithus, into the center of the Dais and dropping into it, "How can they properly prepare their forces for battle when our intelligence on the opposition is either wrong or severely underestimated."
+"When all available courses of action carry unacceptable risks, how should leadership respond?" Devera prompts, dragging the same chair Dain had panicked in up arrival in Aretia after Draithus, into the center of the Dais and dropping into it. "How can they properly prepare their forces for battle when our intelligence on the opposition is either wrong or severely underestimated."
 
-"Pray." someone chirps, sarcastically.
+"Pray," someone chirps, sarcastically.
 
-Devera is quick, "It's never enough."
+Devera is quick. "It's never enough."
 
-Eleni, who's mostly leaned onto the armrest of Dain's seat, speaks freely,
+Eleni, who's mostly leaned onto the armrest of Dain's seat, speaks freely:
 
 "You can be only so many places at once, so it's better to touch and go depending on the threat level."
 
-"Correct." Devera agrees, "And in Draithus, what was the point of contingency that could've changed the whole outcome of the battle?"
+"Correct," Devera agrees. "And in Draithus, what was the point of contingency that could've changed the whole outcome of the battle?"
 
-"Sorrengail losing to the storm-wielding venin." a flier pipes up, adjusting their glasses rows ahead of Dain.
+"Sorrengail losing to the storm-wielding venin," a flier pipes up, adjusting their glasses rows ahead of Dain.
 
-Devera crosses her legs and leans back into her seat, "Yes, but in regard to architectural assets."
+Devera crosses her legs and leans back into her seat. "Yes, but in regard to architectural assets."
 
-"The armory." Dain pronounces, "The armory and, well the city itself."
+"The armory," Dain pronounces. "The armory and, well the city itself."
 
 "Wingleader Aetos. How exactly did you maintain leverage in the battle at Draithus?"
 
-"Like Eleni said——" Sloane's head whips so hard to face him he gets whiplash from noticing it at the corner of his eyes, "——being where I could be, when it was possible for me to be there."
+"Like Eleni said—" Sloane's head whips so hard to face him he gets whiplash from noticing it at the corner of his eyes. "—being where I could be, when it was possible for me to be there."
 
 "So you were at the armory?"
 
 "For a moment, I left it and had come across Imogen. She didn't need any assistance from what I gathered." Dain recalls splitting from Imogen, pursuing another venin who'd led Dain and Cath into a snare.
 
-Devera cracks her knuckles each with her thumbs, "Why?"
+Devera cracks her knuckles each with her thumbs. "Why?"
 
 "Felix was at the armory; Nuirlach said we were needed anywhere else. I figured Imogen is more than capable of handling wyvern and venin; she's been battling them for long before I had even heard of them."
 
@@ -906,39 +906,41 @@ But what would've been there?
 
 All approaching venin had been reported within city limits, and the few Cath had disclosed were outside the eastern city gates, collapsed on the two of them the moment they were close enough to——
 
-"Dain?" Eleni pokes his shoulder, "You in there?"
+"Dain?" Eleni pokes his shoulder. "You in there?"
 
 "Huh?"
 
 He looks over to preview her face, which only contains concern for him, but past her is Sloane and why the fuck does she look so *irritated.*
 
-"I'm fine, I just remembered something." He tells Eleni, scratching his beard and exhaling deeply.
+"I'm fine, I just remembered something," he tells Eleni, scratching his beard and exhaling deeply.
 
-"You look like you've seen Malek for a second there." she squeaks, pressing a warm finger to his cheek, "Professor was asking you a question."
+"You look like you've seen Malek for a second there," she squeaks, pressing a warm finger to his cheek. "Professor was asking you a question."
 
 He looks up, but Devera is already speaking to another cadet, and to his left, past Eleni, Sloane is still watching from the corner of her eye, barely turned, her azure irises pinned to him from the farthest corners of her eyes.
 
 "Sure you're good?" Varen asks while Eleni pokes at his cheek again, but this time he gently stops her by placing his hand overtop of hers and presses it back against the armrest. Eleni yields, leaving it there.
 
-"Positive, I just——"
+"Positive, I just—"
 
-Sloane suddenly adopts the same expression she had before trying to launch across the assembly table; he's not entirely sure if she wants to hit him (again) or Eleni. He can tell she's actively fuming in her seat, her jaw is tight carving a sharp angle from chin to collarbone, and her brow is knitted into a smooth knot along her profile,
+Sloane suddenly adopts the same expression she had before trying to launch across the assembly table; he's not entirely sure if she wants to hit him (again) or Eleni. He can tell she's actively fuming in her seat, her jaw is tight carving a sharp angle from chin to collarbone, and her brow is knitted into a smooth knot along her profile.
 
-"——I'm trying to focus on too many things at once. Bad habit."
+"—I'm trying to focus on too many things at once. Bad habit."
 
-He drops his head back and sighs so loudly his peers give him dirty looks and Eleni becomes more concerned, "Do you need a moment?"
+He drops his head back and sighs so loudly his peers give him dirty looks and Eleni becomes more concerned.
+
+"Do you need a moment?" Eleni asks.
 
 "No Eleni, I'm fine, promise."
 
-Eleni isn't convinced, and her moon shaded eyes climb up to his face, now narrowed,
+Eleni isn't convinced, and her moon shaded eyes climb up to his face, now narrowed.
 
 "...is it your signet?"
 
-Dain huffs out a derisive noise, "What? No."
+Dain huffs out a derisive noise. "What? No."
 
-Varen scoffs and shoves his boot into hers, "Eleni, lay off him. He's probably just tired. He doesn't have a servant to shove off his workload to, like you do."
+Varen scoffs and shoves his boot into hers. "Eleni, lay off him. He's probably just tired. He doesn't have a servant to shove off his workload to, like you do."
 
-Eleni points an offended finger at Varen, "You aren't even that much help."
+Eleni points an offended finger at Varen. "You aren't even that much help."
 
 "According to the chain of command, I am." He sticks his tongue out and Eleni leans further away in childish protest, her back plasters against the side of Dain's arm.
 
@@ -946,41 +948,41 @@ There's no way to move away from her and regain his personal space, so he ignore
 
 Sloane's arms cross and her head swivels back to give Devera her full attention, they're now talking about the rate at which both the forge in Draithus and in Aretia will be able to procure enough alloy-hilted daggers to arm cadets and officers, fliers and alike for another confrontation.
 
-Across the room, Halson speaks up, a testy hand lifted as she speaks,
+Across the room, Halson speaks up, a testy hand lifted as she speaks:
 
 "Is there no other weapon that can kill venin?"
 
-Devera perks up at this, "I'm sure there is, but not that I know of. Not as well as the alloy-hilted daggers."
+Devera perks up at this. "I'm sure there is, but not that I know of. Not as well as the alloy-hilted daggers."
 
-Halson taps her pen against the books in her lap, "Wouldn't it make sense to be testing other weapons? Or trying to create something else that we could use? Right now we're limited to a single province that even has the mineable metals needed to make them, considering there can only be a finite amount of whatever it is... shouldn't we be worried about exhausting those ends?"
+Halson taps her pen against the books in her lap. "Wouldn't it make sense to be testing other weapons? Or trying to create something else that we could use? Right now we're limited to a single province that even has the mineable metals needed to make them, considering there can only be a finite amount of whatever it is... shouldn't we be worried about exhausting those ends?"
 
 The theatre blossoms into chatter again.
 
-"I'm all for innovation, but you would need venin and their wyvern to test them on, which means possibly risking your life how many times before a successful result. Runed weapons also use other high-grade materials, and need blacksmiths, or anyone else capable to construct them." their professor offers Halson a circumscribed shrug, "Time and money, Halson, do you have that?"
+"I'm all for innovation, but you would need venin and their wyvern to test them on, which means possibly risking your life how many times before a successful result. Runed weapons also use other high-grade materials, and need blacksmiths, or anyone else capable to construct them." Their professor offers Halson a circumscribed shrug. "Time and money, Halson, do you have that?"
 
-"No," Halson mutters, "But that won't stop me from trying. We try or we die."
+"No," Halson mutters. "But that won't stop me from trying. We try or we die."
 
-Devera nods at that, and speaks Dain's thoughts aloud, "Well said."
+Devera nods at that, and speaks Dain's thoughts aloud: "Well said."
 
-"Yeah good luck." one of their peers sneers, while a few others volunteer to help.
+"Yeah good luck," one of their peers sneers, while a few others volunteer to help.
 
-Baylor, at the very edge of Sloane's row, cranks his head back and points at Dain, "You still gonna help her?"
+Baylor, at the very edge of Sloane's row, cranks his head back and points at Dain. "You still gonna help her?"
 
-"Quit screaming across the room." Dain mutters through gritted teeth; Devera is watching them with crossed legs and a cocked head.
+"Quit screaming across the room," Dain mutters through gritted teeth; Devera is watching them with crossed legs and a cocked head.
 
-The demand sails clean over Baylor's head, as would common sense, "I'm not even screaming, I'm whispering."
+The demand sails clean over Baylor's head, as would common sense. "I'm not even screaming, I'm whispering."
 
-"Pretty loudly though." Lynx adds with pursed lips, "You're helping with runes Aetos?" He pivots to gossip with Baylor, "Isn't he bad at them?"
+"Pretty loudly though," Lynx adds with pursed lips. "You're helping with runes Aetos?" He pivots to gossip with Baylor. "Isn't he bad at them?"
 
-Baylor flicks his year-mate off and chews on his thoughts before answering,
+Baylor flicks his year-mate off and chews on his thoughts before answering:
 
-“Well, he told her he was interested, so I guess. And I don't remember if he's bad.” He twists to face Dain again, “Are you bad at weaving runes?”
+"Well, he told her he was interested, so I guess. And I don't remember if he's bad." He twists to face Dain again. "Are you bad at weaving runes?"
 
-“Why would he offer to help if he's bad at it?” Avalynn fires back, punching Baylor on the arm, “Aetos is the male version of Sorrengail minus the lightning, remember? He's smart; he'll figure it out even if he is.”
+"Why would he offer to help if he's bad at it?" Avalynn fires back, punching Baylor on the arm. "Aetos is the male version of Sorrengail minus the lightning, remember? He's smart; he'll figure it out even if he is."
 
-"He's nothing like Sorrengail." Kai adds, just as fucking loudly to the left of Maren and Catriona, "I don't mean that in an offensive way, Sir," he backpedals, rubbing at his shaved head. Maren smacks the flier hard enough that the reverb catches in the theatre and Kai presses his lips between his teeth, apologizing when Catriona cusses at him to shut his mouth.
+"He's nothing like Sorrengail," Kai adds, just as fucking loudly to the left of Maren and Catriona. "I don't mean that in an offensive way, Sir," he backpedals, rubbing at his shaved head. Maren smacks the flier hard enough that the reverb catches in the theatre and Kai presses his lips between his teeth, apologizing when Catriona cusses at him to shut his mouth.
 
-Sloane speaks up this time, arms still crossed, and leg bouncing against her seat; she casts Dain a sideways glance and then looks away,
+Sloane speaks up this time, arms still crossed, and leg bouncing against her seat; she casts Dain a sideways glance and then looks away.
 
 "If he's anything like Violet with runes, then she's fucked; Violet can't weave a simple rune to save her life."
 
@@ -990,23 +992,23 @@ Sloane speaks up this time, arms still crossed, and leg bouncing against her sea
 
 The whole theatre is buzzing with personal conversation at this point.
 
-Eleni tuts at him, "You can't make me do anything."
+Eleni tuts at him. "You can't make me do anything."
 
 His perception zeroes in on Professor Devera at the dais. She's listening, but not necessarily to this pocket of cadets in particular; chatter exists where the student body is dense with cliques and groupings.
 
 Dain's umber gaze shifts diagonally, slicing downwards and perceiving Eleni with a nefarious glint. His year-mate goes rigid in her seat, nervous of what he's not sure, but that's past him—he'd won his first match against her and he'd be damned to submit here, playful or not.
 
-He lets his voice sink and keeps his eyes locked with Eleni's misty grey ones, head tilting to the side and stopping when his mouth nearly brushes her stitched ear,
+He lets his voice sink and keeps his eyes locked with Eleni's misty grey ones, head tilting to the side and stopping when his mouth nearly brushes her stitched ear:
 
 "I can, and I will, want to try me?"
 
-"*Ooooo,*" Varen coos, "Scary."
+"*Ooooo,*" Varen coos. "Scary."
 
 Eleni's face goes pink; she doesn't say anything, just presses her palms against her cheeks and faces forward. When he raises his head, he catches sight of Sloane once more; her jaw seems to come unmoored, as if an anchor pulls it toward the floor. He watches her eyes cinder, burning through Eleni so intensely that the glacial blue of her irises leaves him confused. Her attention snags on him, and she turns away the instant she realizes he's watching her while tucking golden threads of hair behind her ears.
 
 He does the same, eyes locking with Devera's. She's actually watching Dain's gaggle now.
 
-“Sorry,” he tells their professor.
+"Sorry," he tells their professor.
 
 She shrugs.
 
@@ -1014,21 +1016,21 @@ She shrugs.
 
 ---
 
-Dain remains in his seat concluding Battle Brief. The lecture, he notes, felt somehow avoidant of a particular topic in light of everything that happened during the assault they'd all just combed through. Catriona stays in hers as well, watching the others fizzle out, and silently watching Eleni who waves goodbye to Varen and then turns to Dain,
+Dain remains in his seat concluding Battle Brief. The lecture, he notes, felt somehow avoidant of a particular topic in light of everything that happened during the assault they'd all just combed through. Catriona stays in hers as well, watching the others fizzle out, and silently watching Eleni who waves goodbye to Varen and then turns to Dain.
 
 "I can cover down for you, you know, if you need the time to learn to properly weave runes."
 
-Dain thanks her then crosses his ankle over his knee and opens the Itinerarium across his thigh, "What's the trade-off?"
+Dain thanks her then crosses his ankle over his knee and opens the Itinerarium across his thigh. "What's the trade-off?"
 
 Eleni tracks the movement, and doesn't lift her eyes away from his lap.
 
-She sputters out the words while shaking her head, "There isn't any, just looking out for a friend."
+She sputters out the words while shaking her head: "There isn't any, just looking out for a friend."
 
-He sinks further into the chair, eyes narrowed with disbelief, "A friend, huh?"
+He sinks further into the chair, eyes narrowed with disbelief. "A friend, huh?"
 
 Fourth Wing finally begins to get up from their seats now that most of Second Wing has exited. Dain flips through the three pages of notes he'd taken and looks up at Eleni.
 
-"Well, since you insist, have a meal with me occasionally. That'd be fine I guess. You can tell me where you got your fancy notebook." she muses, chewing her bottom lip until he answers.
+"Well, since you insist, have a meal with me occasionally. That'd be fine I guess. You can tell me where you got your fancy notebook," she muses, chewing her bottom lip until he answers.
 
 "Sure."
 
@@ -1038,25 +1040,25 @@ She waves, and Catriona finally speaks, eyeballing Sloane who lingers just long 
 
 "Usually."
 
-*"Ostentatious."* Cath rumbles.
+*"Ostentatious,"* Cath rumbles.
 
-Catriona gags, "Did she tell you about what happened in Second Wing?"
+Catriona gags. "Did she tell you about what happened in Second Wing?"
 
-"She did." he thinks for a moment, then looks down at her, watching her expression carefully, "Weird timing."
+"She did." He thinks for a moment, then looks down at her, watching her expression carefully. "Weird timing."
 
 "That's what Maren and I thought. There's hushed talk that he's been injured badly following burnout. Which might be believable to most, after all, he did apparently cover all of Draithus in shadows, but I'm not buying it."
 
 "Why not? He could be, I imagine that took everything he had to execute."
 
-She leans against the back of her seat, "Sorrengail would be amongst us a great deal more if he was just injured. And I still haven't seen his cousin." she sticks out her index finger and makes circles with it, "You know, the Tyrrish heir apparent in the circumstance that the Duke of Tyrrendor dies or goes missing in action?"
+She leans against the back of her seat. "Sorrengail would be amongst us a great deal more if he was just injured. And I still haven't seen his cousin." She sticks out her index finger and makes circles with it. "You know, the Tyrrish heir apparent in the circumstance that the Duke of Tyrrendor dies or goes missing in action?"
 
-"Right..." he backtracks, pulling a few stray curls out of his face by pushing his hair back, "Seems pointless."
+"Right..." he backtracks, pulling a few stray curls out of his face by pushing his hair back. "Seems pointless."
 
-"Aetos, all a Navarrian loyalist has to hear is Tyrrs whispering in the halls before they decide they’re planning another secession. Only, now they’ll say it’s being planned with Poromish reinforcement. They'd think you're in on it too. There's never a point, only ever baseless accusations."
+"Aetos, all a Navarrian loyalist has to hear is Tyrrs whispering in the halls before they decide they're planning another secession. Only, now they'll say it's being planned with Poromish reinforcement. They'd think you're in on it too. There's never a point, only ever baseless accusations."
 
-Dain's teeth scrape against themselves, "All I needed to do was split the quadrant to be classified as a separatist?" He scoffs then, shaking a head full of sandy-brown curls, "And Riorson goes missing and that means the Tyrrish are planning to secede again?"
+Dain's teeth scrape against themselves. "All I needed to do was split the quadrant to be classified as a separatist?" He scoffs then, shaking a head full of sandy-brown curls. "And Riorson goes missing and that means the Tyrrish are planning to secede again?"
 
-She bites at her thumb; a nervous tell he'd never seen until now, "They'll do anything to keep Poromiel on its back. I just need to know he's... out there."
+She bites at her thumb, a nervous tell he'd never seen until now. "They'll do anything to keep Poromiel on its back. I just need to know he's... out there."
 
 "I'm sure he is."
 
@@ -1064,9 +1066,9 @@ She bites at her thumb; a nervous tell he'd never seen until now, "They'll do an
 
 Darius stays true to his word.
 
-Unlike Basgiath, in Aretia he has completely unfettered access to Dain and other riders that he's apparently been *assigned* to,
+Unlike Basgiath, in Aretia he has completely unfettered access to Dain and other riders that he's apparently been *assigned* to.
 
-"Here you go,"
+"Here you go."
 
 Oh, and he's brought Kaia along with him.
 
@@ -1074,15 +1076,15 @@ Oh, and he's brought Kaia along with him.
 
 Both healers toe off their boots and line them up with Dain's; he smiles, seeing the three pairs tucked neatly alongside the door.
 
-Kaia's hazel eyes catch the sunlight that streams through Dain's tiny window and she walks over to it with her hands threaded behind her back, "A window and a bigger bed?"
+Kaia's hazel eyes catch the sunlight that streams through Dain's tiny window and she walks over to it with her hands threaded behind her back. "A window and a bigger bed?"
 
 "It could be bigger," Dain complains, thinking of the ones he'd had during life before Basgiath.
 
-"Yeah, but it fits two people." Darius pokes the Itinerarium, considerate enough to miss the drying ink from where he scrawls,
+"Yeah, but it fits two people." Darius pokes the Itinerarium, considerate enough to miss the drying ink from where he scrawls.
 
 "Time to eat, Dain. Put this away."
 
-Dain gives him a face—or well, the face adopts him; his lips pull into an exaggerated flat line, and his brows pinch. It feels like a pout, and he doesn't pout, but Darius is weak for it,
+Dain gives him a face—or well, the face adopts him; his lips pull into an exaggerated flat line, and his brows pinch. It feels like a pout, and he doesn't pout, but Darius is weak for it.
 
 "C'mon man, you can dork it out as soon as you finish your plate. Stop being a baby."
 
@@ -1090,69 +1092,71 @@ Dain feels his face ignite, and he's unwilling to revisit the impulse he'd given
 
 He removes the carved cover, mouth watering immediately at the sight of fluffy brown and purple grains, roasted carrots... and crab? They're serving crab to *cadets?*
 
-"Lieutenant Colonel Sorrengail told us to bring that to you," Kaia announces after seeing Dain's mouth drop at the plate, "I was thinking that was his actual lunch when I'd seen the tray, but I guess it really is."
+"Lieutenant Colonel Sorrengail told us to bring that to you," Kaia announces after seeing Dain's mouth drop at the plate. "I was thinking that was his actual lunch when I'd seen the tray, but I guess it really is."
 
-*"Did you do this?"* Dain complains childishly, poking at Cath in their bond, *"Can you not?"*
+*"Did you do this?"* Dain complains childishly, poking at Cath in their bond. *"Can you not?"*
 
 *"I only asked Marbh to have the mender send your friends with food because they said they would. It's not my fault his human also refuses to eat his own food."*
 
 Dain lifts the heavy silver fork at the edge of the tray and pokes the delicate white meat at the same time that he notices an equally artisan carafe, steaming at the edge of the table.
 
-"And coffee?" he gushes out, reaching for it when Darius's hand smacks the top of his, "——Aht, aht! After food." He points at the glass of water next to it, "That first."
+"And coffee?" he gushes out, reaching for it when Darius's hand smacks the top of his.
+
+"Aht, aht! After food." He points at the glass of water next to it. "That first."
 
 He frowns, but listens, and manages not to make that stupid ass face again.
 
-Kaia points to the growing pile of books at the left of his armoire, "You should ask the house staff for a shelf."
+Kaia points to the growing pile of books at the left of his armoire. "You should ask the house staff for a shelf."
 
 Dain lifts a brow and mutters through a mouth of carrot and crab meat, "I can do that?"
 
-Darius nods, "You're leadership, in Aretia, Basgiath's leadership is treated as the next rank up. We can request some frivolous things, and if you ask the right person you're more likely to get it."
+Darius nods. "You're leadership, in Aretia, Basgiath's leadership is treated as the next rank up. We can request some frivolous things, and if you ask the right person you're more likely to get it."
 
-*We?* Dain puzzles, searching Darius and Kaia's robes for patches, but healers don't wear designation patches or anything identifiable in that regard, "You're also leadership?" he asks bemusedly.
+*We?* Dain puzzles, searching Darius and Kaia's robes for patches, but healers don't wear designation patches or anything identifiable in that regard. "You're also leadership?" he asks bemusedly.
 
-Darius's whole body slams into Dain's other chair. His hair is out today, and whips around his shoulders gently; he throws up his palms and forearms to groan,
+Darius's whole body slams into Dain's other chair. His hair is out today, and whips around his shoulders gently; he throws up his palms and forearms to groan:
 
-"Unfortunately. I was the Healer quadrant's Trauma warden for my second year—yes amazing I know, a whole class-year ahead." Darius's voice rolls apathetically over his blurb with negative amounts of pride in his apparent competence, "Now I'm vice-warden for the Aretian healer quadrant, as a fully enlisted cadet."
+"Unfortunately. I was the Healer quadrant's Trauma warden for my second year—yes amazing I know, a whole class-year ahead." Darius's voice rolls apathetically over his blurb with negative amounts of pride in his apparent competence. "Now I'm vice-warden for the Aretian healer quadrant, as a fully enlisted cadet."
 
-Kaia giggles, and Dain shifts his position at the table to face them both, "Darius can't avoid leadership and advanced placements in anything he does,"
+Kaia giggles, and Dain shifts his position at the table to face them both. "Darius can't avoid leadership and advanced placements in anything he does."
 
 Darius rolls his eyes and flicks her off.
 
 "His dad is the *best* trauma and reconstructive surgeon in the province, second to none in Aretia since they've opened a practice out here, and he's an accomplished field medic."
 
-"Aretia has its own healers quadrant?" Dain asks, chewing, "How?"
+"Aretia has its own healers quadrant?" Dain asks, chewing. "How?"
 
-Darius smiles, "My dad and the Resistance's only mender. Can't fight a secret war without repair and rehabilitation."
+Darius smiles. "My dad and the Resistance's only mender. Can't fight a secret war without repair and rehabilitation."
 
 "So your dad organized it? And what? King Kauri allowed it to come to fruition?"
 
-Darius gives a perfunctory shrug, "I mean, not without consequence. But I can't just 'tell' you that. We aren't that close *yet.*"
+Darius gives a perfunctory shrug. "I mean, not without consequence. But I can't just 'tell' you that. We aren't that close *yet.*"
 
-Dain's widened eyes sling to Darius, who groans at the rider, "Hey we both have hovering fathers, okay? Mine filed his request for my permanent residency in Aretia to the King's Company shortly after you split your quadrant."
+Dain's widened eyes sling to Darius, who groans at the rider. "Hey we both have hovering fathers, okay? Mine filed his request for my permanent residency in Aretia to the King's Company shortly after you split your quadrant."
 
-"If my dad was anything like Ruehn I'd try my damndest to come back home too." Dain admits ruefully, "And my Dad hates my fucking guts."
+"If my dad was anything like Ruehn I'd try my damndest to come back home too," Dain admits ruefully. "And my Dad hates my fucking guts."
 
-"Only as of late. I know how he is, I was there." Darius points at Dain, "Why'd you say *his* name like that?"
+"Only as of late. I know how he is, I was there." Darius points at Dain. "Why'd you say *his* name like that?"
 
-"Who? Ruehn?" Dain drops his fork in his food, slightly upset, "I left the bag of shit he told me to give you with pharmacy; you didn't get it?"
+"Who? Ruehn?" Dain drops his fork in his food, slightly upset. "I left the bag of shit he told me to give you with pharmacy; you didn't get it?"
 
 "You met my dad? How? *When?!*"
 
-Kaia twirls a lock of light brown hair around her index finger, "He trusted you enough to make you mule a bag of shit?"
+Kaia twirls a lock of light brown hair around her index finger. "He trusted you enough to make you mule a bag of shit?"
 
-"I couldn't exactly tell him no after I mentioned Darius; but, what about the bag of shit? What if it was important? He gave me coin for transporting for him——"
+"I couldn't exactly tell him no after I mentioned Darius; but, what about the bag of shit? What if it was important? He gave me coin for transporting for him—"
 
 Dain feels his face shrink with confusion; why are they calling a parcel a bag of shit? Why do they keep doing it back?
 
-"——breathe, pretty boy. I work in Trauma, Kaia works with the Pharmaceuticals."
+"Breathe, pretty boy. I work in Trauma, Kaia works with the Pharmaceuticals."
 
-Kaia makes a heart with her hands, "Did we confuse you with the care package?"
+Kaia makes a heart with her hands. "Did we confuse you with the care package?"
 
-"I didn't think you would've had access to all that if you weren't Pharmacy," He tells Darius and retrieves his fork to finish off the crab, "So yeah, kind of."
+"I didn't think you would've had access to all that if you weren't Pharmacy," he tells Darius and retrieves his fork to finish off the crab. "So yeah, kind of."
 
-"I'm assuming it's more tincture and healing prerequisite." Kaia guesses, "Ruehn basically wholesales medicinal supplies to the Resistance."
+"I'm assuming it's more tincture and healing prerequisite," Kaia guesses. "Ruehn basically wholesales medicinal supplies to the Resistance."
 
-"That *shit* is exactly that, curated freshly within the Mulder Apothecary." his ivory teeth sparkle, "Where'd you guys even meet?"
+"That *shit* is exactly that, curated freshly within the Mulder Apothecary." His ivory teeth sparkle. "Where'd you guys even meet?"
 
 Dain sighs; a med bag is *not* a bag of shit.
 
@@ -1160,7 +1164,7 @@ Dain sighs; a med bag is *not* a bag of shit.
 
 "That makes sense. Gotta write out all those instructions for people's convalescent care."
 
-Dain gulps down a few mouthfuls of water and taps the table with his knuckles,
+Dain gulps down a few mouthfuls of water and taps the table with his knuckles.
 
 "So, you got to *leave* Basgiath?"
 
@@ -1168,13 +1172,13 @@ He can only conjure up pieces of a hallucination where he no longer needs to ret
 
 For Dain, there had never been.
 
-Darius's shoulders rise and fall, "Technically I graduated early, I work fulltime here at Riorson House as one of Lieutenant Colonel Sorrengail's first and only aides. It only worked out that way since Riorson House is considered a post, and an interim campus away from Basgiath," he winks at Dain, "Since the Rider's Quadrant was split by the headmaster's gorgeous son, some of Cliffsbaine's professors have moved into town from drained cities all over Poromiel and brought newly bonded fliers with them."
+Darius's shoulders rise and fall. "Technically I graduated early, I work fulltime here at Riorson House as one of Lieutenant Colonel Sorrengail's first and only aides. It only worked out that way since Riorson House is considered a post, and an interim campus away from Basgiath." He winks at Dain. "Since the Rider's Quadrant was split by the headmaster's gorgeous son, some of Cliffsbaine's professors have moved into town from drained cities all over Poromiel and brought newly bonded fliers with them."
 
 Dain furrows his brow. And?
 
 "*And* those professors refuse to teach at Basgiath, as well as some riders' dragons refusing to return to Navarre. Thus, interim campus, and only for those under the circumstances of their bonded."
 
-Kaia is resting along the side of Dain's bed, her head rests against its frame, "General Aetos can't tell dragons and gryphons where they'll be. So healers have been rotating in and out, and some are being stationed preemptively to grow a balanced student body."
+Kaia is resting along the side of Dain's bed, her head rests against its frame. "General Aetos can't tell dragons and gryphons where they'll be. So healers have been rotating in and out, and some are being stationed preemptively to grow a balanced student body."
 
 "Naturally you haven't heard about it because it's fine print within the Second Aretia Accord and it was only imparted on those who fit very, very specific circumstances."
 
@@ -1184,37 +1188,37 @@ For a second, Sloane skitters between his thoughts and nearly onto the gridded p
 
 Right here, where she's meant to be.
 
-"Dork." Darius releases a full-body chuckle that makes Kaia laugh alongside him, "So how's the Individualized Development Plan coming along?"
+"Dork." Darius releases a full-body chuckle that makes Kaia laugh alongside him. "So how's the Individualized Development Plan coming along?"
 
-Kaia's exhale is defeated and prolonged, "You have a Future First-Year in your wing?"
+Kaia's exhale is defeated and prolonged. "You have a Future First-Year in your wing?"
 
-Dain winces at the nickname, "Yeah," he peers over at Kaia, swallowing before speaking again, "Healers get the same penalty?"
+Dain winces at the nickname. "Yeah." He peers over at Kaia, swallowing before speaking again. "Healers get the same penalty?"
 
-"Well yeah, but obviously for different circumstances. Considering what Darius told me about yours." She smacks her head against his mattress absentmindedly, "Like if you aren't passing milestone boards and examinations, you could be made to repeat, but not your warden *too*."
+"Well yeah, but obviously for different circumstances. Considering what Darius told me about yours." She smacks her head against his mattress absentmindedly. "Like if you aren't passing milestone boards and examinations, you could be made to repeat, but not your warden *too*."
 
 "She isn't wielding, and she's barely winning her matches. If you can even call them that."
 
-"Wait..." Kaia stands up, walks in front of Dain and puts her hands on her hips, "Can I ask a question?"
+"Wait..." Kaia stands up, walks in front of Dain and puts her hands on her hips. "Can I ask a question?"
 
 "...Kaia..." Darius mutters, eyes flying away from Dain's when theirs meet.
 
-"Can I ask what your signet is?" she barrels on, unfettered by the warning tone in Darius's voice,
+"Can I ask what your signet is?" she barrels on, unfettered by the warning tone in Darius's voice.
 
-"Sure." Dain clears his throat, "It's nothing exciting."
+"Sure." Dain clears his throat. "It's nothing exciting."
 
-Kaia claps and bounces around a bit, hopping in a circle, "Oh, do tell about your *boring magical powers bequeathed to you by a flying apex predator!*"
+Kaia claps and bounces around a bit, hopping in a circle. "Oh, do tell about your *boring magical powers bequeathed to you by a flying apex predator!*"
 
-*"A proper human."* Cath sighs.
+*"A proper human,"* Cath sighs.
 
 Dain rolls his eyes.
 
 "It's memory recalling and reading."
 
-Kaia's eyes are big and round and bright green, "Like mind reading?"
+Kaia's eyes are big and round and bright green. "Like mind reading?"
 
-"No," Dain pushes his plate away on the tray and picks up the two biscuits wrapped neatly in a linen cloth, "I'm *not* inntinnsic. I can traverse a person's mind, with natural limitations, and review a memory of my choice, or other times I see them... but by accident."
+"No." Dain pushes his plate away on the tray and picks up the two biscuits wrapped neatly in a linen cloth. "I'm *not* inntinnsic. I can traverse a person's mind, with natural limitations, and review a memory of my choice, or other times I see them... but by accident."
 
-"Accident?" Kaia repeats, "Like involuntarily?"
+"Accident?" Kaia repeats. "Like involuntarily?"
 
 "Right. I..."
 
@@ -1224,55 +1228,55 @@ Can he tell them these things? Discussing one's signet isn't a Codex offending a
 
 *"You lose nothing to simple conversation."*
 
-*"I wouldn't think so."* Dain admits, tapping at the table, *"But it's not right."*
+*"I wouldn't think so,"* Dain admits, tapping at the table. *"But it's not right."*
 
-*"Isn't it? This is your magic."* Cath tells, as if Dain needs the reminder.
+*"Isn't it? This is your magic,"* Cath tells him, as if Dain needs the reminder.
 
-Dain lets his diaphragm double, forcing down a breath that makes both Kaia and Darius shift nervously,
+Dain lets his diaphragm double, forcing down a breath that makes both Kaia and Darius shift nervously.
 
 "I have to touch a person's face to see their memories, normally. Their face or head. But lately I end up previewing moments I don't want to see. I'm stuck remembering things that aren't any of my business, that I don't even want to see."
 
-Kaia presses her lips together in an empathetic grimace, "That sounds awful when you put it that way."
+Kaia presses her lips together in an empathetic grimace. "That sounds awful when you put it that way."
 
-"How is that made combative?" Darius wonders aloud, he presses his knuckles against his mouth and chin, "Lieutenant Colonel Sorrengail told me once that he'd participated in an interrogation, they had him mend a person a few times over so they could break them in the same place."
+"How is that made combative?" Darius wonders aloud. He presses his knuckles against his mouth and chin. "Lieutenant Colonel Sorrengail told me once that he'd participated in an interrogation, they had him mend a person a few times over so they could break them in the same place."
 
 Dain looks away.
 
-Darius reaches across the table to brush their fingertips together, "You don't have to talk about it," he pulls away and grins, "it doesn't make me think of you any differently though. We do what we have to, and regarding the military; we really don't get a choice."
+Darius reaches across the table to brush their fingertips together. "You don't have to talk about it." He pulls away and grins. "It doesn't make me think of you any differently though. We do what we have to, and regarding the military; we really don't get a choice."
 
-"Okay, I've got one, touch me." Kaia blurts,
+"Okay, I've got one, touch me," Kaia blurts.
 
 "Huh?"
 
-"I have a memory for you, touch my head——"
+"I have a memory for you, touch my head—"
 
-"——yeah grab her massive forehead; shits big enough to fit the whole Continent——"
+"Yeah grab her massive forehead; shits big enough to fit the whole Continent—"
 
-Kaia flattens her hand and jabs Darius in the throat with it. His body doubles over, face smacking the table as his hands fly up to grab at his neck, "You *bitch!*" he coughs, "Ugh..."
+Kaia flattens her hand and jabs Darius in the throat with it. His body doubles over, face smacking the table as his hands fly up to grab at his neck. "You *bitch!*" he coughs. "Ugh..."
 
-Dain explodes into laughter, he's nearly caught off guard by how candidly it tears out of him while watching the two, "Okay, come here Kaia, don't beat him."
+Dain explodes into laughter. He's nearly caught off guard by how candidly it tears out of him while watching the two. "Okay, come here Kaia, don't beat him."
 
-"I can't let it be you though," she whines, stepping between Dain's legs as he scoots back from the table, "Darius *wants* you to beat him."
+"I can't let it be you though," she whines, stepping between Dain's legs as he scoots back from the table. "Darius *wants* you to beat him."
 
-Cath chortles, *"Hear that?"*
+Cath chortles. *"Hear that?"*
 
-*"Nope."* Dain quips, still grinning.
+*"Nope,"* Dain quips, still grinning.
 
-Kaia takes a breath mimicking Dain's from earlier, "Okay, so do I need to brace for impact or something?"
+Kaia takes a breath mimicking Dain's from earlier. "Okay, so do I need to brace for impact or something?"
 
 "No," Dain assures her, looking up to clash her hazel gaze with his brown one, "are you sure you want to do this?"
 
 She snaps to attention from the hinged bend she had taken.
 
-"I, Kaia Braam, am a fully consenting adult who would like her face touched by Dain Aetos so that he may read my mind——"
+"I, Kaia Braam, am a fully consenting adult who would like her face touched by Dain Aetos so that he may read my mind—"
 
-"——*memories*——" Darius chokes out, still recovering,
+"*Memories*—" Darius chokes out, still recovering.
 
-"——and see what I know!"
+"—and see what I know!"
 
-Dain shakes his head and extends his hand, "I have no idea why you're so stoked about this."
+Dain shakes his head and extends his hand. "I have no idea why you're so stoked about this."
 
-"I have no idea why *you're* not," Kaia complains, offering her cheek in a childish fashion, "like you have literal magical powers, quit your bitching."
+"I have no idea why *you're* not," Kaia complains, offering her cheek in a childish fashion. "Like you have literal magical powers, quit your bitching."
 
 Dain exhales, lets her cheek fall into his hand, and closes his eyes.
 
@@ -1280,49 +1284,49 @@ Dain exhales, lets her cheek fall into his hand, and closes his eyes.
 
 Kaia's memory is coming to its end when Sloane's voice razes through it. However, Sloane Mairi shouldn't be here until tomorrow evening.
 
-Yet, she's here when she shouldn't be, standing in the room with the door wide-open behind her, and asking——
+Yet, she's here when she shouldn't be, standing in the room with the door wide-open behind her, and asking:
 
 "What the fuck are you doing?"
 
-Her voice digs into the fat of his concentration with jagged teeth that are all canines. It spooks him, mostly, and his channeling is interrupted—as if he were an amateur at utilizing his magic. He winces, hissing out a pained grunt and snatching his hand back from Kaia. His eyes fly open, squinted with pain, but assessing her condition nonetheless. She's not looking at Dain though, and he turns to see where her face is so aggressively scrunched at,
+Her voice digs into the fat of his concentration with jagged teeth that are all canines. It spooks him, mostly, and his channeling is interrupted—as if he were an amateur at utilizing his magic. He winces, hissing out a pained grunt and snatching his hand back from Kaia. His eyes fly open, squinted with pain, but assessing her condition nonetheless. She's not looking at Dain though, and he turns to see where her face is so aggressively scrunched at.
 
 Kaia answers sweetly, sickeningly so, "Playing with magic."
 
-"His signet is classified." Sloane croaks, slamming the door shut behind her.
+"His signet is classified," Sloane croaks, slamming the door shut behind her.
 
-"Hmm," Kaia presses a long fingernail against her bottom lip, "Not sure what the fuck that has to do with me?"
+"Hmm." Kaia presses a long fingernail against her bottom lip. "Not sure what the fuck that has to do with me?"
 
 Sloane calms herself as quickly as she'd begun to simmer and Dain isn't sure he'd ever seen her exercise this kind of self-control before.
 
-"You should try and educate yourself then." Sloane snickers, "Instead of actively risking his safety for stupid shit."
+"You should try and educate yourself then," Sloane snickers. "Instead of actively risking his safety for stupid shit."
 
 "You ever try knocking, first-year?" Kaia bites, damn near growling the words out at Sloane.
 
 Darius crosses his arms across his chest, but he remains silent.
 
-Sloane lifts her chin, undisturbed at being met with such venom, "The door wasn't even closed? Were you raised in the stables, third-year?"
+Sloane lifts her chin, undisturbed at being met with such venom. "The door wasn't even closed? Were you raised in the stables, third-year?"
 
-Darius sucks his teeth. "Damn she got you, Kaia." He jerks his thumb at Dain's room door, "You and doors have a shit relationship."
+Darius sucks his teeth. "Damn she got you, Kaia." He jerks his thumb at Dain's room door. "You and doors have a shit relationship."
 
-Kaia isn't going for whatever deescalation Darius has provided and shoves her palm out to silence him,
+Kaia isn't going for whatever deescalation Darius has provided and shoves her palm out to silence him.
 
 "Even if it were a stable, it's one you weren't invited into."
 
-Sloane stalks into the room, lithe and leisurely, placing a notebook a finger larger than his Itinerarium, between himself and Darius, "I'm here for my own reasons." her eyes dart to Dain, reading his reactions maybe? "Last I checked he's not bleeding out or dying, and therefore you don't have a reason to be here either, do you?"
+Sloane stalks into the room, lithe and leisurely, placing a notebook a finger larger than his Itinerarium, between himself and Darius. "I'm here for my own reasons." Her eyes dart to Dain, reading his reactions maybe? "Last I checked he's not bleeding out or dying, and therefore you don't have a reason to be here either, do you?"
 
 Dain eyeballs the notebook. It's very unassuming. He wonders if it's Sloane's, or maybe Sloane sent it with something from Violet regarding whatever weird shroud has adorned Draithus and the days following the battles there.
 
-Kaia taunts Sloane then, in disbelief, "And you do? I find it hard to believe he'd choose to have any business with you considering your fucking attitude towards him."
+Kaia taunts Sloane then, in disbelief: "And you do? I find it hard to believe he'd choose to have any business with you considering your fucking attitude towards him."
 
-"*I* am his business." Sloane nearly barks; her jaw goes rigid after she finishes speaking and Darius covers his mouth with a hand entirely in disbelief, he looks over at Dain and raises a brow. Dain can only manage a shrug.
+"*I* am his business," Sloane nearly barks; her jaw goes rigid after she finishes speaking and Darius covers his mouth with a hand entirely in disbelief, he looks over at Dain and raises a brow. Dain can only manage a shrug.
 
 Sloane steps around the table, closer to Dain's side where Darius and Kaia are not; scented soaps and lotions clamor in his nostrils and he nearly leans forward to get a better idea of what notes he's smelling off her body. Citrus maybe? Citrus and...
 
-Kaia snatches the notebook off the table,
+Kaia snatches the notebook off the table.
 
-"So it's you." she begins, "You're the reason Dain might not get to graduate this year?"
+"So it's you," she begins. "You're the reason Dain might not get to graduate this year?"
 
-Sloane pops out her hip and rests a hand against it, "The fact that you're suggesting he'd fail is annoying the fuck out of me, healer."
+Sloane pops out her hip and rests a hand against it. "The fact that you're suggesting he'd fail is annoying the fuck out of me, healer."
 
 Kaia's eyebrows jump.
 
@@ -1330,33 +1334,33 @@ Kaia's eyebrows jump.
 
 "Kaia..." Darius nearly begs, pressing his hands together in prayer; he glances at Dain when neither woman gives him a crumb of mercy.
 
-"I don't need to explain myself to the likes of you." Sloane deadpans, then turns to Dain, "You asked what I know or what I've tested, this is that information. Violet said it'd be better for me if you had more to work with beforehand."
+"I don't need to explain myself to the likes of you," Sloane deadpans, then turns to Dain. "You asked what I know or what I've tested, this is that information. Violet said it'd be better for me if you had more to work with beforehand."
 
-Kaia purrs, and begins clapping slowly, "I like it. A Future First-Year shitting her issues onto her warden, checks out. Can't wait to learn about this."
+Kaia purrs, and begins clapping slowly. "I like it. A Future First-Year shitting her issues onto her warden, checks out. Can't wait to learn about this."
 
 Sloane coils tightly at the title, her eyes scorching at the conclusion it implies to her, and Dain recognizes the impending threat before anyone else does... But Kaia isn't backing down.
 
 Can Kaia fight?
 
-*"We might find out."* Cath bellows; his excitement is sneaking into the bond and Dain wonders if his dragon even realizes it.
+*"We might find out,"* Cath bellows; his excitement is sneaking into the bond and Dain wonders if his dragon even realizes it.
 
 Maybe he should tell them to stop, Dain laments.
 
-*"No,"* Cath growls, *"Let us see who submits. Surely your Favored will establish dominance."*
+*"No,"* Cath growls. *"Let us see who submits. Surely your Favored will establish dominance."*
 
 *"What? Cath, no."*
 
 He should stop them.
 
-Dain's eyes go wide, *"Wait, what did you just call her?"*
+Dain's eyes go wide. *"Wait, what did you just call her?"*
 
 *"Hatchling, hush!"*
 
-"He's not a warden, he's a *wingleader.*" Sloane snaps, hands curling to fists at her side, "And there's nothing there for you to concern yourself with."
+"He's not a warden, he's a *wingleader*," Sloane snaps, hands curling to fists at her side. "And there's nothing there for you to concern yourself with."
 
 "You know, we really were having a jolly good time until duty walked in with freshly washed hair and an assignment. Good thing we're here to help, right?"
 
-Sloane sneers and her head rolls forwards in disbelief, "He doesn't need a fucking healer to help him with anything!"
+Sloane sneers and her head rolls forwards in disbelief. "He doesn't need a fucking healer to help him with anything!"
 
 "Not sure if you know what a friend is, but they usually help distribute the deadweight that's otherwise crushing one of their own." Kaia drops the notebook back onto the table without ceremony, then slams her hand atop it, leaning against the table into Sloane's face from between Darius and Dain.
 
@@ -1364,25 +1368,25 @@ Sloane cranes her neck downwards, setting Dain ablaze with slate-grey eyes so fr
 
 "I'll see you tomorrow after dinner," she tells him and waits for a moment to receive a response.
 
-"Right... I've got a guideline for us to follow if you're okay with it." Dain reports.
+"Right... I've got a guideline for us to follow if you're okay with it," Dain reports.
 
 "Whatever you want."
 
 She abruptly leaves, slamming the door shut so viciously the magelight chandelier above them trembles.
 
-"Kaia, holy shit." Darius gasps, covering his face in... embarrassment?
+"Kaia, holy shit," Darius gasps, covering his face in... embarrassment?
 
-Dain looks up at the vice-warden, "Are you sure you're in the correct Quadrant?"
+Dain looks up at the vice-warden. "Are you sure you're in the correct Quadrant?"
 
-Kaia hasn't shaken her leant over position, "I do not do blatantly insubordinate behavior*.*" she announces, flicking her hair back, and gesturing at herself.
+Kaia hasn't shaken her leant over position. "I do not do blatantly insubordinate behavior," she announces, flicking her hair back, and gesturing at herself.
 
-Darius doesn't share their sentiment, "That was completely unnecessary," he growls at Kaia.
+Darius doesn't share their sentiment. "That was completely unnecessary," he growls at Kaia.
 
 Dain picks up the notebook.
 
 "It really wasn't. If a first-year just strolled into a warden's bedroom in our Quadrant there would be a fortune to pay and we are not about to sit here and play in his face like it's any different in his own, Darius."
 
-Darius smacks the table, gently enough, "That's not my point."
+Darius smacks the table, gently enough. "That's not my point."
 
 Their bickering is washed away as Dain reads Sloane's anecdotes and admissions in the prettiest calligraphy he's ever seen.
 
@@ -1417,7 +1421,7 @@ When attempting to siphon from another person results are conclusive. I have suc
     -Note: he says he doesn't and didn't feel anything
 ```
 
-"——always so fucking tired and it's because the people within his nearest vicinity at any given time suck ass——" Dain nods along to whatever Kaia is nearly shouting. He feels torn that he's more compelled to read Sloane's notes than listen to his friends argue for him, and about him.
+"—always so fucking tired and it's because the people within his nearest vicinity at any given time suck ass—" Dain nods along to whatever Kaia is nearly shouting. He feels torn that he's more compelled to read Sloane's notes than listen to his friends argue for him, and about him.
 
 ```
 Whilst attempting to siphon from another peer, nothing happens.
@@ -1440,9 +1444,9 @@ While sharpening daggers during sparring, I tried to imbue one of my daggers. Re
     -Note: I feel a bit weaker
 ```
 
-The two healers' argument begins to come to a head and Dain feels the energy in his room shift. He peeks over the notebook again and watches Darius press into Kaia a final time,
+The two healers' argument begins to come to a head and Dain feels the energy in his room shift. He peeks over the notebook again and watches Darius press into Kaia a final time:
 
-"I'm not asking you to be passive, *or* passive aggressive Kaia. I'm just saying it's not your place, or mine, that's his cadet to correct, he doesn't need your help." Darius tells her; his voice is harsh and tired, slumped the same way he is in his chair.
+"I'm not asking you to be passive, *or* passive aggressive Kaia. I'm just saying it's not your place, or mine, that's his cadet to correct, he doesn't need your help," Darius tells her; his voice is harsh and tired, slumped the same way he is in his chair.
 
 Dain's eyes bounce from Kaia and back to Darius, then he flips to the next page of Sloane's notebook.
 
@@ -1474,11 +1478,11 @@ He can't help but grin wide at them.
 
 *"With her signet."*
 
-Cath is quiet, but he speaks up again no sooner, *"I hadn't felt the need to specify."*
+Cath is quiet, but he speaks up again no sooner: *"I hadn't felt the need to specify."*
 
 Dain groans, and Kaia and Darius give him a sideways look.
 
-"Everything okay?" they inquire in uncanny unison,
+"Everything okay?" they inquire in uncanny unison.
 
 *"Tell them no."*
 
