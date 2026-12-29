@@ -9,21 +9,30 @@ Chapter Seven — Proposed structure
 I'd distribute the emotional weight across the two days rather than having Sloane experience every revelation in a single afternoon.
 Day One
 Understanding Dain
+
 1. Aftermath of the Gore residence and Sloane's condition.
-2. Dain confronts Major Stern and discovers Morvadunn wants to communicate with him.
-3. Cath refuses to facilitate communication. Dain seeks Catriona's assistance.
-4. Catriona confronts and slaps Dain. Sloane reacts.
-5. Sloane and Dain discuss Violet, Liam, Xaden and Athebyne.
-6. Sloane seeks Dain out to sleep for the first time, using his own reasoning against him.
+   1. Dain goes to Devera and Kiandra to report Stern
+   2. Dain goes to check on Sloane
+
+1. Dain confronts Major Stern and discovers Morvadunn wants to communicate with him.
+2. Cath refuses to facilitate communication. Dain seeks Catriona's assistance.
+3. Catriona confronts and slaps Dain. Sloane reacts.
+4. Sloane and Dain discuss Violet, Liam, Xaden and Athebyne.
+5. Sloane seeks Dain out to sleep for the first time, using his own reasoning against him.
+
 Day Two
 Wanting to understand more
+
 1. The gryphon's peculiar interest in Dain becomes increasingly apparent.
 2. Sloane and Tink begin developing a friendship. Introduction of emotion discernment.
 3. Dain's trip to the river and Cath's declaration regarding his priorities.
 4. Tyvon snitches on Sloane.
 5. Sloane returns to Dain that night. Their conversation develops into a mutual admission of their fears of inadequacy.
+
 This is a proposed sequence, not an addition to the established plot. I'd particularly favor separating the Athebyne revelation from their discussion of inadequacy, so that both receive the emotional attention they deserve.
+
 1. Sloane weaponizing Dain's sleeping logic
+
 This is fucking hilarious, but it's also remarkably appropriate for her characterization.
 
 Especially because the finalized version of Rue contains this:
@@ -79,7 +88,6 @@ And later:
 These aren't isolated expressions of frustration. They're beginning to establish an entire worldview. Pasted markdown(20261226-030045).md
 Pasted markdown(20261226-030045).md
 
-
 Sloane doesn't believe she's earned the authority to disagree with Dain because she's failing. She doesn't want protection because needing protection reinforces her perception of her own inadequacy. Even after nearly being killed, she's concerned about what her wingleader thinks of her capabilities.
 
 Sound familiar?
@@ -101,6 +109,7 @@ And Sloane can begin to understand why Dain is incapable of simply letting himse
 The finalized chapter has made this subplot considerably more interesting.
 
 Morvadunn:
+
 - Vocalizes repeatedly before the cadets enter the house.
 - Nearly kicks Stern before the assignment begins.
 - Continues screeching throughout the incident.
@@ -119,7 +128,6 @@ Legitimacy of the orders	Were the executions genuinely authorized by the King?
 Stern's conduct	Why did he remain outside when the cadets were in danger?
 Morvadunn's behavior	What was she attempting to communicate, and why did she injure Stern?
 Dain explicitly questions the legitimacy of Stern's orders at the end of Rue, so following through on that suspicion is important. Pasted markdown(20261226-030045).md
-
 
 I also wouldn't make Dain's confrontation exclusively about Sloane. He's already personally offended by the circumstances the Krovlan civilians have been subjected to, and Stern's conduct gives him legitimate professional concerns.
 
@@ -183,7 +191,6 @@ He trusts Violet's commitment to the people depending on her, but he doesn't tru
 
 That means Sloane doesn't need to single-handedly dismantle his perception of Violet. It's already becoming more complicated. Pasted markdown(20261226-030045).md
 
-
 I wouldn't have Dain immediately agree with Sloane's assessment of Violet. His ability to acknowledge the validity of Sloane's grievances while retaining his own complicated feelings toward Violet would be much more compelling.
 "That's it?"
 This is the part of your plan that I find particularly devastating.
@@ -195,6 +202,7 @@ Instead, she learns from Dain that the circumstances were far less deliberate th
 That doesn't make Liam any less dead. It doesn't absolve Dain of his decisions. But it changes the nature of the person she's been blaming.
 
 There are two separate realizations happening here:
+
 - Sloane learns that Dain wasn't deliberately targeting Liam or the marked ones.
 - Dain learns the extent of what Sloane had believed about him.
 I wouldn't rush either of them toward forgiveness. Her crying doesn't need to signify that she's forgiven him. It can signify grief for Liam, anger over everything she hadn't been told, and the collapse of an explanation she'd been living with.
@@ -242,12 +250,10 @@ I love that you already established the river as a running joke between Ridoc, T
 
 Now the river is actually going to become relevant. Pasted markdown(20261226-030045).md
 
-
 And Sloane spying on Dain is a particularly funny continuation of this exchange:
 "I think you just wanted to stare at me."
 
 Followed by Dain being completely bewildered when she turns red. Pasted markdown(20261226-030045).md
-
 
 Dain has already accidentally identified exactly what she's doing and then failed to recognize that he was correct.
 Tyvon's role
@@ -271,7 +277,6 @@ Especially when you consider what Dain says earlier in Rue:
 "Anywhere Cath is."
 
 Dain has already identified Cath as his home. Pasted markdown(20261226-030045).md
-
 
 Cath doesn't necessarily need to compete for Dain's loyalty. He already possesses it. Which makes his need to assert that loyalty particularly interesting.
 
@@ -346,6 +351,7 @@ For two people who are so deeply preoccupied with proving their usefulness, bein
 
 1 annotationThe two things I'd want clarified before developing the actual scene-by-scene o…these are two diff gryphs
 Oh, that makes the gryphon subplot considerably more interesting. I'll treat them as two distinct characters.
+
 - Morvadunn: Stern's bonded gryphon. She deliberately injures her flier, elicits an unfamiliar response from Dain's magic and wants to communicate with him. This necessitates Catriona's involvement.
 - The second gryphon: Develops an interest in Dain and begins following him around, much to Cath's displeasure. Its motivations remain undisclosed.
 Having two separate gryphons demonstrate an unusual interest in Dain makes it feel less like an individual gryphon's curiosity and more like the beginnings of a larger mystery.
@@ -355,6 +361,7 @@ It also allows Cath's refusal to translate for Morvadunn and his subsequent frus
 I wouldn't establish a connection between their motivations until you've decided what that connection actually is.
 
 Two questions for continuity:
+
 - Is the second gryphon bonded or unbonded?
 - Does Chapter Seven begin immediately after Rue, or the following morning?
 
