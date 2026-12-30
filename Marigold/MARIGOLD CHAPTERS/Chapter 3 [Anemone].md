@@ -32,11 +32,11 @@ He picks up the halberd this time and glances back at Cath who watches him like 
 
 Those marigold eyes, his glowing beacon home, watch as he tears himself apart from the inside out.
 
-There's a tree just a few meters away, thick enough that it would take two of him to wrap his arms around it. His hands pull the halberd up and forward, swinging with a rasping grunt, and he launches it into the tree only a foot lower than his waist. It gets stuck and he burns magic through the flesh of his hands, retrieving it with ease, only to do it again, and again until the tree begins to keen and whine, swaying with each hit and leaning against the wind——
+There's a tree just a few meters away, thick enough that it would take two of him to wrap his arms around it. His hands pull the halberd up and forward, swinging with a rasping grunt, and he launches it into the tree only a foot lower than his waist. It gets stuck and he burns magic through the flesh of his hands, retrieving it with ease, only to do it again, and again until the tree begins to keen and whine, swaying with each hit and leaning against the wind—
 
 "You good?"
 
-——he pulls too hard, flinging the halberd clear out of his hands on the drawback. It spins, end over end, straight at Cath, whistling horrifyingly through the air until it *pings* off his dragon's Red scales, somersaulting from the top of his forearm and right into the dirt edging the grass, just an inch from Dain's foot.
+—he pulls too hard, flinging the halberd clear out of his hands on the drawback. It spins, end over end, straight at Cath, whistling horrifyingly through the air until it *pings* off his dragon's Red scales, somersaulting from the top of his forearm and right into the dirt edging the grass, just an inch from Dain's foot.
 
 Dain stares at the halberd, and then over to the voice that shouldn't be this far up in altitude with him.
 
@@ -586,11 +586,11 @@ Catriona, a very persistent person, doesn't let up; not in her sparring, her fly
 
 "Keep walking away from me, because that's going to fucking help."
 
-He maintains his speed, striding down the hallway with steps that take nearly a half more of her own to keep up with him. They reach the landing of the yawning stone double staircase and Dain takes them two at a time until they reach the Grand Hall. Right now he needs to make it into town before it rains——
+He maintains his speed, striding down the hallway with steps that take nearly a half more of her own to keep up with him. They reach the landing of the yawning stone double staircase and Dain takes them two at a time until they reach the Grand Hall. Right now he needs to make it into town before it rains—
 
 *"Courtyard. I will take you to the temple, you will need only limp so far."*
 
-*——without* his recovering dragon, for journeybook refills, maybe a pen, and possibly a canteen or thermos, a flask of some sort.
+*—without* his recovering dragon, for journeybook refills, maybe a pen, and possibly a canteen or thermos, a flask of some sort.
 
 "Where are you even going?"
 
@@ -864,7 +864,7 @@ Dain leans back to escape the proximity, eyes bumping to Eleni. "No."
 
 Devera enters, closing the theatre doors and strutting across the dais to begin the lecture. Eleni reclines, dropping her hand into her lap. Their lecture opens with threat assessments and force allocation, then devolves into command judgement and contingency planning.
 
-"When all available courses of action carry unacceptable risks, how should leadership respond?" Devera prompts, dragging the same chair Dain had panicked in up arrival in Aretia after Draithus, into the center of the Dais and dropping into it. "How can they properly prepare their forces for battle when our intelligence on the opposition is either wrong or severely underestimated."
+"When all available courses of action carry unacceptable risks, how should leadership respond?" Devera prompts, dragging the same chair Dain had panicked in up arrival in Aretia after Draithus, into the center of the Dais and dropping into it. "How can they properly prepare their forces for battle when our intelligence on the opposition is either wrong or severely underestimated?"
 
 "Pray," someone chirps, sarcastically.
 
@@ -904,7 +904,7 @@ At the time Dain hadn't the mind nor moment to consider where Riorson might've b
 
 But what would've been there?
 
-All approaching venin had been reported within city limits, and the few Cath had disclosed were outside the eastern city gates, collapsed on the two of them the moment they were close enough to——
+All approaching venin had been reported within city limits, and the few Cath had disclosed were outside the eastern city gates, collapsed on the two of them the moment they were close enough to—
 
 "Dain?" Eleni pokes his shoulder. "You in there?"
 
@@ -1264,7 +1264,7 @@ Cath chortles. *"Hear that?"*
 
 Kaia takes a breath mimicking Dain's from earlier. "Okay, so do I need to brace for impact or something?"
 
-"No," Dain assures her, looking up to clash her hazel gaze with his brown one, "are you sure you want to do this?"
+"No," Dain assures her, looking up to clash her hazel gaze with his brown one. "Are you sure you want to do this?"
 
 She snaps to attention from the hinged bend she had taken.
 
