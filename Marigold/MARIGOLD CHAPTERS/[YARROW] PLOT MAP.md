@@ -10,15 +10,11 @@ I'd distribute the emotional weight across the two days rather than having Sloan
 Day One
 Understanding Dain
 
-1. Aftermath of the Gore residence and Sloane's condition.
-   1. Dain goes to Devera and Kiandra to report Stern
-   2. Dain goes to check on Sloane
-
-1. Dain confronts Major Stern and discovers Morvadunn wants to communicate with him.
-2. Cath refuses to facilitate communication. Dain seeks Catriona's assistance.
-3. Catriona confronts and slaps Dain. Sloane reacts.
-4. Sloane and Dain discuss Violet, Liam, Xaden and Athebyne.
-5. Sloane seeks Dain out to sleep for the first time, using his own reasoning against him.
+1. Aftermath of the Gore residence and Sloane's condition. DONE
+   1. Dain goes to Devera and Kiandra to report Stern DONE
+   2. Dain goes to check on Sloane DONE
+2. Dain confronts Major Stern and discovers Morvadunn wants to communicate with him.
+3. Cath refuses to facilitate communication. 
 
 Day Two
 Wanting to understand more
