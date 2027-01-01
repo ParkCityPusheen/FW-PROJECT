@@ -287,7 +287,7 @@ The Major attempts to stand up this time, and he wobbles forward, tripping and n
 
 "Keep her name out of your mouth, rider."
 
-Dain snickers, "Why should I? She testified on my behalf and broke your fucking leg to check you. She's an outstanding person, and you don't fucking deserve her."
+Dain snickers, "Why should I? She testified on my behalf, completely ruined my chance to snitch first, and broke your fucking leg to check you.  She's an outstanding person, and you don't deserve her."
 
 This time Stern's head swivels to where she is, farther up the encampment, watching. His throat works as he swallows, face dropping.
 
@@ -307,15 +307,52 @@ Dain cocks both brows. "I'm in the process."
 
 She tugs again, and now they're completely outside of triage's canopy, probably for the better. Dain lets Catriona drag him towards his tent, but when Catriona attempts to brute-force him into it, he plants his feet and refuses to budge while also denying her entry.
 
-"Thanks for correcting my behavior and escalating, Catriona."
+"Thanks for correcting my behavior and deescalating, Catriona."
 
-"Thanks for not providing anything you promised-"
+He knows hoping Catriona Cordella ever just walking away isn't a realistic outcome, but *fuck* does he *hope.*
 
-"Don't start; I never promised you shit. I told you I'd speak with Violet and you aren't privy to that conversation if I decide so."
+She loads up a scathing response and it's delivery makes him think she's been waiting ages to lob it at him the way that she does. "Thanks for not providing anything you promised-"
+
+"Don't start; I never promised you anything. I told you I'd speak with Violet and you aren't privy to that conversation if I decide so."
 
 Catriona steps up to him, getting in his face, "Then why agree to talk to her if you weren't going to share what was discussed to begin with?" 
 
-"Because you deserve an explanation as much as the rest of us but what's happening isn't something to be casually debated." Dain bites out. His voice dips to a gravelly baritone and carefully he makes his own accusation, "It's the business of dragons *and* gryphons and I know that you know this because there's a whole Zenith involved."
+"Because you deserve an explanation as much as the rest of us, but thinking you're entitled to it makes me not want to disclose shit to you." Dain rushes out. His voice dips to a gravelly baritone and carefully he makes his own accusation, "Turns out it's the business of dragons and gryphons now anyways, and I know you know this because there's a whole Zenith involved."
+
+Her right eye twitches and Dain speaks as soon as the give tells itself. "Don't treat me like a fucking fool, Catriona."
+
+"And you? Agreeing to tell me what you find out and then not following up for nearly-"
+
+Dain's hand snaps up to stop her and gets as far as his ribs before his shoulder catches. He shoves it the rest of the way out of spite, palm flat between their faces, and shifts squarely in front of the tent flap, though she hasn't tried to get past him.
+
+Sloane's probably back in the cadet's quarters.
+
+"I has been a whole *two* days. Are your days longer than mine?" 
+
+Catriona smacks his hand out of her face, and the jolt runs straight up into his shoulder. She steps into the space it leaves, chin raised, as if he's the one crowding her. "When you're concerned about the lives at stake every waking second of the day, yes! My days feel longer because unlike you-"
+
+"Stop saying I don't have people relying on me as if there aren't civilians in the Kingdom that I serve, just as well as your own Cat!"
+
+"If you get it, then help me understand what the fuck is happening that makes disregarding them fucking easy to you!"
+
+*Emotion, instinct, and logic.*
+
+And Catriona Cordella is before him acting on all three.
+
+But, damnit she's certainly got him in a spot here.
+
+"He's missing, officially, and allegedly a hostage or in recovery. I... have my suspicions, but my concerns don't lie with him. If you want me to be entirely honest."
+
+"If not with the only Navarrian nobility who acts in favor of Poromiel," She suprises him by yielding in her own way, "Then where and why?"
+
+"I already told you the gryphons and dragons."
+
+"But what about them, Aetos?"
+
+
+
+
+
 
 "Are you saying the Empyrean is too, then?"
 
@@ -349,11 +386,9 @@ Dain looks away, as a group of civilians exit the triage and to the wagons ahead
 
 Emotions flicker across her face so vividly and swiftly he nearly looks away, then she turns to where Stern is, eyes wide. Her jaw drops open.
 
-"Morvadunn... wants to speak with you?"
+Dain's brow twitches, "What?"
 
-Dain's brow twitches, "I'm sorry?"
-
-Catriona sticks out a hip and rests a hand against it while pulling her long, black braid over her shoulder, "Well, she's trying to speak with you but..." She gestures to their right-
+Catriona sticks out a hip and rests a hand against it while pulling her long, black braid over her shoulder, "Well, she's trying to speak with you but..." Catriona gestures to their right-
 
 -to where Morvadunn stands so close to him he can make out her nostril flaring, the stubbed tufts of her ears, and the deep well of her tear ducts. Dain manages not to jump out of his fucking skin for the second time today when Morvadunn chirps at him, a completely different sound from the horrid ones she had been screeching earlier. 
 
@@ -371,6 +406,8 @@ Their bond, the calm lake he finds himself grounding in, grows so hot he flinche
 
 Morvadunn's head tips to her right, she seems expectant; there's a pang of disappointment when he apologizes to the winged beast, declaring Cath's disapproval. She only blinks and remains where she is though, just a few feet from the cadets. Dain glances at Catriona.
 
-"What?" the flier snaps. "She can stand around if she wants."
+"Have a problem?" the flier snaps. "She can stand around if she wants."
 
-"I didn't even say anything," Dain growls back.
+"I didn't even say anything," Dain growls back, flicking his eyes at Morvadunn but never for too long.
+
+He knows enough about gryphons: their anatomy, the gifts they grant, their habitat preferences, a little about their rearing, and now the names of their court—Zeniths. None of it amounts to much beside what he knows about dragons, which... is mostly nothing.   
