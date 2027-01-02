@@ -14,7 +14,7 @@ Understanding Dain
    1. Dain goes to Devera and Kiandra to report Stern DONE
    2. Dain goes to check on Sloane DONE
 2. Dain confronts Major Stern and discovers Morvadunn wants to communicate with him.
-3. Cath refuses to facilitate communication. 
+3. Cath refuses to facilitate communication, Catriona is advised not to.
 
 Day Two
 Wanting to understand more

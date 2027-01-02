@@ -114,7 +114,7 @@ Dain finishes his rummaging and allows himself a satisfied smirk, wiping it from
 
 "Here. If you want, or I can go and grab your stuff. If you want."
 
-Her eyes soften as they settle on the shirt, their color mostly grey without enough light to reveal the blue he knows is there. Not much light is filtering through the canvas of his tent, and the overcast skies don't help. Dain decides against conjuring a magelight; he needs every second of his magic to reinforce his shields if Cath is going to be away for an undisclosed amount of time. He bends backwards, peeking out of the flaps of the makeshift shelter to summon the first cadet he sees.
+Her eyes soften as they settle on the shirt, their color mostly grey without enough light to reveal the blue he knows is there. Not much light is filtering through the canvas of his tent, and the overcast skies don't help. Dain decides against conjuring a mage light; he needs every second of his magic to reinforce his shields if Cath is going to be away for an undisclosed amount of time. He bends backwards, peeking out of the flaps of the makeshift shelter to summon the first cadet he sees.
 
 "Busy?" Dain asks them; it's Halson, lucky.
 
@@ -249,165 +249,304 @@ Dain bites the insides of his cheeks so he won't smile. "I would say that."
 
 ---
 
-By the end of their first day in Draithus, Dain's makeshift Wing has successfully assisted in the evacuation of one hundred and sixty civilians. It isn't enough, and the atmosphere floating about the encampment is far too friendly for his liking. He'd left Sloane to her own devices, and technically his, within his and Tyvon's tent over six hours ago. Approximately four hours past sixteen-hundred; the end of formal instruction at Basgiath, so a much longer day than any Navarrian cadet is used to.
+By the end of their first day in Draithus, Dain's makeshift Wing has assisted in the evacuation of one hundred and sixty civilians. It isn't enough, and the mood within the encampment is far too friendly for his liking. He'd left Sloane to her own devices, and technically his, in his and Tyvon's tent over six hours ago. It's twenty hundred, four hours past the end of formal instruction at Basgiath. A much longer day than any of the Navarrian cadets are used to.
 
-There's not been a happy civilian to pass. No candid stories or words of encouragement, only moving belongings, helping those who cannot physically support themselves, and tracking back to camp to then send them up Medaro Pass.
+He's yet to see an upbeat civilian come through camp. There are no candid stories to pass the time, no words of encouragement while they're examined in triage. They stay in huddled groups with their respective friends or family, or both, nearly silent every time. There's chattering, muttering, but none of it sounds anything less than hopeless.
 
-He watches from their makeshift headquarters, thumbing through logs and summoning a few here and there to fix their ugly fucking handwriting, or to one-line simple mistakes that the succeeding keeper should have noticed in their assumption of the logbook-as per procedure. They gripe and complain and shoot him looks that he ignores, telling them to do better, that he wouldn't have to do any ass wiping if they'd check to see if they shit themselves in the first place.
+From headquarters, he keeps an eye on the last of them as he thumbs through the logs, summoning the occasional cadet to come fix their ugly fucking handwriting or one-line a mistake the next keeper should've caught the moment they took over the logbook. As per procedure.
 
-The triage is chock-full of the last to head up the pass, and of them sits Major Sven Stern, chewing on a leather strap to keep from screaming as a local numbing agent is injected directly into his displaced and, allegedly, broken knee. Dain's feet have moved him from admin to triage, unbeknownst to him, until he's standing directly in front of the man.
+They gripe and complain and shoot him looks he ignores. He tells his Wing, specifically to do better, while only giving Tyvon's cold stares. He wouldn't have to do any ass wiping if they'd check to see if they'd shit themselves in the first place.
 
-"Can I-" Stern clutches his abdomen and snarls, "Can I fucking help you?"
+Triage is chock-full of the last civilians to head up the pass. And there, in the midst of them all, sits Major Sven Stern, chewing on a leather strap to keep from screaming as a healer injects a numbing agent directly into his displaced and, allegedly, broken knee.
 
-There's a familiar squawk that rips through the air from behind them, and Dain twists his head at the sound; it's Morvadunn. She's standing underneath Tyvon's largest canopy, wings lifted enough that she looks much bigger at her distance.
+Dain doesn't realize he's made the walk from admin to triage until he's standing directly in front of the man.
 
-Stern can't do much, not with the amount of attention his pain takes from him. Dain knows it's unfair to kick a man while he's down, but hit dogs holler and so Dain hits *harder.*
+"Can I—" Stern clutches his abdomen and snarls, "Can I fucking help you?"
 
-"How you conducted yourself today, especially at your rank, was disgusting. In the midst of all this death and despair, you'd call for more of it? Because a rider's life isn't worth a flier's? Or a Navarrian one to a Poromish one? Which bigoted viewpoint are we hiding behind today?"
+A familiar squawk rips through the air behind him, and Dain twists to look. Morvadunn. She's standing beneath Tyvon's largest canopy, wings lifted just enough to make her look enormous even at this distance.
 
-"How dare-"
+Stern can spare him very little of the attention his knee demands. Dain knows it's unfair to kick a man while he's down, but hit dogs holler, and so Dain hits *harder.*
 
-Dain steps forward and Stern is forced to lean backwards, he catches himself with an arm stretched outwards behind him, gripping the edge of his cot,
+Dain wants Stern's reasons. Needs them by fucking yesterday.
+
+"How you conducted yourself today, especially at your rank, was disgusting. In the midst of all this death and despair, you'd call for more of it? Because a rider's life isn't worth a flier's? Or is it that a Navarrian life isn't worth a Poromish one? Which bigoted viewpoint are your actions hiding behind today?"
+
+"How dare—"
+
+Dain steps forward, forcing Stern to lean back and catch himself with one hand on the edge of his cot.
 
 "I'm not fucking finished," Dain retorts, eyes wild, tongue feral.
 
-He hears his name called somewhere in the distance behind him, but they'll have to wait. Nearly all of the cadets are enjoying a gathering at the beach away from the encampment since the rain has subsided to a manageable misting.
+Someone calls his name from a ways behind him. They'll have to wait. Now that the rain's let up to a fine mist, nearly all the cadets are down at the beach, well away from the encampment.
 
-"You're a fucking embarrassment to the people we're supposed to protect here-"
+"You're a fucking embarrassment to the people we're supposed to protect here—"
 
-Stern swings out an arm, Dain steps back, just enough for the tips of his fingers to press past the tips of his overgrown curls, "If you think I'm going to let a Navarrian rider tell me the first thing about protecting the *people,* you're more in denial than I thought. That hivemind of your Kingdom is like a goddamned drug, and you should overdose on it. Meet Malek you fucking brat."
+Stern swings an arm at him. Dain steps back just far enough that Stern's fingertips skim the ends of his overgrown curls.
 
-"This isn't about Kingdoms or company you piece of shit; how many more people could've been evacuated in that time that you decided to play with our lives?!" His voice lifts to a proper shout, the loudest he's been since Aura Beinhaven's bullshit, "They need *us,* not fliers or riders, they need *us* to survive this. They cannot fight this on their own and the point is missing you entirely!"
+"If you think I'm going to let a Navarrian rider tell me the first thing about protecting the *people,* you're more in denial than I thought. That hive mind of your Kingdom's a goddamned drug, and you should overdose on it. Meet Malek, you fucking brat."
+
+"This isn't about Kingdoms or company, you piece of shit! How many more people could we have evacuated in the time you spent playing with our lives?!" His voice lifts to a proper shout, the loudest he's been since talking to Violet. "Those people need *us!* Not fliers or riders. They need *us* to survive this. They can't fight this on their own, no more than we can, and the point is missing you entirely!"
 
 Stern's eyes flare. "Fuck you! Get the fuck out of my face!"
 
-Dain begins to pivot to leave. "I sincerely hope Morvadunn gets to you before I have the misfortune of seeing you again."
+Dain turns to go when a healer begins approaching to shoo him away from her patient. "I sincerely hope Morvadunn gets to you before I have the misfortune of seeing you again."
 
-The Major attempts to stand up this time, and he wobbles forward, tripping and nearly toppling them both. Dain fists the collar of his uniform and sits him back on his cot like a child.
+This time the Major tries to stand. He pitches forward, nearly toppling them both, and Dain fists the collar of Stern's uniform and sits him back down on his cot like a child.
 
 "Keep her name out of your mouth, rider."
 
-Dain snickers, "Why should I? She testified on my behalf, completely ruined my chance to snitch first, and broke your fucking leg to check you.  She's an outstanding person, and you don't deserve her."
+Dain snickers. "Why should I? She testified on my behalf, completely ruined my chance to snitch first, and broke your fucking leg over knowingly sending three people to a possible death. She's an outstanding person, and you don't deserve her."
 
-This time Stern's head swivels to where she is, farther up the encampment, watching. His throat works as he swallows, face dropping.
+This time Stern turns to look at Morvadunn, still watching from farther up the encampment. His face falls. His throat works as he swallows; he's been sweating and sweaty, but now it's visibly worse.
 
-"I get it. Please... go away. I can't take any more tonight and neither can she."
+"I get it. Please... go away. I can't take any more tonight, and neither can she."
 
 "*You* can't take it anymore?"
 
-Dain's ears itch, he can hear his name behind him, but Stern-
+Dain's ears itch. There's his name again, somewhere behind him, but Stern—
 
-A hand clamps down on his shoulder, the one he'd *just* tweaked, and snatches him backwards. Pain tears through the joint and everything he'd meant to say next leaves him in a hiss. His boots scramble to catch up with the rest of him, and Stern is suddenly a full stride away. His opposite hand flies up on instinct and finds someone else's fingers already there, dug in and not at all interested in letting go.
-
-Catriona.
+A hand clamps down on his shoulder, the one he'd just tweaked, and snatches him backwards. Pain tears through the joint, and everything he'd meant to say next leaves him in a hiss. His boots scramble to catch up with the rest of him, and Stern is suddenly a full stride away. His opposite hand flies up on instinct and finds someone else's fingers already there, dug in and not at all interested in letting go.
 
 "Have you lost your dragon-assed mind?"
+
+Catriona.
 
 Dain cocks both brows. "I'm in the process."
 
 She tugs again, and now they're completely outside of triage's canopy, probably for the better. Dain lets Catriona drag him towards his tent, but when Catriona attempts to brute-force him into it, he plants his feet and refuses to budge while also denying her entry.
 
-"Thanks for correcting my behavior and deescalating, Catriona."
+"Thanks for correcting my behavior and de-escalating, Catriona."
 
-He knows hoping Catriona Cordella ever just walking away isn't a realistic outcome, but *fuck* does he *hope.*
+He knows better than to hope Catriona Cordella will ever just walk away, but *fuck* does he *hope.*
 
-She loads up a scathing response and it's delivery makes him think she's been waiting ages to lob it at him the way that she does. "Thanks for not providing anything you promised-"
+She lobs his thanks right back at him, as if she's been waiting ages for the opportunity. "Thanks for not providing anything you promised—"
 
-"Don't start; I never promised you anything. I told you I'd speak with Violet and you aren't privy to that conversation if I decide so."
+"Don't start. I never promised you anything. I told you I'd speak with Violet and whether or not you're privy to that conversation is up to me."
 
-Catriona steps up to him, getting in his face, "Then why agree to talk to her if you weren't going to share what was discussed to begin with?" 
+Catriona gets right in his face. "Then why agree to talk to her if you had no intention of telling me what she said?"
 
-"Because you deserve an explanation as much as the rest of us, but thinking you're entitled to it makes me not want to disclose shit to you." Dain rushes out. His voice dips to a gravelly baritone and carefully he makes his own accusation, "Turns out it's the business of dragons and gryphons now anyways, and I know you know this because there's a whole Zenith involved."
+"Because you deserve an explanation as much as the rest of us, but thinking you're entitled to it makes me not want to disclose shit to you," Dain rushes out. His voice dips to a gravelly baritone as he levels an accusation of his own. "Turns out it's the business of dragons and gryphons now anyways, and I know you know that because there's a whole Zenith involved."
 
-Her right eye twitches and Dain speaks as soon as the give tells itself. "Don't treat me like a fucking fool, Catriona."
+Her right eye twitches. Dain pounces on the tell. "Don't treat me like a fucking fool, Catriona."
 
-"And you? Agreeing to tell me what you find out and then not following up for nearly-"
+"And you? Agreeing to tell me what you find out and then not following up for nearly—"
 
 Dain's hand snaps up to stop her and gets as far as his ribs before his shoulder catches. He shoves it the rest of the way out of spite, palm flat between their faces, and shifts squarely in front of the tent flap, though she hasn't tried to get past him.
 
-Sloane's probably back in the cadet's quarters.
+His eyes flick past Catriona to the large pavilion behind her. Sloane's surely there, back in the cadets' general quarters.
 
-"I has been a whole *two* days. Are your days longer than mine?" 
+"It has been a whole *two* days. Are your days longer than mine?"
 
-Catriona smacks his hand out of her face, and the jolt runs straight up into his shoulder. She steps into the space it leaves, chin raised, as if he's the one crowding her. "When you're concerned about the lives at stake every waking second of the day, yes! My days feel longer because unlike you-"
+Catriona smacks his hand out of her face, and the jolt runs straight up into his shoulder. She steps into the space it leaves, chin raised, as if he's the one crowding her. "When you're concerned about the lives at stake every waking second of the day, yes! My days feel longer because, unlike you—"
 
-"Stop saying I don't have people relying on me as if there aren't civilians in the Kingdom that I serve, just as well as your own Cat!"
+"Stop telling me I don't have people relying on me! There are civilians in the Kingdom I serve that need protecting just as there are in yours, Cat!"
 
-"If you get it, then help me understand what the fuck is happening that makes disregarding them fucking easy to you!"
+"If you get it, then help me understand what the fuck is happening that makes disregarding ours so fucking easy for you!"
+
+Dain's eyes nearly cross, and he bites down on nothing to keep from shouting right back at her.
 
 *Emotion, instinct, and logic.*
 
-And Catriona Cordella is before him acting on all three.
+And here's Catriona Cordella acting on all three.
 
-But, damnit she's certainly got him in a spot here.
+Damn it, she's got him in a spot here.
 
-"He's missing, officially, and allegedly a hostage or in recovery. I... have my suspicions, but my concerns don't lie with him. If you want me to be entirely honest."
+"He's missing, yes," Dain admits, caving. Hardly on account of any pressure she's applied. "Allegedly, he's either being held hostage or in recovery. I... have my suspicions, but my concerns don't currently lie with him. If you want me to be entirely honest."
 
-"If not with the only Navarrian nobility who acts in favor of Poromiel," She suprises him by yielding in her own way, "Then where and why?"
+"If not with the only member of the Navarrian nobility who acts in favor of Poromiel"—she surprises him by yielding in her own way—"then with whom, and why?"
 
-"I already told you the gryphons and dragons."
+"I already told you. The gryphons and dragons."
 
-"But what about them, Aetos?"
+"But what *about* them, Aetos?"
 
+Dain tilts his head back to search the sky for them out of habit. All he gets for his trouble is the underside of Tyvon's canopy.
 
+Catriona's second in line to the Poromish throne, well-liked amongst the fliers, and a remarkably competent combatant with a head for strategy. She's willing to contend with the uglier aspects of their circumstances and he's yet to find much fault with her convictions, however fucking irritating her means of expressing them are.
 
+He doesn't need to like Catriona Cordella to recognize that she's precisely the sort of person he ought to be associating with. And what a fucking waste if all they ever have in common is Violet.
 
+He's spent the better part of today advocating for cooperation between riders and fliers, but truthfully he hasn't successfully done anything facilitate it himself. Even Cath and Kira seem to have established some peculiar familiarity without either of their humans making much of an effort to do the same.
 
+Cath isn't one to give advice unless it suits him, but Dain reaches for his Red all the same. The answer rips across the still water of the bond, so scathing that his mouth gapes.
 
-"Are you saying the Empyrean is too, then?"
+*"You have a head. Use it, or I will hold it under the estuary for you tonight while we wash."*
 
-Dain's chin lifts in conclusion, "I can't even get my dragon to explain to me what's happening within his echelon, and you think Violet can with one asleep and the other flightless?"
+*"You told me this morning to make more allies, and I was thinking Catriona—"*
 
-Catriona's teeth dig into her lower lip and she steps away. Dain reclaims his personal space. Her eyes search around the muddy ground, hopeless.
+Cath sighs. It drags on past the limit of any pair of human lungs, until Dain's back teeth ache. Inside their bond, their lake quakes and the trees around it quiver. The Swordtail's exhale lasts so long that Catriona looks away.
 
-"So we're supposed to just do what, sit here?"
+Cath is *still* sighing.
 
-"Unfortunately, yes."
+*"Then make some!"* the Red snaps, shielding immediately thereafter.
 
-"I can't."
+Dain tucks his lips over his teeth, he looks down at Catriona, who grimaces, "Don't become lizard feed on my behalf."
 
-"Ask Kira what's happening. Why are fliers being ordered to ground themselves in Aretia? Why are dragons refusing to leave the Aretian hatching grounds? You don't think it's because they have more say and more pull than a Duke or a King?" 
+The corners of his mouth twitch downwards at the slight to his Swordtail. He lets it go, seeing as he's been known to call Cath a lizard himself on occasion, just to get under his scales.
 
-Catriona blinks slowly at him, as if he's an idiot, "That's a massive waste of time."
+"I know you and Violet have a weird relationship, but that has nothing to do with me. I think I can trust you."
 
-"Right." Dain inhales, deep and loud enough for her to hear. "I know I'm not the one who should be saying this but maybe it's time to consider all the other people and what they can achieve, who aren't Violet or Riorson. There could be a united front, not just those two and everyone else."
+Catriona lifts a pitch-black brow. "I'm honored." She flicks a hand out by her waist and rubs at her cuticles with her thumb, apparently more interested in those than in his declaration. "Seems we're just inverted versions of each other."
 
-"You're normally quick to submit in the name of Violet Sorrengail."
+Dain thinks about what she's said and chuckles; they kind of are.
 
-Dain looks away, as a group of civilians exit the triage and to the wagons ahead of the encampment.
+"I tried Kira for her own insight just now. Got about the same reaction you did, I think."
 
-"Does she know something, Aetos?"
+"I thought they liked each other," Dain says.
 
-"She knows a lot of things, Catriona."
+Catriona shrugs. "Kira is fickle."
 
-"Is Riorson missing?"
+"Trust me, Cath is too."
 
-"You *know* he is."
+The atmosphere becomes several degrees warmer between them and Dain grasps at the tepid moment to push her the same way he had Tyvon.
 
-Emotions flicker across her face so vividly and swiftly he nearly looks away, then she turns to where Stern is, eyes wide. Her jaw drops open.
+"Listen, I get it. But if I'm right... the ones you want worrying about Poromiel already are. Think about what's happening in Aretia. We're rotating entire Wings and their instructors through there, but certain dragons are refusing to leave once they arrive. Fliers are prohibited from leaving on Tecarus's orders."
 
-Dain's brow twitches, "What?"
+Her eyes search his face. He lets her stew a moment before continuing.
 
-Catriona sticks out a hip and rests a hand against it while pulling her long, black braid over her shoulder, "Well, she's trying to speak with you but..." Catriona gestures to their right-
+"Aretian professors, active riders, even retired ones are developing their own methods of instruction and combat while there. And if I'm right about the Braevi drifts, we'll have Poromish military personnel stationed there to help teach cadets. What does that sound like to you, Catriona?"
 
--to where Morvadunn stands so close to him he can make out her nostril flaring, the stubbed tufts of her ears, and the deep well of her tear ducts. Dain manages not to jump out of his fucking skin for the second time today when Morvadunn chirps at him, a completely different sound from the horrid ones she had been screeching earlier. 
+She scoffs and gives him a look. "A second Basgiath. If your King would ever allow it."
 
-*"No."*
+"I don't think my King has any say in the affairs of dragons. And if Cath gives me an order, I'll obey as per my Codex." Dain looks down at her. "I think we should try trusting what we don't know and who we do. It sucks, but if we can't operate as a united front, we'll die together either way. Focus on your cadets. On getting your people out and what happens to them once we leave here. That's what I'm concerned with anyways."
 
-*"No what?"*
+The fate of millions shouldn't hinge on whether or not they can find Riorson. What the fuck would be the point of every other fighting human? Catriona looks less satisfied and considerably more irritated than when they'd started speaking. But this is as close to the truth as he can offer her.
 
-*"If she wants to speak, it will be with me."*
+"Fine." She rubs her hands up and down her forearms. "Since you apparently can't tell me everything you know and don't plan to—"
 
-"She doesn't want to speak to your dragon, she wants to speak with you." Catriona confirms.
+"I just told you plenty." He ducks into the pitch-black tent he shares with Tyvon without excusing himself and turns right, reaching for the pack he'd left slumped against the foot of his sleeping roll.
 
-*"Catriona's right here, Cath, she can interpret for me."*
+He conjures a mage light the size of a coin, just enough to make out the straps.
 
-Their bond, the calm lake he finds himself grounding in, grows so hot he flinches and Cath begins to shield, *"I will not repeat myself."*
+One's caught under the edge of the linen. The roll's a thicker heap than he left it, blankets kicked into a high fold, and he has to drop to a knee to get at the strap. He's done enough to his shoulder for one day. He works two fingers of his other hand under the strap, then closes his fist around both.
 
-Morvadunn's head tips to her right, she seems expectant; there's a pang of disappointment when he apologizes to the winged beast, declaring Cath's disapproval. She only blinks and remains where she is though, just a few feet from the cadets. Dain glances at Catriona.
+He gives the pack a short tug, careful not to drag the whole roll with it. It comes free with a dull scrape, and his knuckles skim something warmer than the tent air.
 
-"Have a problem?" the flier snaps. "She can stand around if she wants."
+Sloane probably sat in it and pushed the blanket down to the foot of the roll at some point before leaving. His gaze skips to the chair. Looks like she tucked it back under the desk and put out the oil lamp. The wet clothes she'd laid across the surface of the desk are gone too.
 
-"I didn't even say anything," Dain growls back, flicking his eyes at Morvadunn but never for too long.
+"Anyway, I'm going to wash," he announces as he steps out of the tent and walks past Catriona. She falls in beside him. "And I'll keep you updated with what I can?"
 
-He knows enough about gryphons: their anatomy, the gifts they grant, their habitat preferences, a little about their rearing, and now the names of their court—Zeniths. None of it amounts to much beside what he knows about dragons, which... is mostly nothing.   
+"The health and wellness runes have all been damaged so there's no running water within city boundaries. You'll have to go to the northernmost part of the river, just before the city."
+
+Dain slings the pack over the shoulder that doesn't throb. He thinks back to Missus Gore's faucet sputtering to a stop before he could fill the cup he'd brought her.
+
+"Thanks."
+
+"Wait. One last thing."
+
+Dain stops and Cath's shields drop at the same time, his dragon folds his presence into their pathway; Dain's magic regulates itself, calming in his veins. Finally, his Red is close again.
+
+"I watched you pick a fight with a Braevi officer just now. What was the point?"
+
+"Funny you ask." Dain laughs softly. "That's what I was working to get out of him."
+
+---
+
+*"Can't you at least go downstream of me? Please?"*
+
+*"Fine."*
+
+Dain's floating on his back well out into the river, letting the cold work its way into his shoulder until the joint goes numb. His Red's belly passes overhead with unimpressed sloth, blotting out the thick clouds and the moon stuck behind them.
+
+Then it starts to rain.
+
+Of all the ways Cath could've gone downstream of him, he's deliberately chosen to walk right over him. Dain rolls his eyes, gets an eyeful of runoff from wet garnet scales for his trouble, and ducks under. Nearly half a minute later he surfaces facing the mouth of the river, where the mist hangs low over the current and he can just make out the ocean beyond it.
+
+*"What were you doing today?"*
+
+Cath's swordtail swings lazily overhead. Dain lets his legs drop and stretches for the riverbed with the tips of his toes. Nothing. A few dozen yards downstream the water barely comes halfway up his Red's ankles.
+
+Cath drops down, displacing enough water to carry Dain a good ways back upriver. By the time the current takes him back to his dragon, the water's lapping at the scales just above Cath's belly and the Red's second eyelid slides across his eyes as he answers.
+
+*"Many things. You handled yourself well today."* Cath begins to mess at his scales in a way that has always reminded Dain of how birds preen. *"Your magic though, not so much."*
+
+*"I-"* Dain pauses.
+
+He knows Cath knows everything he's done and each conversation he's had today. Where he's pissed and what he's eaten.
+
+*"I want her to trust me. So I prioritized shielding."*
+
+*"Shielding."* Cath repeats, dropping his head against the water while Dain swims closer to the shores and produces a soap bar and rag from his pack.
+
+*"Are you afraid of what this growth means to Navarre?"*
+
+Dain stares at the soap bar.
+
+He's not inntinnsic, but the way his signet is evolving is no longer allowing his existence and that declaration to be compatible. He begins soaping up the rag, watching quietly as the suds grow into a frothy consistency.
+
+When he'd first presented the inntinnsic qualities of his signet had terrified him enough that he'd hid his manefestation for months from his own squad until he had gotten a chance to confide in his Dad about it. It was a solid plan at the time, and his Dad was more than excited about after a long stretch of silence. He assured Dain there was nothing to worry about, that the physical aspect of his ability would ultimately keep him safe from the fate inntinnsics inevitably faced.
+
+But now... plucking a memory from a person's mind without them ever knowing?
+
+Self reporting would mean death, wouldn't it?
+
+*"Be as you've always been; I will not let them hurt you."*
+
+Dain runs the rag over his ribs and glances up at Cath, who's watching him intently. *"You wouldn't be able to stop them. It's in the Codex."*
+
+*"I am your Codex, Dain Aetos."* His dragon's pupils practically disappear. *"And you will be the first exception to the rule."*
+
+Dain laughs, but Cath has frozen the bond over with enough resolve and intent that Dain's skin peppers at the intesity of it.
+
+Cath could survive losing Dain, but not the other way around.
+
+He takes in his Swordtail as he cleans the ick from walking around in his wet uniform all day. Cath could live to bond more riders, could live to see the day venin are eradicated from the Continent, hopefully to see Poromiel and Navarre united even.
+
+Dying for Dain would be pointless.
+
+Someone will figure it out eventually. Report him, if he doesn't inadvertently do it himself. All it'll take is someone asking how he knows something he shouldn't, and Dain isn't so foolish as to think there won't come a day when someone's life depends on him knowing it.
+
+And he'd like to see the end of the war, too, regardless of it he's there to experience it.
+
+They wash in silence, not uttering a word until he's scrubbed clean and Cath finishes mulling over his own grooming. He dries himself with a cotton half towel as much as he can, then hopes the wind finish the job while standing beneath Cath again, but this time at the shore. His dragon twists his head down the little bit he needs to yawn a breath of air that's hot enough to make Dain shut his eyes; he's dry, and dresses quickly. He's exhuasted.
+
+On the flight back to the city Dain is spared of any rain and enters his tent warm from the heat radiating off Cath's body.
+
+He drops his pack back at the edge of his sleeping roll and summons another mage light, bigger than before and wills it to the center of the tent where it bathes the space in amber-colored light.
+
+Tyvon isn't here.
+
+Dain sighs. Tyvon's side is the same wreck it was this evening: one boot still laced, the other on its side, his uniform inside out across the bedroll along with a bag of dried meat and the cream he'd gotten from triage for that rash. Dain is sure he'll be woken when the agrarian comes back and has to shovel it all off just to lie down.
+
+Tyvon might've been further up the river with Ridoc for all Hedeon knows; he scrubs at his face with his hands, already too tired to keep his eyes all the way open, then pivots to sleep.
+
+He drops to his knees at the edge of his bedroll and only then registers that half of it is available. The rest is a bigger heap than he left, more blanket than the one he brought with him. He frowns at the extra fold of wool when the amber light catches pale hair and the too-big sleeve of his own shirt.
+
+*Sloane fucking Mairi.*
+
+He had *just* been in here, how hadn't he seen her? but then again he hadn't exactly looked at his bedroll while grabbing his pack earlier. Well, he had looked at, but not *at* it.
+
+"Not possible." he blurts, then covers his mouth with his hand, only to snatch it away from his face. Why's he trying to be quiet? He's only going to wake her up and have her go back to the other cadet's quarters.
+
+*"Evidently you're incorrect."*
+
+Dain scoffs.
+
+*"Very helpful, Cath, thank you."*
+
+He swivels, searching for the rest of her clothes and not seeing them anywhere. Where the fuck are her clothes? He can't send her back from his tent to theirs in just his shirt; he's not about to even begin what anyone witnessing that would start within the quadrant.
+
+Dain's head swings over his shoulder at Tyvon's bedroll.
+
+He can't just climb into another man's bed either; what if he comes back from talking to flowers or giving them to Ridoc or whatever Zihnal knows he's doing? And if Tyvon does come back, what's he going to make of Sloane being in his bedroll and Dain being in the agrarian's? The brunette stifles and yawn and pauses.
+
+Doesn't that mean she heard his and Catriona's entire conversation?
+
+Wait, he could just go sleep with Cath and-
+
+*"No, he cannot."*
+
+Fine. Then he'll sit at headquarters and fall asleep in the chairs there.
+
+He lets himself look at her before he leaves, though, chuckling at how she's swaddled herself in the blankets entirely, nothing showing of her but the spill of her hair and the side of her face. The mage light finds the strands at her temple and gilds them against the wool. Unhelpfully, he thinks it's pretty.
+
+That's nothing unusual, he reminds himself, Sloane is more than objectively pretty. She's gorgeous.
+
+Greedily he stares at her face, the sliver of it that's available to him; he follows the guidelines of her nose to her pouty lips, and then the soft and neat carve of her jaw back to her ears. They always stick out from beneath her hair whenever she wears it down and it makes him want to put a finger there, just behind them.
+
+He doesn't. He has no idea what that would even be for.
+
+Dain's focus trips up to her eyes instead. They were grey in this tent just this afternoon, but they turn blue the second there's light enough to drag it out. He stares at the one that isn't buried against the thin wool blankets and yawns again. He moves slightly to the right and his mage light is absorbed against her iris, instantly making them a soft blue.
+
+He's close enough to tell, close enough to know now her lashes have gold and brown in them, and match her brows perfectly, and he's still waiting on the color when it hits him her eyelid isn't down.
+
+She's looking at him.
