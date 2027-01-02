@@ -235,7 +235,7 @@ She stands there, shaking her head in disbelief.
 
 Dain's stomach twists and he staggers back a step against the tent flaps. "I'm exactly who you tell them I am."
 
-"...I don't think so," she challenges tersely. "The man who would murder a person like Liam isn't who people say you are. So which one are you?" Sloane sighs and leans backwards against the chair in an attempt to mask the trembling. "Apparently I don't fucking know you. I'm... just making my observations."
+"...I don't think so," she challenges tersely. "The man who would murder a person like Liam isn't who people say you are. So which one are you?" Sloane sighs and leans backwards against the chair in an attempt to mask the trembling. "Apparently I don't fucking know you so I'm just... making my observations."
 
 Dain doesn't dare say a word. Instead, he imagines his hands wrapping around his heart and squeezing until it stops beating. He gets himself together enough to respond as she waits.
 
@@ -535,7 +535,7 @@ Wait, he could just go sleep with Cath and-
 
 *"No, he cannot."*
 
-Fine. Then he'll sit at headquarters and fall asleep in the chairs there.
+Fine. Then he'll sit at headquarters and fall asleep in the chairs there. He threadds his hands atop his head and blows out his cheeks with air and then dropping his hands back at his sides. His knuckles punch into the floor and crack.
 
 He lets himself look at her before he leaves, though, chuckling at how she's swaddled herself in the blankets entirely, nothing showing of her but the spill of her hair and the side of her face. The mage light finds the strands at her temple and gilds them against the wool. Unhelpfully, he thinks it's pretty.
 
@@ -550,3 +550,23 @@ Dain's focus trips up to her eyes instead. They were grey in this tent just this
 He's close enough to tell, close enough to know now her lashes have gold and brown in them, and match her brows perfectly, and he's still waiting on the color when it hits him her eyelid isn't down.
 
 She's looking at him.
+
+She's. Awake.
+
+Sloane whines sleepily, she pulls her hands up to manuever the blankets, pulling them away from her face entirely and shifting to halfway face him with her entire body. "Are you going to sleep?"
+
+"I had planned to..." Dain responds quietly, shifting on his knees, "When did you come back? I don't see your stuff?"
+
+Sloane yawns this time, but she covers her mouth, unlike himself, and the sleepy contagen infects him too. His chain reaction yawn makes his eyes water and Dain rubs at them while Sloane speaks.
+
+"I never left. Didn't you see me when you grabbed yourr pack? You touched my foot and woke me up."
+
+"Sorry-" Dain groans, face lifted to the top of the tent. "No I'm not sorry; Mairi why are you still in my fucking tent?"
+
+"So that I can sleep?" She says back, smartly. "And, like I said, I thought you knew I was here, and that you didn't mind because you hadn't said anything to me about it. You have really bas vision in lowlight, don't you?" She stretches and points to the mage light behind him, against the cieling. "You even had a mage light summoned. Also, feel free to put that out whenever."
+
+"I had not seen you, and my eyesight is fine, thank you. This is also why I'm asking where your things are at because you need to *leave* so that you can *keep sleeping* and I'm not sending you back to the pavillion without pants, and in my shirt."
+
+"Tyvon hung them to dry. With everyone else's things," Sloane yawns again. "He made a hangar for them with his signet because the wind was pulling everybody's clothes off the lines."
+
+"...So he knows you're in here?"
